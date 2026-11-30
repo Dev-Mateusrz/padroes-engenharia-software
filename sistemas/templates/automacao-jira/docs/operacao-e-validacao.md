@@ -15,7 +15,7 @@
 
 ## Verificação local
 
-Na raiz deste conjunto (`Templates/jira-automação`, um nível acima de `docs`), execute:
+Na raiz deste conjunto (`sistemas/templates/automacao-jira`, um nível acima de `docs`), execute:
 
 ```shell
 python -B -m unittest discover -s arquivos -p test_jira.py -v

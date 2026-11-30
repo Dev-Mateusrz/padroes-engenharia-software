@@ -91,7 +91,7 @@ Fase 1: Planejamento Agêntico (Agentic Planning - Linha Superior)
 Fase 2: Desenvolvimento Orientado a Contexto (Linha Inferior)
 - QA Engineer: Atua criando planos de teste, cenários de borda e revisando a testabilidade antes ou logo após o código.
 - Developer (Dev): Abre uma nova sessão de chat limpa para cada Story, carrega apenas o arquivo daquela história e a arquitetura relevante, escreve o código e roda os testes unitários.
-- Ciclo de Revisão: O QA/Reviewer audita o código gerado contra os critérios de aceite da Story e do architecture.md antes de aprovar o Pull Reques
+- Ciclo de Revisão: O QA/Reviewer audita o código gerado contra os critérios de aceite da Story e do architecture.md antes de aprovar o Pull Request.
 
 ### Função do Orquestrador e dos Subagentes
 

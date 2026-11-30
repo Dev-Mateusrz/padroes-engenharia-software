@@ -1,7 +1,7 @@
 Atualizado: 14/11/2026
 # Organização Estrutural das Documentações de um Projeto Back-End
 
-Ao criar ou organizar a documentação de um repositório backend, aplique a estrutura e as regras abaixo. Os caminhos apresentados representam o **projeto destino**, conforme suas necessidades reais. Mantenha a documentação coerente com os módulos, contratos, dados e controles definidos no [guia de arquitetura](arquitetura.md), preservando as convenções da stack escolhida.
+Ao criar ou organizar a documentação de um repositório backend, aplique a estrutura e as regras abaixo. Os caminhos apresentados representam o **projeto destino**, conforme suas necessidades reais. Mantenha a documentação coerente com os módulos, contratos, dados e controles definidos no [guia de arquitetura](../arquiteturas/backend-arquitetura.md), preservando as convenções da stack escolhida.
 
 ## 1. Organize os arquivos nesta estrutura
 
