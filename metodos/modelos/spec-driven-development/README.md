@@ -1,6 +1,6 @@
 # spec-driven-development
 
-Exemplos de desenvolvimento orientado por especificações. Comece pelo conjunto de especificações do Kaizen.
+Guia de desenvolvimento orientado por especificações e exemplo de aplicação no conjunto de especificações do Kaizen.
 
 ## Índice
 
