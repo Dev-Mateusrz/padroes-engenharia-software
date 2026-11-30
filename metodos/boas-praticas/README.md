@@ -1,6 +1,6 @@
 # boas-praticas
 
-Convenções reutilizáveis para organizar arquivos, branches, commits, issues e pull requests.
+Convenções reutilizáveis para organizar arquivos, branches, commits, issues e pull requests, integrar métodos de desenvolvimento e organizar o trabalho com agentes.
 
 ## Índice
 
@@ -9,6 +9,8 @@ Convenções reutilizáveis para organizar arquivos, branches, commits, issues e
 - [issue-jira.md](issue-jira.md) — Pendente: arquivo sem conteúdo.
 - [padrao-regras-modulares.md](padrao-regras-modulares.md) — Organização de regras modulares para agentes.
 - [pullrequest.md](pullrequest.md) — Orientações para pull requests.
+
+- [spec-com-blueprint.md](spec-com-blueprint.md) — Integração de Blueprint-Driven Multi-Agent Development, Spec-Driven Development e GitHub Spec Kit, com organização de personas, contratos e especificações.
 
 ## Navegação
 
