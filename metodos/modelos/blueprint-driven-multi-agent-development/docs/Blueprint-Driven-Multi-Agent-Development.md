@@ -17,6 +17,17 @@ Ao invés de pedir para uma única IA fazer tudo em um chat longo (onde o contex
 - Separação rígida: O planejamento e a arquitetura são concluídos e validados por humanos antes que uma única linha de código seja escrita.
 
 
+## Como Funciona?
+Substitui conversas longas por um fluxo de montagem documentada: Docs-as-Code.
+
+- `Analyst & PM` é a parte de Descoberta e Requisitos onde se discute as ideias com o agente de produto e ele transforma o brainstorming em um PRD (Documento de Requisitos do Produto) detalhado com regra de negocio e escopo.
+
+- `Architect` é onde o agente lê o PRD e escolhe as stack do projeto, modelos de dados, contratos de API e gera os ADR (Registros de Decisões de Arquitetura).
+
+- `Scrum Master & PO` é onde o agente quebra o plano macro em Épicos e User Stories independentes, carregando o contexto arquitetural necessário para ser executado.
+
+- `Dev & QA` é quando o agente desenvolvedor implementa uma história por vez seguindo o blueprint. Enquanto o QA revisa e valida a segurança, padrões de código e testes automatizados.
+
 ## Como Usar?
 A instalação padrão é feita via CLI (npx bmad-method install) diretamente na raiz do projeto, criando pastas de configuração (.bmad-core ou _bmad-output) com prompts, templates e workflows. Para extrair o máximo de eficiência com as ferramentas atuais:
 
@@ -51,6 +62,8 @@ meu-projeto/
 
 
 ## Fluxo de Camadas e Trabalho
+
+![Fluxo BMAD](./referencias/fluxo-bmad.png)
 
 ```mermaid
 flowchart TD
@@ -90,11 +103,3 @@ O Orquestrador (bmad-orchestrator / bmad-master):
 Os Subagentes (Personas Especializadas):
 - Cada subagente é um arquivo de configuração (Markdown + YAML) com restrições negativas estritas (ex: o PM é proibido de escrever código; o Dev é proibido de alterar a arquitetura por conta própria).
 - Por que funcionam tão bem? Ao limpar a janela de contexto a cada troca de subagente e alimentar o modelo apenas com o artefato gerado pelo agente anterior, elimina-se a "poluição de contexto", mantendo a atenção do LLM focada 100% na tarefa atual (seja modelar um banco SQL ou estilizar um componente React).
-
-- `Analyst & PM` é a parte de Descoberta e Requisitos onde se discute as ideias com o agente de produto e ele transforma o brainstorming em um PRD (Documento de Requisitos do Produto) detalhado com regra de negocio e escopo.
-
-- `Architect` é onde o agente lê o PRD e escolhe as stack do projeto, modelos de dados, contratos de API e gera os ADR (Registros de Decisões de Arquitetura).
-
-- `Scrum Master & PO` é onde o agente quebra o plano macro em Épicos e User Stories independentes, carregando o contexto arquitetural necessário para ser executado.
-
-- `Dev & QA` é quando o agente desenvolvedor implementa uma história por vez seguindo o blueprint. Enquanto o QA revisa e valida a segurança, padrões de código e testes automatizados.
