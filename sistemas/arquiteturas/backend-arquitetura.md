@@ -408,7 +408,7 @@ Antes de considerar a estrutura pronta, confirme que:
 - As garantias necessárias de transação, concorrência, idempotência e entrega de mensagens estão documentadas e verificadas.
 - A estrutura contém apenas responsabilidades utilizadas e respeita as convenções da stack.
 
-No projeto destino, registre o desenho aplicado e as relações entre módulos em `docs/arquitetura/visao-geral.md`. Mantenha decisões relevantes em `docs/arquitetura/adrs/` e vincule as fontes canônicas dos contratos em `docs/api/`, seguindo o [guia de documentação](documentação.md). Identifique adaptações, pendências e verificações realmente executadas.
+No projeto destino, registre o desenho aplicado e as relações entre módulos em `docs/arquitetura/visao-geral.md`. Mantenha decisões relevantes em `docs/arquitetura/adrs/` e vincule as fontes canônicas dos contratos em `docs/api/`, seguindo o [guia de documentação](../documentacoes/backend-documentacao.md). Identifique adaptações, pendências e verificações realmente executadas.
 
 Avalie a extração de módulos para serviços independentes quando houver uma necessidade concreta. Considere os impactos em contratos, propriedade dos dados, consistência, comunicação e operação; fronteiras claras apoiam essa evolução, mas a separação de processos exige decisões adicionais.
 

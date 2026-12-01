@@ -45,7 +45,7 @@ projeto/
 
 Substitua `auth`, `users` e `orders` pelas capacidades reais do sistema. Crie somente os diretórios necessários: uma funcionalidade pequena não precisa começar com todas essas subdivisões. Preserve as pastas nativas de rotas e arquivos públicos quando o framework estabelecer outros caminhos.
 
-Comece com uma estrutura simples dentro de cada funcionalidade e separe responsabilidades à medida que surgirem arquivos com propósitos distintos. Não instale bibliotecas apenas para preencher a árvore. Organize a documentação pelo [guia de documentação](documentação.md).
+Comece com uma estrutura simples dentro de cada funcionalidade e separe responsabilidades à medida que surgirem arquivos com propósitos distintos. Não instale bibliotecas apenas para preencher a árvore. Organize a documentação pelo [guia de documentação](../documentacoes/frontend-documentacao.md).
 
 ## 2. Defina onde cada código deve ficar
 
@@ -217,7 +217,7 @@ Use a solução de estilos acordada no projeto. Tailwind, CSS Modules e bibliote
 
 Use nomes que revelem a responsabilidade, como `order-card.tsx`, `get-orders.ts` e `use-orders.ts`. Preserve as convenções de arquivos do framework. Nomeie componentes e tipos conforme as convenções da linguagem e evite arquivos como `helpers2.ts` ou `common.ts` sem propósito definido.
 
-Coloque testes de regras, hooks e componentes junto do código correspondente, por exemplo `order-card.test.tsx`. Reserve `testing/` para utilitários de teste compartilhados e `tests/e2e/` para jornadas que atravessam a aplicação. Se houver Storybook, mantenha histórias junto dos componentes e use seu catálogo como fonte de referência visual, conforme o [guia de documentação](documentação.md).
+Coloque testes de regras, hooks e componentes junto do código correspondente, por exemplo `order-card.test.tsx`. Reserve `testing/` para utilitários de teste compartilhados e `tests/e2e/` para jornadas que atravessam a aplicação. Se houver Storybook, mantenha histórias junto dos componentes e use seu catálogo como fonte de referência visual, conforme o [guia de documentação](../documentacoes/frontend-documentacao.md).
 
 ## 8. Siga este fluxo ao implementar uma funcionalidade
 
