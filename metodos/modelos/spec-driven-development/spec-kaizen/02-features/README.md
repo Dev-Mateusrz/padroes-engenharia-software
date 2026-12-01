@@ -1,6 +1,6 @@
 # Funcionalidades do Kaizen
 
-**Status: proposta de organização para o detalhamento funcional.** O contexto está consolidado; as specs da nova versão ainda serão escritas e revisadas. Nenhuma pasta de funcionalidade ou spec listada como planejada foi criada apenas para preencher a estrutura.
+**Status: organização proposta; SPEC 001 em elaboração.** O contexto está consolidado. A primeira spec está organizada em 12 categorias funcionais, com requisitos e aceites por arquivo e referência visual para revisão; as demais continuam planejadas.
 
 ## Fontes e forma de trabalho
 
@@ -15,7 +15,7 @@ Cada funcionalidade descreve um resultado para o usuário e reúne o comportamen
 
 | ID | Funcionalidade | Escopo do detalhamento | Relações | Estado |
 | --- | --- | --- | --- | --- |
-| 001 | Organização do percurso | Áreas, tópicos e subtópicos; navegação, ordem, níveis, movimentação, arquivamento/restauração; disponibilização da trilha inicial. | Base para aulas, projetos e indicadores. | Planejada |
+| [001](001-organizacao-do-percurso/spec.md) | Organização do percurso | Índice e 12 categorias: estrutura/cadastros, navegação, busca/exibição, ordem, movimentação, arquivo, formulários, detalhes/prévias, trilha inicial e preservação. [Referência visual](001-organizacao-do-percurso/layout-e-modelagem.md). | Base para aulas, projetos e indicadores. | Spec em elaboração |
 | 002 | Aulas e acompanhamento do estudo | Cadastro e edição, descrição, fonte, materiais, checklist, marcações complementares, orientações, revisão e continuar estudos. | Usa a organização de 001; alimenta 003 e 005. | Planejada |
 | 003 | Progresso e indicadores | Quantidades, percentuais, estados automáticos e recálculo diante das mudanças de escopo, preservando o histórico. | Usa 001 e 002; integra os registros de projetos de 004. | Planejada |
 | 004 | Projetos práticos | Cadastro, escopos Aulas/Consolidado, vínculos, orientações, links de entrega, conclusão reversível e histórico. | Usa 001 e 002; alimenta 003 e 005. | Planejada |
@@ -34,7 +34,7 @@ Os IDs são estáveis e orientam a documentação. A ordem de implementação co
 
 ## Estrutura dos documentos
 
-Dentro de cada pasta NNN-nome-da-funcionalidade, criar spec.md quando começar o detalhamento. O índice apontará para o arquivo assim que ele existir.
+Dentro de cada pasta NNN-nome-da-funcionalidade, criar spec.md quando começar o detalhamento. O índice apontará para o arquivo assim que ele existir. Por solicitação do usuário, a SPEC 001 usa spec.md como índice e arquivos por categoria, cada um seguindo as seções do modelo; os requisitos têm uma única definição canônica e preservam os IDs anteriores.
 
 Após revisar a spec, criar design.md para a solução técnica; após revisar o design, criar tasks.md para as tarefas de implementação. Não criar esses documentos vazios antecipadamente. Decisões técnicas compartilhadas receberão sua fonte na camada 01-arquitetura quando essa etapa começar.
 

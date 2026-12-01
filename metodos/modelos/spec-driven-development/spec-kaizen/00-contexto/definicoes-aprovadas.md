@@ -1,6 +1,6 @@
 # Definições aprovadas e decisões delegadas
 
-Atualizado em 30/11/2026. Este registro distingue as definições expressas pelo usuário das escolhas complementares feitas pelo assistente sob autorização.
+Atualizado em 01/12/2026. Este registro distingue as definições expressas pelo usuário das escolhas complementares feitas pelo assistente sob autorização.
 
 ## Base expressamente aprovada pelo usuário
 
@@ -21,6 +21,8 @@ O [roteiro](perguntas.md) aponta para cada relato original. Os principais direci
 As anotações pessoais de estudo ficam no caderno. Mobile, áreas acadêmicas e cursos técnicos são intenções futuras. A prioridade de valor declarada é a progressão e a criação da organização de estudo.
 
 ## Complementação por delegação explícita
+
+Em 01/12/2026, durante o detalhamento da SPEC 001, o usuário escolheu “Mostrar disciplinas diretamente na área”, entre essa opção e manter Frontend/Backend como agrupamentos iniciais. O [catálogo inicial](catalogo-inicial.md) registra o mapeamento atualizado, preservando conteúdos e fontes. Disciplina representa um tópico principal; não acrescenta um nível obrigatório à hierarquia.
 
 Após receber a lista de pendências, o usuário declarou: “Vou deixar você concluir essas pendencias de forma lógica com a contextualização que dei”.
 

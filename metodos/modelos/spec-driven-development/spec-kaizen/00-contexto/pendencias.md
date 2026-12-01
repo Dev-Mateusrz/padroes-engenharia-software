@@ -16,7 +16,7 @@ A fonte dos complementos é [decisões complementares](decisoes-complementares.m
 | CTX-P08 | Informações das aulas | Cadastro mínimo, complementos opcionais, marcações independentes e orientações de estudo sem obrigatoriedade. Ver decisões complementares. | Resolvida |
 | CTX-P09 | Cadastro e progresso dos projetos | Tópico de origem, escopo Aulas ou Consolidado, conclusão binária e informações orientativas. Ver decisões complementares. | Resolvida |
 | CTX-P10 | Alterações e histórico | Identidades preservadas, arquivamento reversível, eventos simples de conclusão e recálculo do conjunto ativo. Ver decisões complementares. | Resolvida |
-| CTX-P11 | Mapeamento do material inicial | Frontend preparado com 234 aulas e quatro projetos; Backend disponível como agrupamento vazio; fontes e ordem preservadas. Ver catálogo inicial. | Resolvida |
+| CTX-P11 | Mapeamento do material inicial | 15 disciplinas diretamente em Desenvolvimento Web, com 234 aulas e quatro projetos; fontes e ordem preservadas. Organização ajustada por escolha expressa do usuário em 01/12/2026. Ver catálogo inicial. | Resolvida |
 | CTX-P12 | Acesso e recuperação | Conta pessoal privada, persistência entre acessos, recuperação de acesso e cópia recuperável dos registros. Ver decisões complementares. | Resolvida |
 
 Fontes detalhadas: [decisões complementares](decisoes-complementares.md), [regras de progresso](regras-de-progresso.md) e [catálogo inicial](catalogo-inicial.md).

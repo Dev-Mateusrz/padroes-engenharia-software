@@ -1,6 +1,6 @@
 # Contextualização consolidada do Kaizen
 
-Etapa 1 — contexto e mapa dos repositórios. Atualizado em 30/11/2026.
+Etapa 1 — contexto e mapa dos repositórios. Atualizado em 01/12/2026.
 
 **Status: contextualização consolidada, com as 12 pendências resolvidas sob delegação do usuário.** As definições expressas e a origem dos complementos estão em [definições aprovadas e decisões delegadas](definicoes-aprovadas.md). As 15 respostas e os anexos permanecem preservados.
 
@@ -35,7 +35,7 @@ A sequência de construção é organização/aulas, progresso/preservação, pr
 
 ## Organização e estudo
 
-Uma área possui tópicos; tópicos dentro de outros são subtópicos, com profundidade variável. Aulas podem existir em qualquer tópico. Isso permite representar Desenvolvimento Web → Backend → JavaScript → Fundamentos → Aulas, sem exigir que todos os assuntos tenham o mesmo número de níveis.
+Uma área possui tópicos; tópicos dentro de outros são subtópicos, com profundidade variável. Aulas podem existir em qualquer tópico. Isso permite representar Desenvolvimento Web → JavaScript → Fundamentos → Aulas, sem exigir que todos os assuntos tenham o mesmo número de níveis. Em 01/12/2026, o usuário escolheu mostrar disciplinas diretamente na área; disciplina é a apresentação de um tópico principal, sem criar um novo tipo de cadastro.
 
 A ordem é editável e orientativa. “Continuar estudos” aponta para a primeira aula pendente nessa ordem; revisões e projetos pendentes também ficam acessíveis. O usuário pode estudar fora da ordem.
 
@@ -65,7 +65,7 @@ Fonte: CTX-P03 em [decisões complementares](decisoes-complementares.md).
 
 ## Conteúdo inicial e limites
 
-Desenvolvimento Web recebe o tópico Frontend com os 14 blocos e 169 aulas da fonte, o tópico de IA com seus seis grupos e 65 aulas e quatro projetos preparados. Backend começa como agrupamento vazio para cadastro pelo usuário. A trilha inicial não duplica os exemplos sobrepostos da entrevista nem inventa uma ementa Backend.
+Desenvolvimento Web recebe diretamente os 14 blocos do roadmap como disciplinas, com 169 aulas, e a disciplina de IA com seus seis grupos e 65 aulas, além de quatro projetos preparados. Não são preparados agrupamentos intermediários Frontend e Backend. A trilha inicial não duplica os exemplos sobrepostos da entrevista nem inventa uma ementa Backend.
 
 Os itens começam pendentes. Base, Profissional e Especialização são mapeados para Básico, Intermediário e Avançado, com edição permitida. Fontes e títulos permanecem rastreáveis; links desconhecidos ficam vazios. Detalhes: [catálogo inicial](catalogo-inicial.md).
 

@@ -1,20 +1,20 @@
 # Catálogo inicial e mapeamento das fontes
 
-Decisão CTX-P11, definida em 30/11/2026 por delegação do usuário. Este documento define a preparação dos dados, sem executar importação, gerar código ou construir os projetos de estudo.
+Decisão CTX-P11, definida em 30/11/2026 por delegação do usuário e ajustada em 01/12/2026 por escolha expressa: “Mostrar disciplinas diretamente na área”. Este documento define a preparação dos dados, sem executar importação, gerar código ou construir os projetos de estudo.
 
 ## Área e organização inicial
 
-Uma área inicial: **Desenvolvimento Web**. O tópico principal **Frontend** recebe o material real da resposta 14. O tópico principal **Backend** começa como agrupamento vazio, disponível para o usuário cadastrar seu percurso. A ordem inicial é Frontend e depois Backend, privilegiando a trilha efetivamente fornecida; o usuário pode reordenar.
+Uma área inicial: **Desenvolvimento Web**. Os 14 blocos do roadmap e o módulo de IA tornam-se tópicos principais diretamente na área, apresentados como disciplinas, na ordem das fontes. Não criar agrupamentos intermediários Frontend e Backend na preparação inicial. O usuário pode criar, reordenar e reorganizar os tópicos depois.
 
-O exemplo da resposta 5 permanece preservado como exemplo de estrutura, inclusive JavaScript e DOM sob Backend. Não tratá-lo como um segundo catálogo obrigatório nem duplicar seus conteúdos sobrepostos aos do roadmap recebido. A organização admite reproduzir esse exemplo quando o usuário desejar.
+O exemplo atualizado da resposta 5 apresenta JavaScript e HTML e CSS diretamente na área, com Fundamentos e outros agrupamentos como subtópicos. Ele orienta a hierarquia, sem constituir um segundo catálogo obrigatório. Não duplicar seus conteúdos sobrepostos aos do roadmap recebido nem dividir automaticamente os blocos originais em novas aulas.
 
-Não inventar uma trilha Backend, descrições de cursos, URLs ou registros de conclusão. O agrupamento vazio não entra na contagem de trabalho nem impede concluir o percurso ativo, conforme as [regras de progresso](regras-de-progresso.md).
+Não inventar uma trilha Backend, descrições de cursos, URLs ou registros de conclusão. Um tópico vazio criado pelo usuário não entra na contagem de trabalho nem impede concluir o percurso ativo, conforme as [regras de progresso](regras-de-progresso.md).
 
 ## Material Frontend
 
-Os 14 blocos do [texto original](referencias/14-trilha-inicial/roadmap-frontend-original.txt) viram tópicos dentro de Frontend, na ordem fornecida. Cada item de checklist vira uma aula direta do respectivo tópico, com o título original. Há 169 aulas nessa fonte.
+Os 14 blocos do [texto original](referencias/14-trilha-inicial/roadmap-frontend-original.txt) viram tópicos diretamente em Desenvolvimento Web, na ordem fornecida. Cada item de checklist vira uma aula direta do respectivo tópico, com o título original. Há 169 aulas nessa fonte. “Frontend” identifica a origem do material, sem exigir um agrupamento com esse nome no produto.
 
-| Ordem | Tópico dentro de Frontend | Nível inicial |
+| Ordem | Disciplina diretamente na área | Nível inicial |
 | --- | --- | --- |
 | 1 | Fundamentos Web — HTML e CSS | Básico |
 | 2 | JavaScript e TypeScript | Básico |
@@ -35,7 +35,7 @@ Mapear Base → Básico, Profissional → Intermediário e Especialização → 
 
 ## Módulo 15 de IA
 
-Criar **Inteligência Artificial aplicada ao desenvolvimento Front-end** como tópico 15 dentro de Frontend. A expressão “15ª área” da fonte é tratada como um bloco do roadmap, sem criar uma área do produto fora de Desenvolvimento Web.
+Criar **Inteligência Artificial aplicada ao desenvolvimento Front-end** como tópico 15 diretamente em Desenvolvimento Web. A expressão “15ª área” da fonte é tratada como um bloco do roadmap, sem criar uma área do produto fora de Desenvolvimento Web.
 
 Preservar os seis grupos como subtópicos e os 65 itens como aulas, sem duplicação:
 
@@ -48,7 +48,7 @@ Preservar os seis grupos como subtópicos e os 65 itens como aulas, sem duplica�
 | 15.5 | MCP, Skills e automações | Avançado |
 | 15.6 | Desenvolvimento e qualidade com IA | Intermediário |
 
-O tópico 15 e Frontend podem ficar sem nível único, por abrangerem níveis distintos. A ordem dos seis grupos é a da fonte; o bloco de qualidade acompanha a prática desde o início como orientação de estudo, sem impedir o percurso ordenado.
+O tópico 15 pode ficar sem nível único, por abranger níveis distintos. A ordem dos seis grupos é a da fonte; o bloco de qualidade acompanha a prática desde o início como orientação de estudo, sem impedir o percurso ordenado.
 
 Fonte: [módulo de IA recebido](referencias/14-trilha-inicial/modulo-15-ia-recebido.md). Os objetivos informados podem compor a apresentação do tópico. Os 234 itens totais começam pendentes, sem avaliações ou marcações complementares.
 

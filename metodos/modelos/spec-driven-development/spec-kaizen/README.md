@@ -25,6 +25,6 @@ As implementações permanecem nos repositórios `frontend-kaizen` e `backend-ka
 - [Mapa proposto das funcionalidades](02-features/README.md): divisão por capacidade, responsabilidades e ordem de detalhamento.
 - [Modelo de spec](_template-feature.md): objetivo, fluxos, informações, requisitos e critérios de aceite.
 
-A divisão está proposta; as specs serão produzidas e revisadas uma por vez, começando pela organização do percurso. Os documentos técnicos serão criados quando suas etapas começarem.
+A divisão está proposta; as specs serão produzidas e revisadas uma por vez. A [SPEC 001 — Organização do percurso](02-features/001-organizacao-do-percurso/spec.md) está em elaboração, com [layout e modelagem conceitual para discussão](02-features/001-organizacao-do-percurso/layout-e-modelagem.md). Em 01/12/2026, o usuário definiu disciplinas diretamente na área, conforme o catálogo atualizado. Os documentos técnicos serão criados quando suas etapas começarem.
 
 [Voltar ao índice](../README.md)

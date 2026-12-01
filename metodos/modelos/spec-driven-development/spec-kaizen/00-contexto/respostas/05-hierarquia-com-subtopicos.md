@@ -10,13 +10,11 @@ Pergunta: “Como você organizaria essa trilha de Desenvolvimento Web? Dê um e
 
 O exemplo abaixo preserva os nomes, a numeração, a ordem e as associações fornecidas pelo usuário. A apresentação foi normalizada para este arquivo, removendo apenas marcações de formatação vazias.
 
-## Área: Desenvolvimento Web
+# Área: Desenvolvimento Web
 
-### 1 Tópico Principal Backend
+## 1.JavaScript
 
-#### 1.1 JavaScript
-
-##### 1.1.1 Fundamentos
+### 1.1. Fundamentos
 
 - Aulas: Lógica de programação
 - Aulas: Variáveis: let, const e var
@@ -30,7 +28,7 @@ O exemplo abaixo preserva os nomes, a numeração, a ordem e as associações fo
 - Aulas: Template literals e interpolação
 - Projeto 1: Listagem
 
-##### 1.1.2 DOM e Interatividade
+### 1.2 DOM e Interatividade
 
 - Aulas: Manipulação do DOM
 - Aulas: Seletores e elementos HTML
@@ -42,11 +40,9 @@ O exemplo abaixo preserva os nomes, a numeração, a ordem e as associações fo
 - Aulas: Páginas dinâmicas e interatividade
 - Projeto 1: Botões Interativos
 
-### 2 Tópico Principal Frontend
+## 2. HTML e CSS
 
-#### 2.1 HTML e CSS
-
-##### 2.1.1 Fundamentos
+### 2.1 Fundamentos
 
 - Aulas: Ambiente, estrutura e estilo
 - Aulas: Estrutura básica do HTML
@@ -58,7 +54,7 @@ O exemplo abaixo preserva os nomes, a numeração, a ordem e as associações fo
 - Aulas: Box Model: margin, padding e border
 - Projeto: Site com Cores Harmonicas
 
-##### 2.1.2 Estilização e posicionamento
+### 2.2 Estilização e posicionamento
 
 - Aulas: Classes, posicionamento e Flexbox
 - Aulas: CSS Grid Layout
@@ -73,17 +69,16 @@ O exemplo abaixo preserva os nomes, a numeração, a ordem e as associações fo
 ## Definições expressas pelo usuário
 
 - Manter a organização por áreas, tópicos e aulas, ampliando-a para incluir subtópicos.
-- Permitir representar o exemplo com tópico principal, dois agrupamentos intermediários e aulas: Desenvolvimento Web → Backend → JavaScript → Fundamentos → Aulas.
-- O exemplo inclui Backend e Frontend como tópicos principais dentro de Desenvolvimento Web.
-- Cada conjunto de aulas apresentado é acompanhado de um projeto.
+- Permitir representar o exemplo com tópico principal, dois agrupamentos intermediários e aulas: Desenvolvimento Web → JavaScript → Fundamentos → Aulas.
+- O exemplo inclui tópicos de Disciplinas dentro de Desenvolvimento Web.
+- Cada conjunto de aulas dentro de uma Disciplina apresentada é acompanhado de um projeto.
 
 ## Interpretação para revisão
 
 Síntese do assistente, sem introduzir regras adicionais:
 
-- A estrutura simples da resposta 3 foi refinada: as aulas podem ficar em agrupamentos abaixo do tópico principal.
-- Os nomes e as associações foram preservados como informados, incluindo DOM e Interatividade sob Backend → JavaScript. Não houve reclassificação do exemplo.
-- A ordem apresentada foi preservada. Sua aplicação como sequência de estudo entre Backend e Frontend ainda pode ser esclarecida; não foram definidos bloqueios de avanço.
+- A estrutura simples da resposta 3 foi refinada: as aulas podem ficar em agrupamentos abaixo do tópico.
+- Os nomes e as associações foram preservados como informados, incluindo DOM e Interatividade sob JavaScript. Não houve reclassificação do exemplo.
 - O projeto aparece junto ao conjunto de aulas, mas isso não define automaticamente quais aulas ele valida nem exige um projeto em todo agrupamento.
 - A numeração apresentada identifica posições no exemplo; não estabelece identificadores técnicos nem geração automática de números.
 - O exemplo comunica a organização desejada. Sua inclusão integral como catálogo inicial ainda será discutida na pergunta 14.
