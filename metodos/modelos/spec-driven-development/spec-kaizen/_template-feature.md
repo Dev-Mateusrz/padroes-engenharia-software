@@ -1,6 +1,6 @@
 # Modelo de especificação funcional
 
-Usar este modelo ao iniciar spec.md em uma pasta de 02-features. Os campos entre colchetes são instruções de preenchimento, não requisitos. Removê-los ou resolvê-los na spec apresentada para revisão.
+Usar este modelo ao iniciar spec.md em uma pasta de 02-features. Os campos entre colchetes são instruções de preenchimento, não requisitos. Removê-los ou resolvê-los na spec apresentada para revisão. Na spec criada, substituir o link de retorno ao final por `[Voltar ao mapa de funcionalidades](../README.md)`, relativo à pasta da funcionalidade.
 
 ## Identificação
 
@@ -58,4 +58,4 @@ Usar este modelo ao iniciar spec.md em uma pasta de 02-features. Os campos entre
 
 [Confirmar que escopo, fluxos, regras, estados e aceite foram revisados e que não há decisão funcional bloqueante. A solução técnica será registrada em design.md quando o planejamento começar.]
 
-[Voltar ao mapa de funcionalidades](02-features/README.md)
+[Voltar às specs](README.md)
