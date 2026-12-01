@@ -20,4 +20,11 @@ A versão anterior serve para consulta e reutilização seletiva de ideias. Seus
 
 As implementações permanecem nos repositórios `frontend-kaizen` e `backend-kaizen`. O próximo passo é detalhar as funcionalidades do novo contexto. Arquitetura, planos técnicos, tarefas e implementação serão tratados nas etapas correspondentes.
 
+## Detalhamento funcional
+
+- [Mapa proposto das funcionalidades](02-features/README.md): divisão por capacidade, responsabilidades e ordem de detalhamento.
+- [Modelo de spec](_template-feature.md): objetivo, fluxos, informações, requisitos e critérios de aceite.
+
+A divisão está proposta; as specs serão produzidas e revisadas uma por vez, começando pela organização do percurso. Os documentos técnicos serão criados quando suas etapas começarem.
+
 [Voltar ao índice](../README.md)
