@@ -1,8 +1,8 @@
 # Mapa dos repositórios
 
-Localização oficial decidida pelo usuário na conversa. Estrutura examinada em 29/11/2026; registro consolidado em 30/11/2026.
+Localização oficial decidida pelo usuário na conversa. Estrutura examinada em 29/11/2026; registro consolidado em 30/11/2026 e referências locais conferidas em 01/12/2026.
 
-Os caminhos abaixo partem da pasta local `D:/Área da Internet/GitHub/Repositórios/Pessoal/`.
+Os caminhos abaixo são relativos à pasta que contém o checkout `padroes-engenharia-software/` e a pasta agrupadora `projeto-kaizen/`. A raiz pode variar entre máquinas; manter esses dois diretórios lado a lado permite usar as referências relativas dos arquivos de instruções.
 
 | Caminho | Responsabilidade |
 | --- | --- |
@@ -13,7 +13,7 @@ Os caminhos abaixo partem da pasta local `D:/Área da Internet/GitHub/Repositór
 | `projeto-kaizen/frontend-kaizen/` | Repositório destinado à interface. |
 | `projeto-kaizen/backend-kaizen/` | Repositório destinado ao servidor e à persistência. |
 
-Na inspeção de 29/11/2026, frontend e backend tinham apenas `AGENTS.md` versionado, sem código de aplicação ou comandos definidos. Os apontamentos das instruções locais foram atualizados para a nova fonte oficial. Cada checkout mantém seu próprio versionamento.
+Na inspeção de 29/11/2026, frontend e backend tinham apenas `AGENTS.md` versionado nos checkouts examinados, sem código de aplicação ou comandos definidos. Em 01/12/2026, o frontend já mantinha esse arquivo na `main`; no backend, ele existia em `develop` e foi incluído na `main` com os links corrigidos. As instruções agora apontam ao checkout `padroes-engenharia-software`, na fonte oficial indicada acima. Cada checkout mantém seu próprio versionamento.
 
 ## Remotos configurados
 
