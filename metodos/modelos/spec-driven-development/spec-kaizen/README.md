@@ -22,9 +22,10 @@ As implementações permanecem nos repositórios `frontend-kaizen` e `backend-ka
 
 ## Detalhamento funcional
 
-- [Mapa proposto das funcionalidades](02-features/README.md): divisão por capacidade, responsabilidades e ordem de detalhamento.
-- [Modelo de spec](_template-feature.md): objetivo, fluxos, informações, requisitos e critérios de aceite.
+- [Mapa proposto das funcionalidades](02-features/README.md): divisão por capacidade, responsabilidades e fluxo de documentação a partir do Figma.
+- [Modelo de spec](_template-feature.md): referência para descrever objetivo, fluxos, informações, requisitos e critérios de aceite de cada parte.
+- [001 — Estrutura principal](02-features/001-organizacao-do-percurso/estrutura-principal.md): contextualização exclusiva da composição visual do layout V1.1 — Estrutura Principal no Figma.
 
-A divisão está proposta; as specs serão produzidas e revisadas uma por vez. A [SPEC 001 — Organização do percurso](02-features/001-organizacao-do-percurso/spec.md) está em elaboração, com [layout e modelagem conceitual para discussão](02-features/001-organizacao-do-percurso/layout-e-modelagem.md). Em 01/12/2026, o usuário definiu disciplinas diretamente na área, conforme o catálogo atualizado. Os documentos técnicos serão criados quando suas etapas começarem.
+A divisão está proposta. Em 02/12/2026, o usuário definiu que desenvolverá as funcionalidades parte a parte no Figma e que os arquivos `.md` serão escritos a partir dessas partes. O detalhamento anterior da Organização do percurso foi removido para recomeçar por esse fluxo. O layout V1.1 — Estrutura Principal tem sua composição visual documentada; os demais layouts terão documentação independente. A contextualização e as decisões já registradas permanecem como base. Os documentos técnicos serão criados quando suas etapas começarem.
 
 [Voltar ao índice](../README.md)
