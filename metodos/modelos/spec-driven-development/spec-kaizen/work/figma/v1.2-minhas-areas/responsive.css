@@ -1,0 +1,390 @@
+:root {
+  --page-gutter: clamp(24px, 2.5vw, 40px);
+}
+
+body {
+  font-size: 15px;
+}
+
+.app-shell {
+  grid-template-columns: 256px minmax(0, 1fr);
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+.workspace-main,
+.page-title > div,
+.topic-card,
+.new-card {
+  min-width: 0;
+}
+
+.content {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: clamp(28px, 2.5vw, 40px) var(--page-gutter) 64px;
+}
+
+.topbar {
+  padding-inline: var(--page-gutter);
+}
+
+.topic-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 1.5vw, 22px);
+}
+
+[data-area-card] {
+  cursor: pointer;
+}
+
+h1 {
+  font-size: 32px;
+}
+
+.page-title p,
+.side-link,
+.breadcrumb,
+.tab,
+.btn,
+.control,
+.search-field input {
+  font-size: 13px;
+}
+
+.eyebrow,
+.side-label,
+.item-type,
+.stat-label,
+.badge,
+.tab .badge {
+  font-size: 11px;
+}
+
+.tree-link,
+.result-line,
+.overview-note,
+.locked-notice,
+.locked-card-footer,
+.content-counts,
+.v3-card .card-numbers {
+  font-size: 12px;
+}
+
+.stat-value {
+  font-size: 21px;
+}
+
+.overview-note {
+  max-width: 280px;
+}
+
+.v3-card {
+  min-height: 340px;
+  padding: 24px;
+}
+
+.v3-card .card-title {
+  font-size: 17px;
+}
+
+.v3-card .card-description {
+  font-size: 14px;
+}
+
+.locked-badge {
+  font-size: 11px;
+}
+
+.btn,
+.search-field input {
+  min-height: 40px;
+}
+
+.search-field > .icon {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.page-title h1,
+.card-title,
+.breadcrumb .current {
+  overflow-wrap: anywhere;
+}
+
+.preview-drawer[open] {
+  width: clamp(440px, 38vw, 560px);
+  max-width: 100vw;
+}
+
+dialog:not(.preview-drawer) {
+  max-width: calc(100vw - 32px);
+  max-height: calc(100dvh - 32px);
+}
+
+@media (max-width: 1200px) {
+  .topic-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1150px) {
+  .app-shell {
+    grid-template-columns: 224px minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 800px) {
+  :root {
+    --page-gutter: 20px;
+  }
+
+  .app-shell {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .content {
+    padding-top: 24px;
+    padding-bottom: 48px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  .topbar {
+    padding-inline: var(--page-gutter);
+  }
+
+  .tabs {
+    overflow-x: auto;
+  }
+
+  .tab {
+    flex-shrink: 0;
+  }
+}
+
+@media (max-width: 700px) {
+  .preview-drawer[open] {
+    width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .topic-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  :root {
+    --page-gutter: 18px;
+  }
+
+  .page-title {
+    align-items: flex-start;
+  }
+}
+
+/* Area cards have their own hierarchy; discipline and lesson cards stay independent. */
+.topic-grid.area-grid {
+  grid-template-columns: repeat(2, minmax(0, 440px));
+  align-items: stretch;
+}
+
+.v3-card.area-card {
+  position: relative;
+  min-height: 280px;
+  padding: 28px;
+  border-color: #d8e4dd;
+  border-radius: 16px;
+  box-shadow: 0 3px 12px #244b3706;
+}
+
+.area-card:hover,
+.area-card:focus-within {
+  border-color: #89b29c;
+  box-shadow: 0 8px 28px #244b3710;
+}
+
+.area-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.area-card-heading .topic-symbol {
+  width: 52px;
+  height: 52px;
+  flex: none;
+  border-radius: 13px;
+  background: #edf5ef;
+  color: var(--brand);
+}
+
+.area-card-heading .topic-symbol.blue { background: #eef3fb; color: #5378a0; }
+.area-card-heading .topic-symbol.amber { background: #fbf5e8; color: #967333; }
+.area-card-heading .topic-symbol .icon { width: 25px; height: 25px; }
+
+.area-card-title {
+  flex: 1;
+  min-width: 0;
+  font-size: clamp(21px, 1.65vw, 26px);
+  font-weight: 650;
+  line-height: 1.3;
+  letter-spacing: -.5px;
+  overflow-wrap: anywhere;
+}
+
+.area-card-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  z-index: 1;
+}
+
+.area-card-link:focus-visible { outline: none; }
+.area-card-link:focus-visible::after { outline: 3px solid #5a9a7b; outline-offset: 4px; }
+.area-card .card-tools { position: relative; z-index: 2; flex: none; }
+.area-card .card-tools .icon-btn { width: 36px; height: 36px; border-radius: 9px; }
+
+.area-card-description {
+  margin-top: 18px;
+  font-size: 16px;
+  line-height: 1.65;
+  color: #5d7166;
+  overflow-wrap: anywhere;
+}
+
+.area-card-progress { margin-top: auto; padding-top: 24px; }
+.area-card-progress-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
+.area-card-progress-heading > span { color: #536e5e; font-size: 13px; font-weight: 550; }
+.area-card-progress-heading > strong { color: var(--brand); font-size: 19px; font-weight: 650; font-variant-numeric: tabular-nums; }
+.area-card-progress .meter { height: 7px; background: #edf2ee; }
+.area-card-progress .meter span { background: var(--brand); border-radius: inherit; }
+.area-card-progress > p { margin-top: 9px; color: #6a7e72; font-size: 12px; }
+
+.area-grid > .new-card { min-height: 280px; border-radius: 16px; padding: 24px; }
+.area-grid > .new-card strong { font-size: 17px; }
+.area-grid > .new-card span { font-size: 13px; }
+
+@media (max-width: 1100px) {
+  .topic-grid.area-grid { grid-template-columns: minmax(0, 440px); }
+  .area-grid > .new-card { min-height: 180px; }
+}
+
+@media (max-width: 500px) {
+  .v3-card.area-card { padding: 22px; min-height: 280px; }
+  .area-card-heading { gap: 11px; }
+  .area-card-heading .topic-symbol { width: 44px; height: 44px; border-radius: 11px; }
+  .area-card-heading .topic-symbol .icon { width: 22px; height: 22px; }
+  .area-card-title { font-size: 21px; }
+  .area-card-description { font-size: 15px; }
+}
+
+/* Area summary is available on hover and keyboard focus. */
+.area-status { display: inline-flex; align-items: center; align-self: flex-start; gap: 6px; border-radius: 6px; padding: 4px 8px; background: #f5f2e9; color: #78673b; font-size: 11px; line-height: 1.5; font-weight: 600; }
+.area-status::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; flex: none; }
+.area-status.is-done { background: #eaf5ee; color: #276b4d; }
+.area-card > .area-status { margin-top: 14px; }
+.area-card > .area-card-description { margin-top: 12px; }
+.area-hover-preview .hover-preview-head { padding: 20px; gap: 12px; }
+.area-hover-preview .hover-preview-head h3 { font-size: 17px; line-height: 1.4; margin: 0 0 8px; }
+.area-hover-preview .hover-preview-content { padding: 18px 20px; gap: 18px; }
+.area-hover-preview .hover-summary { display: block; font-size: 13px; line-height: 1.65; overflow-wrap: anywhere; }
+.area-hover-totals { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; border: 1px solid #e2ebe5; background: #f5f9f6; border-radius: 9px; padding: 14px 8px; text-align: center; }
+.area-hover-totals strong { display: block; font-size: 23px; line-height: 1.2; font-variant-numeric: tabular-nums; color: #2b4c3b; }
+.area-hover-totals span { display: block; margin-top: 6px; font-size: 10px; line-height: 1.4; color: #617769; }
+.area-hover-contents h4 { font-size: 12px; font-weight: 600; margin-bottom: 8px; }
+.area-hover-child { display: flex; align-items: center; gap: 9px; padding: 10px 0; border-bottom: 1px solid #edf1ee; font-size: 12px; line-height: 1.5; color: #41614e; }
+.area-hover-child > span { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.area-hover-child .icon { width: 15px; height: 15px; flex: none; color: #789783; }
+.area-hover-child small { display: block; margin-top: 2px; font-size: 10px; color: #7a8b80; }
+.area-hover-child.is-locked { color: #728277; }
+a.area-hover-child:hover { color: #1e6b50; background: #f6faf7; }
+.area-hover-more { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; color: #1e6b50; }
+.area-hover-more .icon { width: 14px; height: 14px; }
+.area-hover-more:focus-visible, a.area-hover-child:focus-visible { outline: 2px solid #5a9a7b; outline-offset: 3px; border-radius: 3px; }
+
+/* Area editor uses the same card hierarchy as Minhas áreas. */
+dialog.editor-modal:has(.area-editor) { width: min(920px, calc(100vw - 32px)); }
+.area-editor .modal-head { padding: 28px 30px 24px; }
+.area-editor-heading { display: flex; gap: 14px; align-items: center; min-width: 0; }
+.area-editor-symbol { display: grid; place-items: center; width: 48px; height: 48px; flex: none; background: #edf5ef; border: 1px solid #e0eae3; border-radius: 12px; color: var(--brand); }
+.area-editor-symbol .icon { width: 24px; height: 24px; }
+.area-editor-header h2 { font-size: 23px; line-height: 1.3; letter-spacing: -.5px; }
+.area-editor-header p { font-size: 13px; line-height: 1.6; max-width: 440px; }
+.area-editor-header > .icon-btn { flex: none; }
+.area-editor-layout { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); padding: 28px 30px; gap: 30px; min-height: 0; }
+.area-editor .editor-fields { gap: 24px; align-content: start; }
+.area-editor .field { font-size: 13px; gap: 9px; }
+.area-editor .field > span { display: flex; align-items: center; gap: 5px; }
+.area-editor .field .optional { margin-left: auto; font-size: 11px; }
+.area-editor .field input, .area-editor .field textarea { font-size: 14px; border-radius: 9px; padding: 12px 14px; }
+.area-editor .field input { min-height: 46px; }
+.area-editor .field textarea { min-height: 112px; }
+.area-editor .field small { font-size: 11px; line-height: 1.5; }
+.area-color-fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+.area-color-fieldset legend { font-size: 13px; font-weight: 550; }
+.area-color-fieldset > p { font-size: 11px; line-height: 1.5; color: #6c8072; margin: 6px 0 12px; }
+.area-color-options { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.area-color-option { --area-color: #1e6b50; --area-tint: #edf5ef; position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 9px; padding: 13px; border: 1px solid #dbe5df; border-radius: 10px; font-size: 12px; cursor: pointer; }
+.area-color-option[data-color="blue"] { --area-color: #5378a0; --area-tint: #eef3fb; }
+.area-color-option[data-color="amber"] { --area-color: #967333; --area-tint: #fbf5e8; }
+.area-color-option input { position: absolute; top: 12px; right: 10px; width: 14px; height: 14px; accent-color: var(--area-color); }
+.area-color-option:has(input:checked) { border-color: var(--area-color); background: var(--area-tint); box-shadow: 0 0 0 1px var(--area-color); }
+.area-color-option:has(input:focus-visible) { outline: 3px solid #5a9a7b; outline-offset: 3px; }
+.area-color-symbol { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 7px; background: var(--area-tint); color: var(--area-color); }
+.area-color-symbol .icon { width: 19px; height: 19px; }
+.area-draft-column { align-self: start; padding: 20px; border-radius: 13px; border: 1px solid #e3ebe5; background: #f5f8f5; min-width: 0; }
+.area-draft-heading { margin-bottom: 18px; }
+.area-draft-heading > span { font-size: 13px; font-weight: 600; color: #3b5d49; }
+.area-draft-heading > p { font-size: 11px; line-height: 1.5; color: #708274; margin-top: 4px; }
+.area-draft-card.v3-card { min-height: 280px; padding: 20px; border-radius: 12px; box-shadow: 0 3px 12px #244b3706; }
+.area-draft-card .area-card-heading { gap: 10px; }
+.area-draft-card .topic-symbol { width: 40px; height: 40px; border-radius: 10px; }
+.area-draft-card .topic-symbol .icon { width: 21px; height: 21px; }
+.area-draft-card .area-card-title { font-size: 18px; letter-spacing: -.3px; }
+.area-draft-card .area-card-description { font-size: 13px; line-height: 1.65; white-space: pre-wrap; }
+.area-draft-card .area-card-progress-heading > span { font-size: 11px; }
+.area-draft-card .area-card-progress-heading > strong { font-size: 16px; }
+.area-draft-card .area-card-progress > p { font-size: 10px; }
+.area-editor-footer { padding: 20px 30px; background: #fff; }
+.area-editor-hint { display: flex; gap: 7px; align-items: center; font-size: 11px; line-height: 1.5; color: #708274; max-width: 270px; }
+.area-editor-hint .icon { width: 15px; height: 15px; flex: none; }
+.area-editor-footer .row { flex: none; }
+.area-editor-footer .btn { min-height: 42px; font-size: 13px; padding: 10px 16px; }
+@media (max-width: 700px) {
+  .area-editor .modal-head { padding: 22px; }
+  .area-editor-symbol { display: none; }
+  .area-editor-header h2 { font-size: 21px; }
+  .area-editor-layout { grid-template-columns: 1fr; padding: 22px; gap: 24px; }
+  .area-draft-column { padding: 16px; }
+  .area-editor-footer { padding: 16px 22px; justify-content: flex-end; }
+  .area-editor-hint { display: none; }
+}
+@media (max-width: 380px) {
+  .area-editor-layout, .area-editor .modal-head { padding: 18px; }
+  .area-color-options { gap: 8px; }
+  .area-color-option { padding: 10px; }
+  .area-color-option input { right: 7px; top: 9px; }
+  .area-draft-column { padding: 12px; }
+  .area-draft-card.v3-card { padding: 16px; }
+}
+
+.delete-area-dialog { width: min(500px, calc(100vw - 32px)); }
+.delete-area-dialog .modal-head { padding: 24px; }
+.delete-area-dialog .modal-head h2 { font-size: 22px; }
+.delete-area-dialog .modal-head .topic-symbol { color: #ad5246; background: #fbefec; }
+.delete-area-body { gap: 16px; padding: 24px; font-size: 14px; line-height: 1.6; color: #617367; }
+.delete-area-name { font-size: 17px; line-height: 1.4; font-weight: 600; color: #2b4c3b; overflow-wrap: anywhere; }
+.delete-area-counts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; padding: 16px 12px; border-radius: 9px; background: #f7f9f7; border: 1px solid #e3ebe5; text-align: center; }
+.delete-area-counts strong { display: block; font-size: 23px; line-height: 1.3; color: #365340; font-variant-numeric: tabular-nums; }
+.delete-area-counts span { font-size: 11px; }
+.delete-area-undo { font-size: 12px; }
+.delete-area-dialog .modal-foot { justify-content: flex-end; background: #fff; }
+.delete-area-dialog .btn { min-height: 42px; font-size: 13px; }
+.delete-area-dialog .btn.danger:hover { background: #974638; border-color: #974638; }
