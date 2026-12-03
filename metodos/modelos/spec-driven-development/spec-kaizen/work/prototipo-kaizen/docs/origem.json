@@ -1,0 +1,19 @@
+{
+  "layout": "V1.2 — Estrutura Minhas Áreas",
+  "source": "../../figma/v1.2-minhas-areas",
+  "created": "2026-12-03",
+  "kind": "Cópia local reorganizada; sem consulta ou sincronização com o Figma remoto",
+  "sha256": {
+    "app.js": "161d0a9ef58b41f8760199ca226b69ffc7d2a92169242d47fe1d5301c20b48d1",
+    "data.js": "3a0b49ba0f3e4fee5e88787fc807292ed790bf1324e898b1103529f45ecbec49",
+    "domain.js": "98f8a4b4792eaf5984f6741ed811128cdf054d0a48731267cc48f2194533d83e",
+    "views.js": "817f257b241bca5526c1458de0fe160938272018489a6e4f8f3a0590949179fd",
+    "study-views.js": "4fed581fa2438050fa5d33735d0b8e77843104a8422d80337e453b436b39a6ae",
+    "hover-preview.js": "d3838bc19e8be57a47ac7eefe212b6a8cf1f34b03e004ed3bbfbbb1b1805288a",
+    "index.html": "1f3b6eb01b3ed249a1f109a5ea3478a9121f7c9b525046e6fc9e15c8ea9d5333",
+    "styles.css": "29c3670a1fbb57ff14f1ddb2bdfc3cc92202aa72dbff0e9bb0f98a144897d0b2",
+    "refinements.css": "cd202710373cf728c9ae32a14051216df7877c5d581e1ef09654029adfe9636f",
+    "study.css": "2c4c12c89fde7afcec9a9b05fc823eacc89f80aabae91e52c902f5d1fb41df28",
+    "responsive.css": "228f7feafa5bf9f343e745f7638c76bd849d9f3131a3caef55873331a11b1147"
+  }
+}

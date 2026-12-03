@@ -1,0 +1,39 @@
+{
+  "destination": "C:\\Users\\Mateus Rodrigues\\Documents\\Repositórios Github\\Pessoal\\padroes-engenharia-software\\metodos\\modelos\\spec-driven-development\\spec-kaizen",
+  "originals": {
+    "02-features/001-organizacao-do-percurso/spec.md": "7eea022805b4b6271696f99265f75ae5be27b53b0b3aa498bafc9479084acd94",
+    "02-features/001-organizacao-do-percurso/layout-e-modelagem.md": "b4ad9ff353c217c3d454f799476662a50fe0132f226e532f000ac289e4a3a70e",
+    "02-features/README.md": "f2f9012aec4ad0c032dba0a8484f2419f8602235dccd0497984d9d26d6a57e45"
+  },
+  "outputs": [
+    "02-features/001-organizacao-do-percurso/01-estrutura-e-areas.md",
+    "02-features/001-organizacao-do-percurso/02-topicos-e-subtopicos.md",
+    "02-features/001-organizacao-do-percurso/03-aulas-e-materiais.md",
+    "02-features/001-organizacao-do-percurso/04-paginas-e-navegacao.md",
+    "02-features/001-organizacao-do-percurso/05-busca-filtros-e-exibicao.md",
+    "02-features/001-organizacao-do-percurso/06-ordem-e-reorganizacao.md",
+    "02-features/001-organizacao-do-percurso/07-movimentacao.md",
+    "02-features/001-organizacao-do-percurso/08-arquivamento-restauracao-e-historico.md",
+    "02-features/001-organizacao-do-percurso/09-formularios-e-validacoes.md",
+    "02-features/001-organizacao-do-percurso/10-detalhes-e-previas.md",
+    "02-features/001-organizacao-do-percurso/11-trilha-inicial.md",
+    "02-features/001-organizacao-do-percurso/12-preservacao-falhas-e-integracoes.md",
+    "02-features/001-organizacao-do-percurso/layout-e-modelagem.md",
+    "02-features/001-organizacao-do-percurso/spec.md",
+    "02-features/README.md"
+  ],
+  "new_files": [
+    "02-features/001-organizacao-do-percurso/01-estrutura-e-areas.md",
+    "02-features/001-organizacao-do-percurso/02-topicos-e-subtopicos.md",
+    "02-features/001-organizacao-do-percurso/03-aulas-e-materiais.md",
+    "02-features/001-organizacao-do-percurso/04-paginas-e-navegacao.md",
+    "02-features/001-organizacao-do-percurso/05-busca-filtros-e-exibicao.md",
+    "02-features/001-organizacao-do-percurso/06-ordem-e-reorganizacao.md",
+    "02-features/001-organizacao-do-percurso/07-movimentacao.md",
+    "02-features/001-organizacao-do-percurso/08-arquivamento-restauracao-e-historico.md",
+    "02-features/001-organizacao-do-percurso/09-formularios-e-validacoes.md",
+    "02-features/001-organizacao-do-percurso/10-detalhes-e-previas.md",
+    "02-features/001-organizacao-do-percurso/11-trilha-inicial.md",
+    "02-features/001-organizacao-do-percurso/12-preservacao-falhas-e-integracoes.md"
+  ]
+}
