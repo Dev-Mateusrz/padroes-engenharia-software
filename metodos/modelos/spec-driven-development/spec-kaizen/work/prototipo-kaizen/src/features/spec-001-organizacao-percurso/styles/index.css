@@ -1,0 +1,8 @@
+@import './reference/base.css';
+@import './reference/refinements.css';
+@import '../aulas/styles/study.css';
+@import './reference/responsive.css';
+@import '../areas/styles/areas.css';
+@import '../formularios/styles/theme-editor.css';
+@import '../aulas/styles/lesson-editor.css';
+@import '../areas/styles/theme-count.css';

@@ -1,0 +1,330 @@
+/* Lesson creation shares the compact editor and location picker. */
+.lesson-editor-fields {
+  display: grid;
+  align-content: start;
+  gap: 16px;
+  min-width: 0;
+}
+.lesson-editor-tabs {
+  display: flex;
+  gap: 4px;
+  border-bottom: 1px solid #e0e8df;
+  padding-bottom: 6px;
+}
+.lesson-editor-tabs > button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border: none;
+  background: transparent;
+  padding: 9px 12px;
+  border-radius: 7px;
+  font-size: 13px;
+  color: #6b7f70;
+}
+.lesson-editor-tabs > button[aria-selected='true'] {
+  background: #eaf3eb;
+  color: #2e6549;
+  font-weight: 600;
+}
+.lesson-editor-tabs .icon {
+  width: 16px;
+  height: 16px;
+}
+.lesson-editor-tabs [data-lesson-material-count] {
+  padding: 1px 5px;
+  font-size: 10px;
+  border-radius: 4px;
+  background: #e9eeea;
+}
+.lesson-editor-info {
+  display: grid;
+  gap: 15px;
+}
+.lesson-source-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 12px;
+}
+.lesson-editor .lesson-source-fields .field > span {
+  min-height: 32px;
+}
+.lesson-editor .lesson-description textarea {
+  min-height: 72px;
+  height: 72px;
+}
+.lesson-editor-materials {
+  min-height: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.lesson-editor [role='tabpanel'][hidden],
+.lesson-editor #materials-empty[hidden] {
+  display: none;
+}
+.lesson-materials-heading {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 12px;
+}
+.lesson-materials-heading > div {
+  min-width: 0;
+}
+.lesson-materials-heading h3 {
+  font-size: 14px;
+  color: #345d43;
+}
+.lesson-materials-heading p {
+  margin-top: 7px;
+  font-size: 12px;
+  color: #718272;
+  line-height: 1.5;
+}
+.lesson-materials-heading .btn {
+  flex: none;
+}
+.lesson-materials-list {
+  max-height: 290px;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 2px;
+}
+.lesson-materials-empty {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  gap: 10px;
+  border: 1px dashed #ccdccd;
+  border-radius: 10px;
+  background: #f8faf6;
+  padding: 34px 24px;
+  color: #607e64;
+}
+.lesson-materials-empty > .icon {
+  width: 28px;
+  height: 28px;
+  opacity: 0.7;
+}
+.lesson-materials-empty strong {
+  font-size: 14px;
+  font-weight: 600;
+}
+.lesson-materials-empty p {
+  max-width: 250px;
+  font-size: 12px;
+  line-height: 1.6;
+  color: #7a8b7a;
+}
+.lesson-editor .material-row {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr) 32px;
+  gap: 7px;
+  padding: 8px 0;
+  margin: 0;
+  border-bottom: 1px solid #e7eee5;
+}
+.lesson-editor .material-row .field input {
+  font-size: 12px;
+  min-height: 40px;
+  padding: 8px;
+}
+.lesson-preview-status {
+  display: inline-flex;
+  gap: 5px;
+  align-items: center;
+  color: #7c744f;
+  background: #f7f3e6;
+  border-radius: 5px;
+  font-size: 11px;
+  margin-top: 16px;
+  padding: 4px 7px;
+}
+.lesson-preview-status .icon {
+  width: 12px;
+  height: 12px;
+}
+.lesson-preview-source {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 18px;
+  font-size: 12px;
+  color: #657d69;
+}
+.lesson-preview-source > .icon {
+  width: 17px;
+  height: 17px;
+  flex: none;
+}
+.lesson-preview-source > span {
+  min-width: 0;
+}
+.lesson-preview-source strong {
+  font-weight: 500;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+.lesson-preview-source small {
+  display: block;
+  font-size: 11px;
+  color: #8b9a8c;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  margin-top: 5px;
+}
+.lesson-location-hint {
+  font-size: 11px;
+  line-height: 1.5;
+  margin-top: 12px;
+  color: #806d41;
+}
+@media (max-width: 700px) {
+  .lesson-editor .theme-editor-layout {
+    gap: 12px;
+    padding: 14px;
+  }
+  .lesson-editor-fields {
+    gap: 10px;
+  }
+  .lesson-editor-tabs {
+    padding-bottom: 5px;
+  }
+  .lesson-editor-tabs > button {
+    font-size: 12px;
+    padding: 7px 10px;
+  }
+  .lesson-editor-info {
+    gap: 10px;
+  }
+  .lesson-editor .field > span {
+    min-height: 18px;
+  }
+  .lesson-editor .lesson-description textarea {
+    min-height: 56px;
+    height: 56px;
+  }
+  .lesson-source-fields {
+    gap: 10px;
+  }
+  .lesson-editor .lesson-source-fields .field > span {
+    min-height: 32px;
+  }
+  .lesson-editor .theme-location-trigger {
+    padding: 9px;
+  }
+  .lesson-preview-status {
+    display: none;
+  }
+  .lesson-preview-source {
+    margin-top: 10px;
+    font-size: 11px;
+  }
+  .lesson-preview-source small {
+    display: none;
+  }
+  .lesson-editor-materials {
+    min-height: 325px;
+    gap: 12px;
+  }
+  .lesson-materials-heading {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .lesson-materials-heading h3 {
+    font-size: 13px;
+  }
+  .lesson-materials-heading p {
+    font-size: 11px;
+  }
+  .lesson-materials-list {
+    max-height: 230px;
+  }
+  .lesson-materials-empty {
+    padding: 25px 16px;
+  }
+  .lesson-editor .material-row {
+    grid-template-columns: minmax(0, 1fr) 32px;
+  }
+  .lesson-editor .material-row > label:first-child {
+    grid-column: 1;
+  }
+  .lesson-editor .material-row > label:nth-child(2) {
+    grid-column: 1;
+  }
+  .lesson-editor .material-row > .icon-btn {
+    grid-column: 2;
+    grid-row: 1 / 3;
+  }
+}
+
+.lesson-editor .lesson-description {
+  margin: 0;
+}
+.lesson-editor .theme-location-trigger strong {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+.lesson-editor .theme-editor-layout {
+  padding: 20px 24px;
+}
+@media (max-width: 700px) {
+  .lesson-editor .theme-editor-layout {
+    padding: 14px;
+  }
+}
+
+@media (max-width: 700px) {
+  .lesson-editor-info {
+    gap: 8px;
+  }
+  .lesson-editor .lesson-source-fields .field > span {
+    min-height: 18px;
+  }
+  .lesson-editor .theme-location-trigger strong {
+    display: block;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+  .lesson-preview-source {
+    display: none;
+  }
+}
+
+@media (max-width: 700px) {
+  .lesson-editor .theme-editor-layout {
+    padding: 12px 14px;
+  }
+  .lesson-editor .lesson-source-fields .field > span {
+    white-space: nowrap;
+    font-size: 11px;
+  }
+  .lesson-editor .lesson-source-fields .optional {
+    font-size: 9px;
+  }
+  .lesson-editor-fields {
+    gap: 8px;
+  }
+  .lesson-preview {
+    padding: 10px;
+  }
+  .lesson-preview > h3 {
+    margin-bottom: 7px;
+  }
+  .lesson-preview .theme-preview-hint {
+    margin-top: 7px;
+  }
+}
+
+@media (max-width: 700px) {
+  .lesson-location-hint {
+    display: none;
+  }
+}

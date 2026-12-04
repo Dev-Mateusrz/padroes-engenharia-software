@@ -1,12 +1,16 @@
+import { architectureRule } from './scripts/architecture-rules.js';
 export default [
   { ignores: ['dist/**', 'node_modules/**', '.npm-cache/**'] },
   {
-    files: ['**/*.js'],
+    files: ['**/*.js', '**/*.mjs'],
+    plugins: { architecture: { rules: { boundaries: architectureRule } } },
     languageOptions: {
       ecmaVersion: 'latest',
       sourceType: 'module',
       globals: Object.fromEntries(
         [
+          'console',
+          'process',
           'window',
           'document',
           'location',
@@ -14,6 +18,8 @@ export default [
           'localStorage',
           'URL',
           'Image',
+          'Event',
+          'performance',
           'FormData',
           'CSS',
           'matchMedia',
@@ -27,6 +33,7 @@ export default [
     },
     rules: {
       'no-undef': 'error',
+      'architecture/boundaries': 'error',
       'no-unreachable': 'error',
       'no-duplicate-imports': 'error',
     },

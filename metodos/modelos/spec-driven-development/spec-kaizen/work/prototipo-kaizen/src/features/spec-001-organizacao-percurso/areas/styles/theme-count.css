@@ -1,0 +1,20 @@
+.detail-section .section-heading #area-organization-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.area-theme-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  height: 28px;
+  padding: 0 8px;
+  border-radius: 7px;
+  background: #edf3ed;
+  color: #55725d;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1;
+}
