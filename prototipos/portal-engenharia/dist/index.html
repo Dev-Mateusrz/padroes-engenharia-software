@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17243b">
+  <meta name="description" content="Nexo: protótipo de um portal interno para conectar padrões, modelos e percursos de engenharia ao desenvolvimento de produtos.">
+  <title>Nexo — Portal de Engenharia</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%232e61ec'/%3E%3Cpath d='M11 28V12h4l10 16h4V12' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-action="skip-content">Pular para o conteúdo</a>
+  <aside class="sidebar" id="sidebar" aria-label="Navegação principal">
+    <a href="#inicio" class="brand" aria-label="Nexo, início"><span class="brand-mark">n</span><span>nexo<span class="brand-sub">ENGENHARIA EM PRÁTICA</span></span></a>
+    <div class="workspace-label"><span class="workspace-avatar">E</span><div>Workspace da equipe<small>Portal de engenharia</small></div></div>
+    <p class="nav-label">EXPLORAR</p>
+    <nav id="navigation"></nav>
+    <div class="sidebar-note"><span class="note-icon" data-icon="spark"></span><strong>Um jeito compartilhado<br>de construir.</strong><p>Conhecimento que vira prática, uma entrega de cada vez.</p><button class="text-light" data-action="about">Sobre este protótipo</button></div>
+    <div class="sidebar-bottom"><span class="avatar">EQ</span><div>Time de desenvolvimento<small>Workspace demonstrativo</small></div></div>
+  </aside>
+  <div class="sidebar-overlay" id="sidebar-overlay"></div>
+  <div class="shell">
+    <header class="topbar">
+      <div class="breadcrumb"><button class="icon-button mobile-menu" aria-label="Abrir navegação" aria-expanded="false" id="menu-button" data-action="menu"><span data-icon="menu"></span></button><span class="breadcrumb-root">Workspace</span><span class="breadcrumb-divider">/</span><span id="breadcrumb-current">Visão geral</span></div>
+      <div class="topbar-actions"><button class="search-trigger" data-action="search" aria-label="Buscar no portal"><span data-icon="search"></span><span>Buscar no portal</span><kbd>Ctrl K</kbd></button><span class="demo-pill">Protótipo interativo</span></div>
+    </header>
+    <main id="main" tabindex="-1"></main>
+    <footer class="footer"><span><b>nexo</b> · O ponto de encontro da engenharia.</span><span>Dados de exemplo · Alterações salvas neste navegador</span></footer>
+  </div>
+  <dialog id="modal" aria-labelledby="modal-title"><div id="modal-content"></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
