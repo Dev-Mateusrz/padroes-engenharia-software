@@ -15,7 +15,7 @@ As regras continuam nas [seis specs](02-features/README.md), na [contextualizaç
 | Item | Estado em 14/12/2026 |
 | --- | --- |
 | Contexto | Consolidado; decisões complementares e ajustes RP-01 a RP-10 registrados. |
-| Specs 001–006 | Detalhadas para revisão funcional em 13/12/2026. |
+| Specs 001–006 | Detalhadas em 13/12/2026; 001/002/003/006 e mapa atualizados em 14/12/2026 conforme os quatro commits de referência. |
 | Protótipo | Referência experimental com cobertura parcial; consultar a [revisão](00-contexto/revisao-prototipo-2026-12-13.md). |
 | Frontend e backend definitivos | Checkouts locais com `AGENTS.md` e pastas `specs/` vazias; sem código de aplicação ou comandos definidos. |
 | Design e tarefas técnicas | Ainda não preparados nas specs oficiais. |
@@ -150,6 +150,8 @@ Ainda sem execução do produto definitivo registrada. Ao iniciar uma frente, ac
 | Data | Mudança | Efeito na sequência |
 | --- | --- | --- |
 | 14/12/2026 | Plano inicial criado a partir do contexto, seis specs, revisão do protótipo e inspeção dos checkouts definitivos. | I00–I09 e ORD-001–024 cadastrados como A fazer; próximo item ORD-001. |
+
+Atualização documental em 14/12/2026: mapa de funcionalidades e SPEC-001/002/003/006 alinhados a ead821e, 4c2d1f5, 5389a27 e bf2b2d9. Importação especificada em REQ-001-19 a 21 e REQ-002-16, com critérios para hierarquia, limites, conclusões e reimportação. Rolagem registrada como padrão transversal no mapa. Sem avanço dos estados ORD ou dos marcos; próximo item permanece ORD-001, agora incluindo a revisão desses requisitos de importação antes de planejar sua entrega definitiva.
 
 [Voltar às specs](README.md) · [Mapa das funcionalidades](02-features/README.md)
 

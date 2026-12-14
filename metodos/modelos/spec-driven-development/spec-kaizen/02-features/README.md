@@ -1,6 +1,6 @@
 # Funcionalidades do Kaizen
 
-Atualizado em 13/12/2026 a partir da cópia de trabalho de [prototipo-kaizen](../work/prototipo-kaizen/README.md), incluindo suas alterações locais. As seis specs estão detalhadas para revisão funcional; nenhuma é declarada implementada em produção.
+Atualizado em 14/12/2026 a partir da cópia de trabalho de [prototipo-kaizen](../work/prototipo-kaizen/README.md), incluindo suas alterações locais. As seis specs estão detalhadas para revisão funcional; nenhuma é declarada implementada em produção.
 
 ## Fontes e classificação
 
@@ -16,14 +16,23 @@ Atualizado em 13/12/2026 a partir da cópia de trabalho de [prototipo-kaizen](..
 
 | ID | Funcionalidade | Documento | Cobertura do protótipo | Estado |
 | --- | --- | --- | --- | --- |
-| 001 | Organização do percurso | [spec.md](001-organizacao-do-percurso/spec.md) | Áreas, temas, navegação, busca, capas, prioridade, movimentação, arquivo e lixeira. | Spec atualizada para revisão |
-| 002 | Aulas e acompanhamento do estudo | [spec.md](002-aulas-e-estudo/spec.md) | Checklist, título, localização, movimentação e reordenação; complementos parcialmente apenas no modelo. | Spec atualizada para revisão |
+| 001 | Organização do percurso | [spec.md](001-organizacao-do-percurso/spec.md) | Áreas, temas/subtópicos em lista, importação Markdown com prévia, busca, capas, prioridade, movimentação, arquivo e lixeira. | Spec atualizada para revisão |
+| 002 | Aulas e acompanhamento do estudo | [spec.md](002-aulas-e-estudo/spec.md) | Checklist, título, localização, reordenação e conclusões opcionais por importação; complementos parcialmente apenas no modelo. | Spec atualizada para revisão |
 | 003 | Progresso e indicadores | [spec.md](003-progresso-e-indicadores/spec.md) | Progresso de estudo; painel geral e progresso de projetos ainda previstos. | Spec atualizada para revisão |
 | 004 | Projetos práticos | [spec.md](004-projetos-praticos/spec.md) | Massa e contagens demonstrativas; fluxo de gestão previsto. | Spec atualizada para revisão |
 | 005 | Planejamento e resumo diário | [spec.md](005-planejamento-diario/spec.md) | Sem fluxo diário; comportamento previsto no contexto. | Spec atualizada para revisão |
 | 006 | Acesso e continuidade dos dados | [spec.md](006-acesso-e-continuidade/spec.md) | Estado local e avisos de falha; conta e recuperação definitiva previstas. | Spec atualizada para revisão |
 
 Os números identificam capacidades documentais, não a distribuição atual das pastas do código experimental. A concentração do protótipo em SPEC-001 não transfere para ela a responsabilidade normativa das outras cinco specs.
+
+## Evoluções de referência de 14/12/2026
+
+- ead821e: lista de subtópicos alinhada à de temas; SPEC-001, REQ-001-07 e CA-001-10.
+- 5389a27: importação Markdown; SPEC-001, REQ-001-19 a 21; SPEC-002, REQ-002-16; reflexos nos indicadores de 003 e limites de continuidade de 006.
+- 4c2d1f5: padrão transversal de rolagem para páginas, sidebar, modais e listas, nos dois eixos. Barras finas, trilho transparente e indicador arredondado cinza esverdeado com estados de interação; respeitar cores forçadas do sistema. Os 8 px são referência visual onde o navegador suporta a personalização; nos demais, usar o suporte nativo. O ajuste não cria uma nova funcionalidade nem substitui validação de acessibilidade.
+- bf2b2d9: evidências e limitações de validação no [acompanhamento central](../ordem-de-implementacao.md). É atualização documental, sem nova implementação de acompanhamento do estudo e sem conclusão de frentes do produto definitivo.
+
+Os commits registram lint, 51 testes e build aprovados na entrega de importação; esta atualização documental não os executa novamente. Validação visual da importação completa e das barras permanece com as limitações descritas no acompanhamento. Specs 004/005 não mudam: projetos e planejamento diário não são importados nem implementados por esses commits.
 
 ## Responsabilidades e dependências
 
