@@ -2,6 +2,7 @@ export function registerDialogEvents(ctx) {
   const {
     $,
     model,
+    ui,
     state,
     href,
     labelFor,
@@ -41,6 +42,7 @@ export function registerDialogEvents(ctx) {
         next = null;
       if (s.type === 'create') {
         const item = model.create(s.kind, data.parent || s.parent, data);
+        if (item.kind === 'lesson') ui.tab[item.parent] = 'lessons';
         next = href(item);
         message =
           labelFor(item) +

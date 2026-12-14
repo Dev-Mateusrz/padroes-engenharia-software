@@ -751,3 +751,78 @@
     order: -1;
   }
 }
+
+.topic-lesson-list {
+  list-style: none;
+  margin: 0;
+  padding: 0 24px;
+  background: #fff;
+  border: 1px solid var(--border, #d6e2dd);
+  border-radius: 12px;
+}
+.topic-lesson-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 64px;
+}
+.topic-lesson-row + .topic-lesson-row {
+  border-top: 1px solid var(--border, #d6e2dd);
+}
+.topic-lesson-row .lesson-study-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex: 1;
+  min-width: 0;
+  padding: 20px 0;
+  color: inherit;
+  text-decoration: none;
+}
+.topic-lesson-row .lesson-study-link span {
+  overflow-wrap: anywhere;
+}
+.topic-lesson-row .lesson-study-link > .icon {
+  flex: none;
+  color: var(--brand);
+}
+.topic-lesson-row .lesson-study-link:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 3px;
+}
+@media (max-width: 600px) {
+  .topic-lesson-list {
+    padding: 0 12px;
+  }
+  .topic-lesson-row {
+    gap: 8px;
+  }
+}
+
+.lesson-drag-handle {
+  border: 0;
+  background: transparent;
+  color: #688273;
+  font-size: 24px;
+  padding: 8px 2px;
+  cursor: grab;
+  flex: none;
+}
+.lesson-drag-handle:active {
+  cursor: grabbing;
+}
+.lesson-drag-handle:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+.topic-lesson-row.lesson-drop-before {
+  box-shadow: inset 0 3px var(--brand);
+}
+.topic-lesson-row.lesson-drop-after {
+  box-shadow: inset 0 -3px var(--brand);
+}
+
+.topic-lesson-row > span.lesson-study-link {
+  cursor: default;
+}

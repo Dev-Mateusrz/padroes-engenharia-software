@@ -1,3 +1,4 @@
+import { registerLessonOrderEvents } from '../aulas/lesson-order-events.js';
 import { createAreaActions } from '../areas/area-actions.js';
 import { createArchiveActions } from '../arquivo/archive-actions.js';
 import { createFormActions } from '../formularios/form-actions.js';
@@ -116,6 +117,7 @@ export function registerEvents(ctx) {
     handler?.({ action, id, item, target });
   });
   registerDialogEvents(ctx);
+  registerLessonOrderEvents(ctx);
 
   document.addEventListener('keydown', (event) => {
     if (event.key === 'Escape' && state.menu) {

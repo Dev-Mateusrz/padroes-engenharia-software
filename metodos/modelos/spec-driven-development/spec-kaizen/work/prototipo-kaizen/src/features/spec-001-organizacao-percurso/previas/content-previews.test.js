@@ -56,7 +56,7 @@ test('area hover lists only pending lessons in the resume discipline and advance
   const nextPreview = ctx.views.hover(area);
   assert.match(nextPreview, /Outra disciplina/);
   assert.match(nextPreview, /Próximo estudo/);
-  assert.match(nextPreview, new RegExp(`href="#/lesson/${otherLesson.id}"`));
+  assert.match(nextPreview, new RegExp(`href="#/topic/${otherTopic.id}"`));
   assert.doesNotMatch(
     nextPreview,
     /hover-preview-foot|Comece por aqui|Ver área|Começar a estudar/,

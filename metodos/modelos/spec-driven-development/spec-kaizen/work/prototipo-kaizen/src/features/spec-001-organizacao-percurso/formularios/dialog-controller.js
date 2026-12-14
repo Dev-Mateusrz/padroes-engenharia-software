@@ -44,7 +44,11 @@ export function createDialogs(ctx) {
       return;
     }
     state.hoverPreview?.close();
-    if (type === 'lesson') type = 'preview';
+    if (
+      model.get(id)?.kind === 'lesson' &&
+      ['lesson', 'preview'].includes(type)
+    )
+      type = 'edit';
     closeMenu();
     const previousOpener = state.opener;
     state.opener = {
@@ -103,10 +107,13 @@ export function createDialogs(ctx) {
       (kind === 'area' || item?.kind === 'area')
     )
       el.className = 'editor-modal area-dialog';
-    if (type === 'create' && ['topic', 'lesson'].includes(kind))
+    if (
+      (type === 'create' && ['topic', 'lesson'].includes(kind)) ||
+      (type === 'edit' && item?.kind === 'lesson')
+    )
       el.className =
         'editor-modal theme-dialog' +
-        (kind === 'lesson' ? ' lesson-dialog' : '');
+        (kind === 'lesson' || item?.kind === 'lesson' ? ' lesson-dialog' : '');
     el.innerHTML = html;
     if (['delete-area', 'purge-area'].includes(type))
       el.setAttribute('aria-describedby', 'delete-area-description');
@@ -170,13 +177,6 @@ export function createDialogs(ctx) {
   }
   function readEditor(form) {
     const data = Object.fromEntries(new FormData(form));
-    if (form.querySelector('#material-rows'))
-      data.links = [...form.querySelectorAll('[data-material-row]')].map(
-        (x) => ({
-          label: x.querySelector('[data-link-label]').value,
-          url: x.querySelector('[data-link-url]').value,
-        }),
-      );
     return data;
   }
   function updateDraft() {
@@ -193,12 +193,8 @@ export function createDialogs(ctx) {
       model.get(state.modalState.id),
     );
     if (form.matches('.lesson-editor')) {
-      const count = (data.links || []).filter((link) =>
-        link.url?.trim(),
-      ).length;
-      form.querySelector('[data-lesson-material-count]').textContent = count;
       form.querySelector('button[type=submit]').disabled =
-        model.get(data.parent)?.kind !== 'topic';
+        model.get(parent)?.kind !== 'topic';
     }
     if (
       state.modalState.type === 'create' &&
