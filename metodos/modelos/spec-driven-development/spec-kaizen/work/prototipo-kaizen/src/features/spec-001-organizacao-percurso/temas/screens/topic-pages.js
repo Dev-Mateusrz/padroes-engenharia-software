@@ -3,7 +3,6 @@ export function createTopicPages(ctx) {
     model,
     state,
     ui,
-    views,
     studies,
     filters,
     icon,
@@ -15,9 +14,6 @@ export function createTopicPages(ctx) {
     chips,
     empty,
   } = ctx;
-  function card(item, index) {
-    return views.card(item, index);
-  }
   function topicCollection(rows, parent) {
     const shown = model.filter(rows, filters());
     let content;
@@ -36,7 +32,12 @@ export function createTopicPages(ctx) {
             parent,
           );
     else
-      content = `<div class="topic-grid">${shown.map((x) => card(x, rows.indexOf(x))).join('')}<button type="button" class="new-card" data-action="new-topic" data-id="${parent}">${icon('plus')}<strong>${model.get(parent)?.kind === 'area' ? 'Nova disciplina' : 'Novo subtópico'}</strong><span>Um novo passo no seu percurso</span></button></div>`;
+      content = `<div class="detail-children">${shown
+        .map((item) => {
+          const count = model.scope(item.id).length;
+          return `<a href="${href(item)}">${icon('folder')}<span>${esc(item.name)}</span><small>${count} ${count === 1 ? 'aula' : 'aulas'}</small>${icon('right')}</a>`;
+        })
+        .join('')}</div>`;
     return `<div class="result-line"><span>${shown.length} de ${rows.length} ${model.get(parent)?.kind === 'area' ? 'disciplinas' : 'subtópicos'}</span></div>${content}`;
   }
   function lessonRows(rows) {
