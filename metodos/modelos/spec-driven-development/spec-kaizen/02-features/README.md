@@ -36,8 +36,10 @@ Os números identificam capacidades documentais, não a distribuição atual das
 
 ## Fluxo de trabalho
 
-Revisar primeiro 001/002 e os ajustes RP-01 a RP-10. Revisar 003 para os indicadores e 004–006 para os fluxos ainda não demonstrados. Depois registrar a solução técnica em design.md e as tarefas em tasks.md quando essas etapas forem iniciadas.
+Seguir a [ordem de implementação e acompanhamento](../ordem-de-implementacao.md), fonte dos incrementos, dependências e estados consolidados. Revisar primeiro 001/002 e os ajustes RP-01 a RP-10. Revisar 003 para os indicadores e 004–006 para os fluxos ainda não demonstrados. Depois registrar a solução técnica em design.md e as tarefas em tasks.md quando essas etapas forem iniciadas.
 
-O presente trabalho não cria design, tarefas ou código definitivo. Critérios com marcação [C] descrevem a entrega pretendida e não aprovam telas que ainda não existem. Uma mudança de comportamento deve atualizar a fonte principal e as specs afetadas.
+Os tasks.md detalharão as frentes ORD do plano; seus avanços devem atualizar o acompanhamento central na mesma entrega. A ordem antecipa a base transversal de 006 e divide 003 entre estudo e indicadores completos, preservando a prioridade de organização/aulas/progresso antes de projetos e resumo diário.
+
+Esta etapa documental não cria design, tasks.md ou código definitivo. Critérios com marcação [C] descrevem a entrega pretendida e não aprovam telas que ainda não existem. Uma mudança de comportamento deve atualizar a fonte principal e as specs afetadas.
 
 [Voltar às specs](../README.md)

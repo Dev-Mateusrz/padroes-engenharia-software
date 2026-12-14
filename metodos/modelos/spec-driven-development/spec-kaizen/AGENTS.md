@@ -13,5 +13,7 @@ O acervo anterior em `../legacy/spec-kaizen` é apenas referência histórica e 
 - Reutilizar ideias do legado somente conforme a revisão atual.
 - Manter uma fonte principal para cada definição e usar links nos demais documentos.
 - Separar contexto e requisitos de decisões técnicas e implementação.
+- Consultar a [ordem de implementação](ordem-de-implementacao.md) antes de planejar ou implementar; respeitar dependências e relacionar tarefas detalhadas às frentes ORD e aos requisitos/aceites.
+- Atualizar o acompanhamento central na mesma entrega em que tarefas avançarem, forem validadas ou bloqueadas: estados, evidências, marcos, próximo item e data. Manter o estado individual no tasks.md correspondente e não contabilizar o protótipo como implementação definitiva.
 - Preservar alterações alheias e verificar links e consistência em mudanças documentais.
 - Não inventar stack, comandos, contratos ou resultados de verificações.
