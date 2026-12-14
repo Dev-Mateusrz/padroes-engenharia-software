@@ -10,19 +10,13 @@ export function createTopicPages(ctx) {
     esc,
     button,
     iconButton,
-    badge,
     href,
-    labelFor,
-    metrics,
     toolbar,
     chips,
     empty,
   } = ctx;
   function card(item, index) {
     return views.card(item, index);
-  }
-  function detailsPanel(item) {
-    return views.detailContent(item);
   }
   function topicCollection(rows, parent) {
     const shown = model.filter(rows, filters());
@@ -47,17 +41,13 @@ export function createTopicPages(ctx) {
   }
   function lessonRows(rows) {
     const f = filters();
-    let shown = model
-      .filter(rows, { query: f.query })
-      .filter(
-        (x) => !f.completion || (f.completion === 'done' ? x.done : !x.done),
-      );
+    const shown = model.filter(rows, { query: f.query });
     const body = shown.length
-      ? studies.lessonCards(shown)
+      ? studies.lessonList(shown)
       : empty(
           rows.length
             ? 'Nenhuma aula corresponde aos filtros'
-            : 'Ainda não há aulas diretas',
+            : 'Ainda não há aulas',
           rows.length
             ? 'Ajuste os filtros ou consulte as demais aulas.'
             : 'Cadastre sua primeira aula neste tópico.',
@@ -65,20 +55,19 @@ export function createTopicPages(ctx) {
           rows.length ? 'Limpar filtros' : 'Nova aula',
           state.route.id,
         );
-    return `${studies.inlineFilters()}<div class="result-line"><span>${shown.length} de ${rows.length} aulas diretas</span><span>Conclusão manual e reversível</span></div>${body}`;
+    return `<div class="result-line"><span>${rows.filter((lesson) => lesson.done).length} de ${rows.length} aulas concluídas</span></div>${body}`;
   }
   function topicPage(item) {
     const kids = model.topics(item.id),
       lessons = model.lessons(item.id),
       tab =
-        ui.tab[item.id] ||
+        (['lessons', 'topics'].includes(ui.tab[item.id]) && ui.tab[item.id]) ||
         (lessons.length ? 'lessons' : kids.length ? 'topics' : 'lessons');
     const tabs = [
-      ['lessons', 'Aulas diretas', lessons.length],
+      ['lessons', 'Aulas', lessons.length],
       ['topics', 'Subtópicos', kids.length],
-      ['details', 'Detalhes', null],
     ];
-    return `<a class="back-link" href="${href(model.get(item.parent))}">${icon('left')}Voltar para ${esc(model.get(item.parent).name)}</a><div class="page-title"><div class="row" style="flex-wrap:nowrap"><span class="topic-heading-icon">${icon(item.id === 'd15' ? 'spark' : 'book')}</span><div><div class="row" style="margin-bottom:8px"><span class="eyebrow">${labelFor(item)}</span>${badge(item.level)}</div><h1>${esc(item.name)}</h1></div></div><div class="row">${button('Editar tópico', 'edit', item.id, '', 'edit')}${iconButton('Ações do tópico', 'menu', item.id)}</div></div>${item.summary ? `<p class="muted" style="margin:-10px 0 24px;max-width:750px;font-size:13px">${esc(item.summary)}</p>` : ''}${metrics(item.id)}<div class="tabs" role="tablist" aria-label="Conteúdo do tópico">${tabs.map(([id, name, n]) => `<button role="tab" aria-selected="${tab === id}" aria-controls="topic-panel" id="topic-${id}" class="tab" data-action="tab-${id}">${name}${n !== null ? `<span class="badge">${n}</span>` : ''}</button>`).join('')}</div><section id="topic-panel" role="tabpanel" aria-labelledby="topic-${tab}">${tab === 'details' ? detailsPanel(item) : `<div class="section-heading" style="margin-top:0"><h3>${tab === 'topics' ? 'Agrupamentos deste tópico' : 'Conteúdo deste tópico'}</h3><div class="row">${button(tab === 'topics' ? 'Novo subtópico' : 'Nova aula', tab === 'topics' ? 'new-topic' : 'new-lesson', item.id, 'primary small', 'plus')}</div></div>${toolbar(tab === 'topics' ? 'Buscar subtópico...' : 'Buscar aula...', tab === 'topics')}${chips()}<div id="filtered-results">${tab === 'topics' ? topicCollection(kids, item.id) : lessonRows(lessons)}</div>`}</section>`;
+    return `<a class="back-link" href="${href(model.get(item.parent))}">${icon('left')}Voltar para ${esc(model.get(item.parent).name)}</a><div class="page-title"><div class="row" style="flex-wrap:nowrap"><span class="topic-heading-icon">${icon(item.id === 'd15' ? 'spark' : 'book')}</span><div><h1>${esc(item.name)}</h1></div></div><div class="row">${iconButton('Ações do tema', 'menu', item.id)}</div></div>${item.summary ? `<p class="page-summary">${esc(item.summary)}</p>` : ''}<div class="tabs" role="tablist" aria-label="Conteúdo do tópico">${tabs.map(([id, name, n]) => `<button role="tab" aria-selected="${tab === id}" aria-controls="topic-panel" id="topic-${id}" class="tab" data-action="tab-${id}">${name}${n !== null ? `<span class="badge">${n}</span>` : ''}</button>`).join('')}</div><section id="topic-panel" role="tabpanel" aria-labelledby="topic-${tab}">${`${tab === 'topics' ? '<div class="section-heading"><h3>Agrupamentos deste tópico</h3></div>' : ''}<div class="collection-toolbar">${toolbar(tab === 'topics' ? 'Buscar subtópico...' : 'Buscar aulas neste tema...', tab === 'topics')}${button(tab === 'topics' ? 'Novo subtópico' : 'Nova aula', tab === 'topics' ? 'new-topic' : 'new-lesson', item.id, 'primary', 'plus')}</div>${chips()}<div id="filtered-results">${tab === 'topics' ? topicCollection(kids, item.id) : lessonRows(lessons)}</div>`}</section>`;
   }
 
   return { topicCollection, lessonRows, topicPage };

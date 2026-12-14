@@ -1,0 +1,281 @@
+/* Shared dimensions for application controls and reusable content. */
+h1 {
+  font-size: var(--font-title);
+  line-height: var(--line-heading);
+  letter-spacing: -0.6px;
+}
+h2 {
+  font-size: var(--font-section);
+  line-height: var(--line-heading);
+}
+h3 {
+  font-size: var(--font-subtitle);
+  line-height: var(--line-heading);
+}
+.content {
+  max-width: var(--content-width);
+  padding: var(--space-8) var(--space-8) calc(var(--space-8) * 2);
+}
+.page-title {
+  gap: var(--space-6);
+  margin-bottom: var(--space-6);
+}
+.page-summary {
+  margin: 0 0 var(--space-6);
+  max-width: 750px;
+  color: var(--muted);
+  font-size: var(--font-body);
+}
+.row {
+  gap: var(--space-2);
+}
+.stack {
+  gap: var(--space-4);
+}
+.icon {
+  width: var(--icon-size);
+  height: var(--icon-size);
+}
+.btn,
+.btn.small,
+.modal-foot .btn,
+.area-cover-buttons .btn {
+  min-height: var(--control-height);
+  padding: var(--space-2) var(--space-4);
+  gap: var(--space-2);
+  font-size: var(--font-body);
+  line-height: var(--line-body);
+  font-weight: 600;
+  border-radius: var(--radius-control);
+}
+.icon-btn,
+.area-view-option {
+  width: var(--control-height);
+  height: var(--control-height);
+  border-radius: var(--radius-control);
+}
+.control,
+.search-field input,
+.field input:not([type='checkbox']):not([type='radio']):not([type='file']),
+.field select,
+.field textarea,
+.theme-editor .field input,
+.theme-editor .field textarea {
+  min-height: var(--control-height);
+  font-size: var(--font-body);
+  line-height: var(--line-body);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-control);
+}
+.field {
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+}
+.field > span,
+.field > small,
+.field-hint,
+.optional {
+  font-size: var(--font-label);
+  line-height: var(--line-body);
+}
+.field textarea {
+  resize: vertical;
+}
+.search-field {
+  min-width: 0;
+  width: 100%;
+  max-width: var(--search-width);
+}
+.search-field input {
+  height: var(--control-height);
+  padding-left: 40px;
+  color: inherit;
+  border-color: #cddbd2;
+}
+.search-field input::placeholder {
+  color: #718078;
+  opacity: 1;
+}
+.search-field > .icon {
+  width: var(--icon-size);
+  height: var(--icon-size);
+  left: var(--space-3);
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+.search-field:focus-within > .icon {
+  color: var(--brand);
+}
+.collection-toolbar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+.collection-toolbar > .toolbar {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+}
+.collection-toolbar > .btn {
+  flex: none;
+}
+.collection-toolbar .filters {
+  min-width: 0;
+  gap: var(--space-2);
+}
+.toolbar {
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+.result-line {
+  font-size: var(--font-small);
+  margin-bottom: var(--space-3);
+}
+.section-heading {
+  gap: var(--space-4);
+  margin: 0 0 var(--space-4);
+}
+.detail-section,
+.preview-section,
+.study-section {
+  padding: var(--space-6);
+  border-radius: var(--radius-panel);
+}
+.detail-section .section-heading h2,
+.detail-section .section-heading #area-organization-title,
+.modal-head h2,
+.editor-header h2,
+.theme-dialog .modal-head h2 {
+  font-size: var(--font-section);
+  line-height: var(--line-heading);
+  letter-spacing: -0.3px;
+  margin-top: 0;
+}
+.area-theme-count,
+.tab .badge {
+  min-width: 24px;
+  height: 24px;
+  padding: 0 var(--space-2);
+  font-size: var(--font-small);
+  border-radius: var(--radius-control);
+}
+.detail-children {
+  margin-top: 0;
+}
+.detail-children > a,
+.topic-lesson-row {
+  min-height: var(--list-row-height);
+  gap: var(--space-3);
+  font-size: var(--font-body);
+  line-height: var(--line-body);
+}
+.detail-children > a {
+  padding: var(--space-3) 0;
+}
+.detail-children > a > span {
+  overflow-wrap: anywhere;
+}
+.detail-children small {
+  font-size: var(--font-small);
+  white-space: nowrap;
+}
+.detail-children .icon {
+  width: var(--icon-size);
+  height: var(--icon-size);
+}
+.topic-lesson-list {
+  padding: 0 var(--space-4);
+  border-radius: var(--radius-panel);
+}
+.topic-lesson-row .lesson-study-link {
+  padding: var(--space-3) 0;
+}
+.lesson-drag-handle {
+  display: grid;
+  place-items: center;
+  width: var(--control-compact);
+  min-height: var(--control-height);
+  padding: 0;
+}
+.tab {
+  min-height: var(--control-height);
+  font-size: var(--font-body);
+  gap: var(--space-2);
+  padding-bottom: var(--space-3);
+}
+.tabs {
+  gap: var(--space-6);
+  margin-bottom: var(--space-6);
+}
+.menu-pop button {
+  min-height: var(--control-height);
+  font-size: var(--font-body);
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+}
+.modal-head,
+.theme-dialog .modal-head,
+.modal-body,
+.theme-editor-layout,
+.modal-foot {
+  padding: var(--space-6);
+}
+.small,
+.back-link,
+.breadcrumb,
+.side-link,
+.page-title p,
+.card-description,
+.area-block-description {
+  font-size: var(--font-small);
+  line-height: var(--line-body);
+}
+.card-title,
+.area-block-title,
+.area-preview-heading > h3,
+.theme-preview-row strong {
+  font-size: var(--font-subtitle);
+  line-height: var(--line-heading);
+}
+@media (max-width: 700px) {
+  .content {
+    padding: var(--space-6) var(--space-4) var(--space-8);
+  }
+  .page-title {
+    gap: var(--space-4);
+  }
+  .detail-section,
+  .modal-head,
+  .theme-dialog .modal-head,
+  .modal-body,
+  .theme-editor-layout,
+  .modal-foot {
+    padding: var(--space-4);
+  }
+  .collection-toolbar {
+    flex-wrap: wrap;
+    gap: var(--space-3);
+  }
+  .collection-toolbar > .toolbar {
+    flex-basis: 200px;
+  }
+  .topic-lesson-list {
+    padding: 0 var(--space-3);
+  }
+  .topic-lesson-row {
+    gap: var(--space-2);
+  }
+  .detail-children > a {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 420px) {
+  .collection-toolbar > .toolbar {
+    flex-basis: 100%;
+  }
+  .collection-toolbar > .btn {
+    width: 100%;
+  }
+}

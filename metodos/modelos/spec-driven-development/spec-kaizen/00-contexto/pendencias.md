@@ -2,6 +2,8 @@
 
 Atualizado em 30/11/2026. As 12 pendências levantadas após as respostas foram resolvidas por decisões do assistente, conforme delegação explícita do usuário para concluir os pontos de forma lógica com a contextualização fornecida.
 
+Revisão posterior de 13/12/2026: o usuário solicitou alinhar todas as specs ao protótipo. Este quadro preserva o fechamento original; as alterações de ciclo de vida, organização, aulas, catálogo e cobertura estão em [revisão do protótipo](revisao-prototipo-2026-12-13.md) e nas fontes principais atualizadas.
+
 A fonte dos complementos é [decisões complementares](decisoes-complementares.md); as respostas originais permanecem intactas. “Resolvida” indica definição de produto documentada, sem indicar implementação ou validação em uso.
 
 | ID | Tema levantado | Resolução e fonte principal | Estado |
@@ -16,7 +18,7 @@ A fonte dos complementos é [decisões complementares](decisoes-complementares.m
 | CTX-P08 | Informações das aulas | Cadastro mínimo, complementos opcionais, marcações independentes e orientações de estudo sem obrigatoriedade. Ver decisões complementares. | Resolvida |
 | CTX-P09 | Cadastro e progresso dos projetos | Tópico de origem, escopo Aulas ou Consolidado, conclusão binária e informações orientativas. Ver decisões complementares. | Resolvida |
 | CTX-P10 | Alterações e histórico | Identidades preservadas, arquivamento reversível, eventos simples de conclusão e recálculo do conjunto ativo. Ver decisões complementares. | Resolvida |
-| CTX-P11 | Mapeamento do material inicial | Frontend preparado com 234 aulas e quatro projetos; Backend disponível como agrupamento vazio; fontes e ordem preservadas. Ver catálogo inicial. | Resolvida |
+| CTX-P11 | Mapeamento do material inicial | Atualização RP-10: 15 temas diretos em Desenvolvimento Web, seis subtópicos de IA, 234 aulas e quatro projetos demonstrativos, sem pais Frontend/Backend obrigatórios. Ver catálogo inicial. | Resolvida |
 | CTX-P12 | Acesso e recuperação | Conta pessoal privada, persistência entre acessos, recuperação de acesso e cópia recuperável dos registros. Ver decisões complementares. | Resolvida |
 
 Fontes detalhadas: [decisões complementares](decisoes-complementares.md), [regras de progresso](regras-de-progresso.md) e [catálogo inicial](catalogo-inicial.md).

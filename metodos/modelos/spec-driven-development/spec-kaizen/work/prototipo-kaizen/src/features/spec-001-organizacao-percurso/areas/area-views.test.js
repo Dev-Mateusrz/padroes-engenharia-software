@@ -26,7 +26,7 @@ test('area grid, table and editor share the area data without status labels or t
   const web = ctx.model.get('web');
   const topic = ctx.model.topics(web.id)[0];
   assert.doesNotMatch(ctx.views.card(topic), /Bloqueado|locked-card/);
-  assert.match(ctx.views.hover(web), /href="#\/lesson\//);
+  assert.match(ctx.views.hover(web), /href="#\/topic\//);
 });
 
 test('area pages separate active, archived and trash collections and retain inactive progress', () => {

@@ -1,11 +1,13 @@
 # Contextualização do Kaizen
 
-Atualizado em 30/11/2026. Etapa 1: contexto consolidado e mapa dos repositórios.
+Base de 30/11/2026; alinhamento funcional ao protótipo em 13/12/2026.
 
 O levantamento é construído do zero, com perguntas e respostas no chat. O usuário optou por responder uma pergunta por vez e pediu que os contextos fossem preservados em arquivos separados.
 
 ## Documentos
 
+- [Revisão do protótipo em 13/12/2026](revisao-prototipo-2026-12-13.md): mudanças posteriores, evidências e limites de cobertura.
+- [Specs atualizadas das seis funcionalidades](../02-features/README.md): requisitos e aceites com origem identificada.
 - [Contextualização consolidada](contextualizacao.md): resultado da etapa 1.
 - [Definições aprovadas e decisões delegadas](definicoes-aprovadas.md): origem e alcance das definições atuais.
 - [Decisões complementares](decisoes-complementares.md): fechamento das questões por delegação do usuário.
@@ -34,6 +36,8 @@ O levantamento é construído do zero, com perguntas e respostas no chat. O usu�
 ## Continuidade
 
 As 15 respostas foram preservadas em arquivos separados. Depois da rodada, o usuário delegou ao assistente o fechamento lógico das pendências. Os 12 pontos estão [resolvidos](pendencias.md), com suas definições em documentos próprios. A [contextualização](contextualizacao.md) está consolidada para orientar o detalhamento das funcionalidades.
+
+O pedido posterior de atualização pelo protótipo foi atendido nas seis specs. As revisões de 13/12/2026 complementam as decisões de novembro e prevalecem nos pontos explicitamente ajustados. O ciclo atual de áreas inclui arquivamento, lixeira e exclusão definitiva confirmada; o cadastro de aulas foi simplificado e o catálogo usa temas diretamente na área.
 
 A hierarquia admite subtópicos de profundidade variável. Aulas e projetos mantêm marcações independentes; tópicos são concluídos pelas aulas, e áreas pelo conjunto ativo de aulas e projetos. As regras detalhadas e o catálogo inicial têm fontes próprias indicadas acima. Estados de pendência descritos nas respostas originais representam o momento do levantamento, anterior às decisões delegadas.
 

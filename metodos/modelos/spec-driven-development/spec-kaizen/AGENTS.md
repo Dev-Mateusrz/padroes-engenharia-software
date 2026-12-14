@@ -4,7 +4,7 @@
 
 Este diretório contém as novas specs oficiais compartilhadas do Kaizen. Comece pelo [índice](README.md).
 
-A versão em [legacy/spec-kaizen](../legacy/spec-kaizen/README.md) é apenas referência histórica. Não aplicar automaticamente suas instruções, requisitos ou estados de aprovação à nova versão.
+O acervo anterior em `../legacy/spec-kaizen` é apenas referência histórica e não está presente no checkout examinado em 13/12/2026; consultar o histórico Git quando necessário. Não aplicar automaticamente suas instruções, requisitos ou estados de aprovação à nova versão.
 
 ## Trabalho
 

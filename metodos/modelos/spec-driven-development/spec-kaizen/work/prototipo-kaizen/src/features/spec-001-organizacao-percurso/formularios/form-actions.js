@@ -1,21 +1,5 @@
 export function createFormActions(ctx) {
-  const { $, state, views, updateDraft, showModal, closeModal } = ctx;
-  const addMaterial = () => {
-    $('#material-rows').insertAdjacentHTML(
-      'beforeend',
-      views.linkRow({}, $('#material-rows').children.length),
-    );
-    $('#materials-empty').hidden = true;
-    $('#material-rows').lastElementChild.querySelector('input')?.focus();
-    state.modalState.dirty = true;
-    updateDraft();
-  };
-  const removeMaterial = ({ target }) => {
-    target.closest('[data-material-row]').remove();
-    $('#materials-empty').hidden = $('#material-rows').children.length > 0;
-    state.modalState.dirty = true;
-    updateDraft();
-  };
+  const { $, showModal, closeModal } = ctx;
   const newArea = ({ id }) => showModal('create', '', 'area');
   const newTopic = ({ id }) => showModal('create', '', 'topic', id);
   const newLesson = ({ id }) => showModal('create', '', 'lesson', id);
@@ -31,8 +15,6 @@ export function createFormActions(ctx) {
     showModal('edit', id);
   };
   return {
-    'add-material': addMaterial,
-    'remove-material': removeMaterial,
     'new-area': newArea,
     'new-topic': newTopic,
     'new-lesson': newLesson,

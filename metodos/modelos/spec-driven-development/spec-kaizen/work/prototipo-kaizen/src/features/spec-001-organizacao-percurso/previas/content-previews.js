@@ -29,6 +29,9 @@ export function createContentPreviews(ctx) {
       .map((x) => `<a href="${href(x)}" data-preview-path>${esc(x.name)}</a>`)
       .join(`<span aria-hidden="true">${icon('right')}</span>`);
   function preview(item) {
+    if (item.kind === 'lesson')
+      return `<header class="modal-head"><h2 id="modal-title">${esc(item.name)}</h2>${iconButton('Fechar prévia', 'close-modal', '', 'close')}</header><div class="modal-body"><p>${item.done ? 'Concluída' : 'Pendente'}</p><nav class="preview-path" aria-label="Caminho da prévia">${pathLinks(item.id)}</nav></div><footer class="modal-foot">${button('Editar', 'modal-edit', item.id, '', 'edit')}<a class="btn primary" href="${href(item)}" data-open-preview-page="${item.id}">Ver tema</a></footer>`;
+
     const lesson = item.kind === 'lesson',
       rows = lesson ? [] : model.lessons(item.id),
       kids = lesson ? [] : model.topics(item.id),
@@ -62,6 +65,9 @@ export function createContentPreviews(ctx) {
   }
   function hover(item) {
     if (!item) return '';
+    if (item.kind === 'lesson')
+      return `<header class="hover-preview-head"><h3>${esc(item.name)}</h3></header><div class="hover-preview-content"><p>${item.done ? 'Concluída' : 'Pendente'}</p><div class="hover-location">${esc(model.path(item.parent))}</div></div>`;
+
     if (item.kind === 'area') return areaViews.hover(item);
     const lesson = item.kind === 'lesson',
       s = model.stats(item.id),

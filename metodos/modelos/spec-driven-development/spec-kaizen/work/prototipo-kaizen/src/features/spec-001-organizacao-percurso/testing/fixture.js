@@ -27,7 +27,8 @@ export function fixture() {
     icon,
     button,
     iconButton,
-    href: ({ kind, id }) => `#/${kind}/${id}`,
+    href: ({ kind, id, parent }) =>
+      kind === 'lesson' ? `#/topic/${parent}` : `#/${kind}/${id}`,
     badge: (value) => `<span>${esc(value)}</span>`,
     labelFor: (item) =>
       ({ area: 'Área', topic: 'Disciplina', lesson: 'Aula' })[item.kind],

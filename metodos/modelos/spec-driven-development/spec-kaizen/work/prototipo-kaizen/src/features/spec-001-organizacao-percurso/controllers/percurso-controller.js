@@ -1,4 +1,3 @@
-import { bindLessonEditor } from '../aulas/components/lesson-editor.js';
 import { createLocationPicker } from '../formularios/components/location-picker.js';
 import { createPriorityPicker } from '../areas/components/priority-picker.js';
 import { createPreferences } from '../busca/view-preferences.js';
@@ -25,7 +24,6 @@ export function createPercursoFeature({ resolveRoute, renderWorkspace }) {
   const loaded = repository.load();
   const model = new Model(loaded.state || seed);
   const locationPicker = createLocationPicker($('#modal'), model);
-  bindLessonEditor($('#modal'));
   const preferences = createPreferences();
   const ui = {
     page: {},
@@ -59,13 +57,13 @@ export function createPercursoFeature({ resolveRoute, renderWorkspace }) {
       : item?.kind === 'lesson'
         ? 'Aula'
         : model.get(item?.parent)?.kind === 'area'
-          ? 'Disciplina'
+          ? 'Tema'
           : 'Subtópico';
   const href = (item) =>
     item.kind === 'area'
       ? '#/area/' + encodeURIComponent(item.id)
       : item.kind === 'lesson'
-        ? '#/lesson/' + encodeURIComponent(item.id)
+        ? '#/topic/' + encodeURIComponent(item.parent)
         : '#/topic/' + encodeURIComponent(item.id);
   const date = (raw) =>
     raw
@@ -188,15 +186,16 @@ export function createPercursoFeature({ resolveRoute, renderWorkspace }) {
   });
   function render() {
     state.hoverPreview?.close();
-    const previousRoute = state.route;
     state.route = parseRoute();
     const item = model.get(state.route.id);
-    if (
-      state.route.type === 'lesson' &&
-      (previousRoute?.type !== 'lesson' || previousRoute.id !== item?.id) &&
-      model.recordLessonVisit(item?.id)
-    )
-      persist();
+    if (state.route.type === 'lesson' && item?.kind === 'lesson') {
+      ui.tab[item.parent] = 'lessons';
+      const destination = href(item);
+      history.replaceState(null, '', destination);
+      state.route = parseRoute();
+      render();
+      return;
+    }
     let content;
     if (state.route.type === 'areas') content = areasPage();
     else if (
@@ -207,13 +206,7 @@ export function createPercursoFeature({ resolveRoute, renderWorkspace }) {
         section = model.areaSection(root.id),
         label = section === 'trash' ? 'Lixeira' : 'Arquivados';
       content = `<div class="empty-state">${icon(section === 'trash' ? 'trash' : 'archive')}<h1>${section === 'trash' ? 'Área na lixeira' : 'Área arquivada'}</h1><p>Restaure esta área para acessar seus conteúdos.</p><a class="btn" href="#/areas/${section}">Ver ${label}</a></div>`;
-    } else if (
-      state.route.type === 'lesson' &&
-      item?.kind === 'lesson' &&
-      model.active(item.id)
-    )
-      content = studies.lessonPage(item);
-    else if (item?.kind === state.route.type && model.active(item.id))
+    } else if (item?.kind === state.route.type && model.active(item.id))
       content = state.route.type === 'area' ? areaPage(item) : topicPage(item);
     else
       content = empty(

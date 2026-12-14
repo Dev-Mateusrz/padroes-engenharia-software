@@ -59,7 +59,11 @@ export function createMenu({ model, state, icon }) {
     } else
       state.menu.innerHTML =
         entry('Pré-visualizar', 'preview', 'eye') +
-        entry('Editar', 'edit', 'edit') +
+        entry(
+          item.kind === 'lesson' ? 'Editar título' : 'Editar tema',
+          'edit',
+          'edit',
+        ) +
         entry('Mover para...', 'move', 'move');
     document.body.append(state.menu);
     const box = target.getBoundingClientRect();

@@ -4,6 +4,8 @@ Definidas em 30/11/2026 pelo assistente, por delegação explícita do usuário:
 
 Estas escolhas completam as respostas 1 a 15 sem atribuí-las ao relato original. Valem como decisões atuais do produto dentro da autorização recebida. Não são um plano técnico nem uma autorização para implementar. Os IDs preservam a rastreabilidade do [mapa de pendências](pendencias.md).
 
+Em 13/12/2026, o usuário solicitou atualizar as specs a partir do protótipo. Os ajustes posteriores estão identificados em [RP-01 a RP-10](revisao-prototipo-2026-12-13.md) e nas [specs](../02-features/README.md). Os requisitos previstos abaixo não devem ser apresentados como fluxos já demonstrados; as regras de arquivo, organização e catálogo foram alinhadas à referência atual.
+
 ## CTX-P01 — primeira versão e ordem de construção
 
 Uma primeira versão para uso pessoal no PC, focada em Desenvolvimento Web, inclui a trilha preparada, manutenção da organização, checklist das aulas, indicadores, projetos e resumo diário simples.
@@ -31,7 +33,7 @@ Justificativa: oferecer visão do dia sem reproduzir a manutenção repetitiva d
 
 ## CTX-P04 — escolha do próximo estudo
 
-Oferecer “Continuar estudos”, apontando a primeira aula não concluída na ordem atual da área. Respeitar a sequência dos tópicos e subtópicos e, dentro deles, a ordem das aulas; em um tópico, visitar primeiro suas aulas diretas e depois seus filhos em ordem.
+Oferecer continuidade na sequência atual da área. Na referência de 13/12/2026, a prévia retoma as aulas pendentes da disciplina associada à última aula acessível registrada; sem pendências nela ou sem visita registrada, usa a próxima disciplina pendente na sequência. Respeitar a ordem dos temas e, em cada tema, visitar primeiro aulas diretas e depois filhos em ordem. O rastreamento de novas visitas ainda precisa de integração, conforme a SPEC-002.
 
 Também permitir consultar as aulas marcadas para revisão e os projetos pendentes, com acesso ao contexto de origem. O usuário pode escolher outro item e estudar fora da ordem. As orientações não bloqueiam acesso nem conclusão e não exigem recomendação por IA, pesquisa ou importação de roadmaps.
 
@@ -46,7 +48,7 @@ O conteúdo externo permanece em sua fonte; cadastrar e abrir seus links atende 
 - **Área** agrupa uma trilha pessoal. Seus elementos são **tópicos**; um tópico dentro de outro é um **subtópico**. “Principal”, “pai” e “filho” descrevem sua posição, sem criar tipos de cadastro diferentes.
 - Permitir profundidade variável e tópicos com aulas diretas e/ou subtópicos. Cada tópico tem um único pai, que é uma área ou outro tópico. Não permitir ciclos nem mover um tópico para dentro de um descendente.
 - Cada aula pertence a um único tópico. Projetos são associados a um tópico. O caminho completo identifica a origem na trilha e na seção de projetos.
-- O usuário pode criar, renomear, reordenar, mover e arquivar os elementos. A ordem de irmãos e de aulas é explícita e editável; numeração visual acompanha essa ordem sem alterar a identidade dos registros.
+- O usuário pode criar e renomear elementos e mover temas/aulas na mesma área. A interface atual permite reordenação de aulas dentro do tema, mas não ordenação manual de áreas ou controles próprios de reordenação de temas. A sequência existente é preservada; mover coloca o registro no fim do destino sem alterar sua identidade. Não restaurar o arraste de áreas removido.
 - Tópicos de qualquer profundidade podem ter resumo, aprendizado esperado e nível. Os níveis Básico, Intermediário e Avançado são informativos; não são fases obrigatórias nem condições de acesso.
 - O estado Pendente/Fazendo/Concluído dos tópicos é derivado das aulas, conforme as [regras de progresso](regras-de-progresso.md). Isso não cria estado de início nas aulas.
 
@@ -57,6 +59,8 @@ Justificativa: representar os exemplos recebidos sem exigir o mesmo número de c
 Fórmulas, escopos, estados, casos vazios e exemplos estão definidos em [regras de progresso](regras-de-progresso.md), fonte principal desta decisão.
 
 ## CTX-P08 — informações e marcações das aulas
+
+Alinhamento ao protótipo atual: o modal de aula expõe apenas título e localização na criação; a linha de estudo é checklist com título, ordenação e edição. Os complementos abaixo continuam preservados no modelo/previstos para o produto, sem exigir a antiga tela individual ou o editor com abas como interface atual. Ver [SPEC-002](../02-features/002-aulas-e-estudo/spec.md).
 
 - Exigir somente título não vazio e tópico de associação no cadastro. Descrição, fonte, links e data planejada são preenchimentos opcionais, para permitir cadastrar rapidamente e complementar depois.
 - Fonte é texto que identifica autor, curso, site ou outra origem, com um link opcional. Materiais complementares são uma lista de rótulos e URLs HTTP/HTTPS. Uma URL fornecida deve ser válida; não exigir visita ou verificação automática da fonte.
@@ -82,8 +86,8 @@ Justificativa: manter informação suficiente para acompanhar a prática sem tra
 - Ao mover uma aula dentro da área, preservar seus vínculos explícitos com projetos e atualizar o caminho apresentado. Consolidados refletem o novo conjunto do ramo automaticamente. Não modificar a conclusão dos projetos em nenhum desses casos.
 - Adicionar uma aula inicia um registro pendente e recalcula os agrupamentos. Não apagar as conclusões já registradas das demais aulas e projetos.
 - Desmarcar uma conclusão altera o estado atual e registra a reversão. Não apagar o evento anterior. Refazer um estudo usa desmarcar/marcar; necessidade de revisão pode ser sinalizada sem desmarcar.
-- Usar arquivamento reversível em vez de exclusão definitiva na primeira versão. Arquivar um agrupamento retira seu ramo das visões e indicadores ativos, preservando registros e vínculos para restauração. Restaurar devolve o ramo com as marcações preservadas e recalcula o progresso.
-- Guardar histórico simples dos eventos de conclusão/reversão e arquivamento/restauração, com data e registro de origem, para consulta no próprio item. Não exigir trilha de auditoria de toda edição nem gráficos históricos nesta versão.
+- No recorte atual de áreas, permitir arquivamento e envio à Lixeira com preservação do ramo. Restaurar da Lixeira devolve à seção anterior; não há prazo automático para restauração. Exclusão definitiva só ocorre na Lixeira após confirmação específica e remove área, descendentes, projetos associados e eventos desse ramo, sem Desfazer. Essa atualização RP-03 substitui o limite anterior de somente arquivamento. Arquivamento individual de temas/aulas não tem controle atual demonstrado.
+- Guardar histórico simples dos eventos de conclusão/reversão e arquivamento/restauração, com data e origem, enquanto o registro existir. Exclusão definitiva confirmada remove os eventos do ramo. Não exigir auditoria de toda edição nem gráficos históricos nesta versão; os eventos locais não comprovam uma interface completa de histórico.
 - Os indicadores mostram o estado ativo atual; o histórico mostra o que aconteceu. Um percentual pode diminuir após adicionar ou restaurar pendências, sem apagar o aprendizado já registrado.
 
 ## CTX-P11 — conteúdo inicial

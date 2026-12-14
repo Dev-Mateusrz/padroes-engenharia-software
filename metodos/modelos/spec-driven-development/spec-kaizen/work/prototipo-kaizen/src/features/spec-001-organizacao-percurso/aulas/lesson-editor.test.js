@@ -2,15 +2,18 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { fixture } from '../testing/fixture.js';
 
-test('lesson creation uses a searchable topic destination, material tabs and escaped preview', () => {
+test('lesson creation uses a searchable topic destination, title only and escaped preview', () => {
   const { model, area, topic, ctx } = fixture();
   const other = model.create('area', '', { name: 'Outra área' });
   const foreign = model.create('topic', other.id, { name: 'Fora da área' });
   const archived = model.create('topic', area.id, { name: 'Arquivado' });
   model.archive(archived.id);
   const form = ctx.views.editor(null, 'lesson', area.id, false);
-  assert.match(form, /lesson-editor-info/);
-  assert.match(form, /lesson-editor-materials/);
+  assert.match(form, /name="name"/);
+  assert.doesNotMatch(
+    form,
+    /data-lesson-tab|name="description"|name="source"|name="sourceUrl"|Adicionar link/,
+  );
   assert.match(form, /Tema da aula/);
   assert.match(form, /Buscar tema/);
   assert.doesNotMatch(form, /select name="parent"/);
@@ -31,9 +34,9 @@ test('lesson creation uses a searchable topic destination, material tabs and esc
     topic.id,
   );
   assert.match(draft, /&lt;script&gt;/);
-  assert.match(draft, /A &amp; B/);
-  assert.match(draft, /&lt;curso&gt;/);
-  assert.match(draft, /1 material complementar/);
+  assert.doesNotMatch(draft, /A &amp; B/);
+  assert.doesNotMatch(draft, /&lt;curso&gt;/);
+  assert.doesNotMatch(draft, /material complementar/);
   assert.match(draft, /Pendente/);
   assert.match(draft, /Disciplina/);
   assert.doesNotMatch(draft, /<script>|<curso>|progressbar/);

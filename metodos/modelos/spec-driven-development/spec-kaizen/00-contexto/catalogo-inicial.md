@@ -2,19 +2,21 @@
 
 Decisão CTX-P11, definida em 30/11/2026 por delegação do usuário. Este documento define a preparação dos dados, sem executar importação, gerar código ou construir os projetos de estudo.
 
+Atualização de 13/12/2026: mapeamento alinhado à massa atual de [seed.js](../work/prototipo-kaizen/src/features/spec-001-organizacao-percurso/catalogo/seed.js), por solicitação de atualizar as specs a partir do protótipo. Dados demonstrativos não comprovam fluxos de gestão completos. Ver [revisão RP-10](revisao-prototipo-2026-12-13.md).
+
 ## Área e organização inicial
 
-Uma área inicial: **Desenvolvimento Web**. O tópico principal **Frontend** recebe o material real da resposta 14. O tópico principal **Backend** começa como agrupamento vazio, disponível para o usuário cadastrar seu percurso. A ordem inicial é Frontend e depois Backend, privilegiando a trilha efetivamente fornecida; o usuário pode reordenar.
+Uma área inicial: **Desenvolvimento Web**, com 15 temas diretos e seis subtópicos de IA. Esse mapeamento substitui a preparação anterior com pais Frontend/Backend. A área não precisa de um nível intermediário obrigatório; novos temas e subtópicos podem ser criados pelo usuário.
 
 O exemplo da resposta 5 permanece preservado como exemplo de estrutura, inclusive JavaScript e DOM sob Backend. Não tratá-lo como um segundo catálogo obrigatório nem duplicar seus conteúdos sobrepostos aos do roadmap recebido. A organização admite reproduzir esse exemplo quando o usuário desejar.
 
-Não inventar uma trilha Backend, descrições de cursos, URLs ou registros de conclusão. O agrupamento vazio não entra na contagem de trabalho nem impede concluir o percurso ativo, conforme as [regras de progresso](regras-de-progresso.md).
+Não inventar uma trilha Backend, descrições de cursos, URLs ou registros de conclusão. A ausência desses dados não bloqueia a navegação no catálogo disponível.
 
 ## Material Frontend
 
-Os 14 blocos do [texto original](referencias/14-trilha-inicial/roadmap-frontend-original.txt) viram tópicos dentro de Frontend, na ordem fornecida. Cada item de checklist vira uma aula direta do respectivo tópico, com o título original. Há 169 aulas nessa fonte.
+Os 14 blocos do [texto original](referencias/14-trilha-inicial/roadmap-frontend-original.txt) viram temas diretamente em Desenvolvimento Web, na ordem fornecida. Cada item de checklist vira uma aula direta do respectivo tema. Há 169 aulas nessa fonte.
 
-| Ordem | Tópico dentro de Frontend | Nível inicial |
+| Ordem | Tema em Desenvolvimento Web | Nível inicial |
 | --- | --- | --- |
 | 1 | Fundamentos Web — HTML e CSS | Básico |
 | 2 | JavaScript e TypeScript | Básico |
@@ -35,7 +37,7 @@ Mapear Base → Básico, Profissional → Intermediário e Especialização → 
 
 ## Módulo 15 de IA
 
-Criar **Inteligência Artificial aplicada ao desenvolvimento Front-end** como tópico 15 dentro de Frontend. A expressão “15ª área” da fonte é tratada como um bloco do roadmap, sem criar uma área do produto fora de Desenvolvimento Web.
+Criar **Inteligência Artificial aplicada ao desenvolvimento Front-end** como tema 15 diretamente em Desenvolvimento Web. A expressão “15ª área” da fonte é tratada como um bloco do roadmap, sem criar outra área do produto.
 
 Preservar os seis grupos como subtópicos e os 65 itens como aulas, sem duplicação:
 
@@ -48,13 +50,13 @@ Preservar os seis grupos como subtópicos e os 65 itens como aulas, sem duplica�
 | 15.5 | MCP, Skills e automações | Avançado |
 | 15.6 | Desenvolvimento e qualidade com IA | Intermediário |
 
-O tópico 15 e Frontend podem ficar sem nível único, por abrangerem níveis distintos. A ordem dos seis grupos é a da fonte; o bloco de qualidade acompanha a prática desde o início como orientação de estudo, sem impedir o percurso ordenado.
+O tema 15 fica sem nível único por abranger níveis distintos. A ordem dos seis grupos é a da fonte; o bloco de qualidade acompanha a prática desde o início como orientação de estudo, sem impedir o percurso ordenado.
 
 Fonte: [módulo de IA recebido](referencias/14-trilha-inicial/modulo-15-ia-recebido.md). Os objetivos informados podem compor a apresentação do tópico. Os 234 itens totais começam pendentes, sem avaliações ou marcações complementares.
 
 ## Projetos preparados
 
-Preparar os quatro projetos evolutivos com escopo **Aulas**, distribuídos conforme a tabela abaixo. Seus conteúdos abordados serão selecionados pelos títulos indicados, nas fontes originais; o usuário pode ajustar a seleção. Assim, uma landing page não é apresentada como prática de todo o roadmap. Projetos consolidados de um tópico pai podem ser criados pelo usuário, com a abrangência integral do ramo definida em CTX-P09.
+O protótipo contém quatro registros demonstrativos com identificação, nome, tema de origem, conclusão e arquivamento. Não contém nesses registros os escopos, vínculos explícitos, descrições e critérios do produto completo. A preparação definitiva prevista em 004 usa o escopo **Aulas** e as associações indicadas abaixo, permitindo ajuste pelo usuário. Não tratar esses dados adicionais como já disponíveis na interface.
 
 | Projeto | Tópico de origem | Informações iniciais da referência |
 | --- | --- | --- |
@@ -72,7 +74,7 @@ Seleção inicial dos conteúdos abordados, com títulos exatos do roadmap:
 
 Essas associações são escolhas de preparação do catálogo sob a delegação atual, não comprovação de cobertura ou conclusão pelo usuário.
 
-Fonte: [imagem dos projetos](referencias/14-trilha-inicial/04-projetos-evolutivos.png). Usar as entregas descritas como orientações, sem condições obrigatórias para marcar a conclusão. Os quatro projetos começam pendentes, sem datas planejadas ou links de entrega. O usuário pode editar, arquivar e criar projetos de aulas ou consolidados em qualquer tópico.
+Fonte: [imagem dos projetos](referencias/14-trilha-inicial/04-projetos-evolutivos.png). Usar as entregas descritas como orientações, sem condições obrigatórias para marcar a conclusão. Os quatro registros locais começam pendentes; cadastro, edição, arquivamento individual, datas e links de entrega são capacidades previstas na SPEC-004/005, não fluxos demonstrados.
 
 ## Origem e progresso pessoal
 
