@@ -1,0 +1,43 @@
+# Funcionalidades do Kaizen
+
+Atualizado em 13/12/2026 a partir da cópia de trabalho de [prototipo-kaizen](../work/prototipo-kaizen/README.md), incluindo suas alterações locais. As seis specs estão detalhadas para revisão funcional; nenhuma é declarada implementada em produção.
+
+## Fontes e classificação
+
+- [Contextualização](../00-contexto/contextualizacao.md), [decisões complementares](../00-contexto/decisoes-complementares.md), [regras de progresso](../00-contexto/regras-de-progresso.md) e [catálogo inicial](../00-contexto/catalogo-inicial.md).
+- [Revisão do protótipo](../00-contexto/revisao-prototipo-2026-12-13.md): evidências, divergências e mudanças que atualizam o contexto anterior.
+- [Modelo de spec](../_template-feature.md): estrutura documental.
+
+**[P]** identifica referência do protótipo, com a limitação de cobertura informada. **[C]** identifica comportamento mantido do contexto sem fluxo completo demonstrado. Requisitos e critérios de aceite são comportamento especificado; a cobertura do protótipo não substitui sua verificação no produto.
+
+**[P/C]** indica referência parcial: há uma base demonstrada, mas o comportamento completo ou sua garantia definitiva ainda é previsto. A limitação é descrita no requisito e na revisão central.
+
+## Specs
+
+| ID | Funcionalidade | Documento | Cobertura do protótipo | Estado |
+| --- | --- | --- | --- | --- |
+| 001 | Organização do percurso | [spec.md](001-organizacao-do-percurso/spec.md) | Áreas, temas, navegação, busca, capas, prioridade, movimentação, arquivo e lixeira. | Spec atualizada para revisão |
+| 002 | Aulas e acompanhamento do estudo | [spec.md](002-aulas-e-estudo/spec.md) | Checklist, título, localização, movimentação e reordenação; complementos parcialmente apenas no modelo. | Spec atualizada para revisão |
+| 003 | Progresso e indicadores | [spec.md](003-progresso-e-indicadores/spec.md) | Progresso de estudo; painel geral e progresso de projetos ainda previstos. | Spec atualizada para revisão |
+| 004 | Projetos práticos | [spec.md](004-projetos-praticos/spec.md) | Massa e contagens demonstrativas; fluxo de gestão previsto. | Spec atualizada para revisão |
+| 005 | Planejamento e resumo diário | [spec.md](005-planejamento-diario/spec.md) | Sem fluxo diário; comportamento previsto no contexto. | Spec atualizada para revisão |
+| 006 | Acesso e continuidade dos dados | [spec.md](006-acesso-e-continuidade/spec.md) | Estado local e avisos de falha; conta e recuperação definitiva previstas. | Spec atualizada para revisão |
+
+Os números identificam capacidades documentais, não a distribuição atual das pastas do código experimental. A concentração do protótipo em SPEC-001 não transfere para ela a responsabilidade normativa das outras cinco specs.
+
+## Responsabilidades e dependências
+
+- 001 define hierarquia, áreas, temas, acesso ao ramo e ciclo de vida de áreas. 002 define aulas e sua ordem. Movimentação usa as restrições compartilhadas da área, sem duplicar regras de identidade.
+- 003 usa os eventos de 001/002 e os projetos de 004 para os indicadores completos. O primeiro incremento pode exibir estudo sem simular um cadastro de projetos inexistente.
+- 004 usa a área/tema de origem e aulas de 001/002; não depende de concluir estudo nem exige prática para concluir aulas.
+- 005 reúne aulas e projetos existentes e define as datas planejadas e tarefas avulsas. É a fonte dessa regra para 002/004.
+- 006 define conta, persistência e recuperação para disponibilizar a aplicação. Cada spec trata validação e falhas de suas operações; o produto exige os requisitos de continuidade mesmo que a prévia local os simplifique.
+- O catálogo tem fonte central; não copiar as 234 aulas para dentro dos requisitos. 001 especifica sua disponibilização e 004 seus projetos.
+
+## Fluxo de trabalho
+
+Revisar primeiro 001/002 e os ajustes RP-01 a RP-10. Revisar 003 para os indicadores e 004–006 para os fluxos ainda não demonstrados. Depois registrar a solução técnica em design.md e as tarefas em tasks.md quando essas etapas forem iniciadas.
+
+O presente trabalho não cria design, tarefas ou código definitivo. Critérios com marcação [C] descrevem a entrega pretendida e não aprovam telas que ainda não existem. Uma mudança de comportamento deve atualizar a fonte principal e as specs afetadas.
+
+[Voltar às specs](../README.md)
