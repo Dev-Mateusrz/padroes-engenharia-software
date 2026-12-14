@@ -1,0 +1,36 @@
+.roadmap-import {
+  width: min(760px, calc(100vw - 32px));
+  max-height: calc(100dvh - 48px);
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-panel);
+  color: inherit;
+  background: #fff;
+}
+.roadmap-import::backdrop {
+  background: rgb(25 45 35 / 35%);
+}
+.roadmap-import .modal-body {
+  display: grid;
+  gap: 16px;
+}
+.roadmap-import pre {
+  overflow: auto;
+  padding: 16px;
+  background: var(--tint);
+  border-radius: 8px;
+}
+.roadmap-import [data-import-preview] {
+  max-height: 320px;
+  overflow: auto;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.roadmap-import [data-import-preview]:empty {
+  display: none;
+}
+.roadmap-import li {
+  margin-block: 8px;
+  overflow-wrap: anywhere;
+}

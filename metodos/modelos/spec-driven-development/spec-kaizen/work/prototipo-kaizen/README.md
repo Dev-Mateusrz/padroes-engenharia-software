@@ -106,3 +106,11 @@ Sem acesso ao armazenamento, a interface informa que as alterações durarão ap
 Consulte o [mapa de responsabilidades](docs/estrutura.md) antes de mudar um fluxo. Novas ideias devem entrar na funcionalidade correspondente; regras dos dados ficam no domínio e componentes reutilizáveis em `shared/ui`. A exportação original continua sendo a referência de comparação.
 
 O protótipo fica em `work`; a implementação definitiva e as specs oficiais têm seu próprio processo de revisão. Alterações aqui não são sincronizadas automaticamente com o Figma.
+
+## Importar um roadmap Markdown
+
+Em Minhas áreas, use **Importar área**, selecione um arquivo .md, confira a prévia, ajuste o nome e confirme. Exemplo: [modelo-roadmap.md](docs/modelo-roadmap.md), baseado no arquivo fornecido pelo usuário (14 temas, 169 aulas).
+
+Aceita temas numerados (1. Tema e 1.1. Subtópico), títulos Markdown (# Área, ## Tema, ### Subtópico) e checklists com ou sem hífen. Níveis Base, Profissional e Especialização são convertidos para Básico, Intermediário e Avançado. Não misture numeração e títulos Markdown na mesma hierarquia. Linhas não reconhecidas são rejeitadas com indicação da linha; descrições, links e projetos não são importados nesta etapa.
+
+Cada confirmação cria uma nova área, sem mesclar ou sobrescrever existentes, com opção Desfazer. Por padrão, aulas começam pendentes; importar [x] é opcional e registra a conclusão na data da importação, sem inventar datas históricas. Limites: 1 MB, 200 temas e 1.000 aulas. Persistência local e falhas seguem o comportamento do protótipo.

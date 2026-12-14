@@ -53,7 +53,7 @@ export function createAreaPages(ctx) {
     const table = ui.areaView === 'table';
     const option = (id, label, symbol) =>
       `<button type="button" class="area-view-option ${ui.areaView === id || (!ui.areaView && id === 'grid') ? 'is-active' : ''}" data-action="area-view" data-id="${id}" aria-label="${label}" title="${label}" aria-pressed="${table ? id === 'table' : id === 'grid'}">${icon(symbol)}</button>`;
-    return `<div class="page-title areas-heading"><h1>Minhas áreas</h1><div class="areas-heading-actions"><div class="area-view-switch" role="group" aria-label="Visualização das áreas">${option('grid', 'Exibir em blocos', 'grid')}${option('table', 'Exibir em tabela', 'list')}</div>${button('Nova área', 'new-area', '', 'primary', 'plus')}</div></div>${chips()}${tabs}${help ? `<p class="area-section-help">${help}</p>` : ''}${shown.length ? (table ? views.areaTable(shown) : `<div class="areas-grid">${shown.map((item, index) => card(item, index)).join('')}</div>`) : emptyContent}`;
+    return `<div class="page-title areas-heading"><h1>Minhas áreas</h1><div class="areas-heading-actions"><div class="area-view-switch" role="group" aria-label="Visualização das áreas">${option('grid', 'Exibir em blocos', 'grid')}${option('table', 'Exibir em tabela', 'list')}</div>${button('Importar área', 'import-area')}${button('Nova área', 'new-area', '', 'primary', 'plus')}</div></div>${chips()}${tabs}${help ? `<p class="area-section-help">${help}</p>` : ''}${shown.length ? (table ? views.areaTable(shown) : `<div class="areas-grid">${shown.map((item, index) => card(item, index)).join('')}</div>`) : emptyContent}`;
   }
   function areaPage(item) {
     const disciplines = model.topics(item.id);

@@ -1,3 +1,4 @@
+import { createImportActions } from '../areas/import-actions.js';
 import { registerLessonOrderEvents } from '../aulas/lesson-order-events.js';
 import { createAreaActions } from '../areas/area-actions.js';
 import { createArchiveActions } from '../arquivo/archive-actions.js';
@@ -30,6 +31,7 @@ export function registerEvents(ctx) {
   } = ctx;
   const actions = {
     ...createAreaActions(ctx),
+    ...createImportActions(ctx),
     ...createArchiveActions(ctx),
     ...createFormActions(ctx),
     ...createMoveActions(ctx),
