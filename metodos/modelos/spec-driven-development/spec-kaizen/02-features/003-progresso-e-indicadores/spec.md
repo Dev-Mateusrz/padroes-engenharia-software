@@ -2,7 +2,7 @@
 
 ## Identificação
 
-- Estado: spec atualizada para revisão em 13/12/2026; cobertura parcial no protótipo.
+- Estado: spec atualizada para revisão em 14/12/2026; cobertura parcial no protótipo.
 - Fontes: [regras de progresso](../../00-contexto/regras-de-progresso.md), [revisão RP-08](../../00-contexto/revisao-prototipo-2026-12-13.md), [001](../001-organizacao-do-percurso/spec.md), [002](../002-aulas-e-estudo/spec.md) e [004](../004-projetos-praticos/spec.md).
 - [P] identifica referência demonstrada; [C], indicador previsto. O protótipo não possui um painel completo de indicadores da aplicação.
 
@@ -21,6 +21,8 @@ Os cards e a tabela de áreas exibem aulas concluídas/total e uma barra de **pr
 O modelo deriva Pendente/Fazendo/Concluído de aulas e calcula totais do ramo. A exibição desses estados no painel definitivo não deve ser confundida com selos removidos dos cards de áreas.
 
 O produto mantém os indicadores de projetos, áreas concluídas e progresso geral previstos no contexto. Devem ser identificados como indicadores distintos, sem rotular o percentual atual de aulas como se já fosse o geral completo.
+
+A importação Markdown de [001](../001-organizacao-do-percurso/spec.md#regras-da-importação-markdown) acrescenta aulas ao conjunto da nova área. As conclusões opcionais seguem REQ-002-16, sem mudar as fórmulas centrais. O contador da aba Aulas considera as aulas diretas do tema, enquanto totais por ramo incluem descendentes; busca não altera esses denominadores.
 
 ## Informações e regras
 
@@ -67,6 +69,8 @@ As fórmulas e condições exatas estão somente em [regras-de-progresso.md](../
 - CA-003-05 → REQ-003-09/10/12 [C]: Com 10/10 aulas e 1/2 projetos, temas estão concluídos e área ainda não; geral é 91,7%. O percentual do card de estudo pode estar em 100% sem ser confundido com o geral.
 - CA-003-06 → REQ-003-06/10/11 [C para o painel completo]: Adicionar uma aula pendente à área concluída reabre os agrupamentos correspondentes e a área sem desmarcar as aulas antigas ou apagar seu histórico.
 - CA-003-07 → REQ-003-12/13: Alterar prioridade ou marca de revisão mantém percentuais; falha de salvamento deve indicar que o resultado ainda não é persistência confirmada.
+
+- CA-003-08 → REQ-003-01/02/05/07: Importar um ramo com duas aulas diretas e uma em subtópico, apenas uma marcada, resulta em 0/3 sem importar conclusões ou 1/3 com essa opção. O contador da aba Aulas do tema considera apenas suas duas aulas diretas; filtrar a lista não altera as quantidades de conclusão.
 
 ## Fora de escopo e revisão
 

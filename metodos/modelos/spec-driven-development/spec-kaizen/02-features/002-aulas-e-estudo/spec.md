@@ -2,7 +2,7 @@
 
 ## Identificação
 
-- Estado: spec atualizada para revisão funcional em 13/12/2026; sem declaração de implementação definitiva.
+- Estado: spec atualizada para revisão funcional em 14/12/2026; sem declaração de implementação definitiva.
 - Fontes: [revisão do protótipo](../../00-contexto/revisao-prototipo-2026-12-13.md), [decisões do contexto](../../00-contexto/decisoes-complementares.md) e [001](../001-organizacao-do-percurso/spec.md).
 - [P] identifica referência atual; [C], capacidade prevista ainda sem fluxo completo demonstrado.
 - Relações: hierarquia/ciclo da área em 001, indicadores em 003, vínculos de projetos em 004, datas planejadas em 005 e persistência em 006.
@@ -42,6 +42,10 @@ O recorte visível atual é uma lista com alça de ordenação, checkbox, títul
 6. Mover para tema ativo da mesma área, preservando os registros e colocando a aula no fim do destino.
 7. Endereços antigos de aula encaminham para seu tema; não abrir uma página de estudo removida.
 
+### Entrada de aulas por importação
+
+A [importação da SPEC-001](../001-organizacao-do-percurso/spec.md#regras-da-importação-markdown) também cria aulas no tema correspondente e preserva sua sequência. Por padrão, ignora as marcações de conclusão do arquivo e cria aulas pendentes. Ao selecionar explicitamente importar conclusões, somente [x]/[X] vira conclusão, registrada na data da importação pelos mecanismos normais de marcação. O formato não fornece datas históricas, visitas, materiais ou vínculos de projetos.
+
 ## Requisitos verificáveis
 
 - REQ-002-01 [P] → US-002-01: QUANDO criar aula, O SISTEMA DEVE exigir título e tema ativo da mesma área, apresentar localização pesquisável e bloquear confirmação sem destino válido.
@@ -60,6 +64,8 @@ O recorte visível atual é uma lista com alça de ordenação, checkbox, títul
 - REQ-002-14 [P/C] → US-002-02: QUANDO consultar o histórico da aula, O SISTEMA DEVE distinguir conclusão/reversão por data. Os eventos são demonstrados no modelo; sua apresentação ao usuário ainda não tem fluxo completo atual.
 - REQ-002-15 [P/C] → US-002-01: QUANDO uma gravação falhar, O SISTEMA DEVE preservar a intenção para recuperação e indicar a falta de persistência; dados mantidos apenas na sessão não podem ser apresentados como salvos definitivamente.
 
+- REQ-002-16 [P] → US-002-01/02: QUANDO criar aulas por importação válida, O SISTEMA DEVE manter título, tema e ordem e iniciá-las pendentes, salvo opção explícita de importar conclusões; nesse caso registrar apenas as marcações [x]/[X] com a data da importação, sem inferir histórico anterior.
+
 ## Critérios de aceite
 
 - CA-002-01 → REQ-002-01/03: Criar aula a partir de área sem temas mostra ausência de destino e impede confirmação. Selecionar tema válido e título permite salvar e retorna à aba Aulas.
@@ -70,6 +76,8 @@ O recorte visível atual é uma lista com alça de ordenação, checkbox, títul
 - CA-002-06 → REQ-002-10/11 [integração prevista]: Com visitas registradas e pendências na disciplina, retomada mostra esses itens. Ao concluir suas aulas, passa à próxima disciplina; sem pendências, informa conclusão.
 - CA-002-07 → REQ-002-12/13 [C]: Fonte em branco é permitida; material com protocolo inválido é rejeitado sem perder o formulário. Marcar revisão numa aula concluída não a desmarca.
 - CA-002-08 → REQ-002-14/15 [C para a interface completa]: Histórico apresenta conclusão/reversão e falha de gravação permite recuperação, sem falso sucesso de persistência.
+
+- CA-002-09 → REQ-002-16: Importar arquivo com [ ] e [x] sem habilitar conclusões cria todas pendentes; habilitar a opção conclui somente as marcadas, gera os eventos correspondentes e mantém a ordem e o tema. Editar título depois não perde a conclusão importada.
 
 ## Fora do recorte e revisão
 

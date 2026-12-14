@@ -2,7 +2,7 @@
 
 ## Identificação
 
-- Estado: spec atualizada para revisão em 13/12/2026; persistência local demonstrada, acesso definitivo previsto.
+- Estado: spec atualizada para revisão em 14/12/2026; persistência local demonstrada, acesso definitivo previsto.
 - Fontes: [CTX-P12](../../00-contexto/decisoes-complementares.md), [revisão RP-09](../../00-contexto/revisao-prototipo-2026-12-13.md) e [README do protótipo](../../work/prototipo-kaizen/README.md).
 - [P] descreve referência demonstrada; [C] descreve continuidade do produto pretendido. Esta spec é transversal a 001–005.
 
@@ -21,6 +21,8 @@ O protótipo salva estado na chave local `kaizen-prototype-v12` e preferência d
 O avatar com nome fixo é demonstrativo. Não há login, backend, sincronização, rotina de backup ou recuperação de conta. Quando a gravação local falha, o controlador mantém o estado da sessão e informa a limitação. Essas evidências não implementam os requisitos [C].
 
 JSON/estrutura inválidos podem levar a carregar exemplos no protótipo. Essa simplificação não define política de substituição de dados reais na aplicação definitiva.
+
+A [importação Markdown de 001](../001-organizacao-do-percurso/spec.md#regras-da-importação-markdown) lê o arquivo apenas neste navegador e cria registros novos no mesmo estado local. Não restaura IDs, histórico anterior ou cópia de segurança e não cumpre REQ-006-07. Reimportar cria outra área; a não duplicação exigida para inicialização/recuperação não se aplica a esse fluxo. Salvamento e indisponibilidade de armazenamento continuam sujeitos aos limites locais já descritos.
 
 ## Informações e regras
 
