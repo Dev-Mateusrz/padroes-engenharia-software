@@ -152,3 +152,13 @@ Ainda sem execução do produto definitivo registrada. Ao iniciar uma frente, ac
 | 14/12/2026 | Plano inicial criado a partir do contexto, seis specs, revisão do protótipo e inspeção dos checkouts definitivos. | I00–I09 e ORD-001–024 cadastrados como A fazer; próximo item ORD-001. |
 
 [Voltar às specs](README.md) · [Mapa das funcionalidades](02-features/README.md)
+
+Atualização de referência do protótipo: subtópicos passaram a usar a lista de TEMAS (nome, aulas do ramo e navegação). SPEC-001, REQ-001-07 atualizado por solicitação do usuário. ORD-007 permanece A fazer no produto definitivo. Validação: lint e 47 testes passaram; conferência visual no navegador pendente.
+
+Ajuste visual do protótipo: barras de rolagem globais com trilho verde suave, indicador arredondado e estados hover/ativo na paleta do Kaizen; inclui rolagem horizontal e cores de alto contraste. Build aprovado. Conferência visual bloqueada por falha de associação da aba à sessão do navegador. Frentes do produto definitivo permanecem inalteradas.
+
+Revisão visual solicitada: barras mais finas (8 px), trilho transparente e indicador cinza esverdeado com hover e arraste suaves. Substitui a paleta anterior. Build aprovado; validação visual permanece pendente.
+
+Evolução autorizada do protótipo: importação de área por Markdown, com prévia, hierarquia, níveis, validação, conclusão opcional e Desfazer. Fonte de formato e limites: work/prototipo-kaizen/README.md e docs/modelo-roadmap.md. Lint, 51 testes e build aprovados. Modal conferido visualmente; seleção de arquivo via automação bloqueada pela permissão de arquivos locais da extensão do Chrome. Nenhuma frente do produto definitivo foi concluída por essa experimentação.
+
+Registro dos commits organizados: ead821e (lista de subtópicos), 4c2d1f5 (barras de rolagem) e 5389a27 (importação Markdown, testes e exemplos Web/Android). Verificação final: lint, 51 testes e build aprovados; npm run check interrompido no format:check por diferenças de formatação em 100 arquivos preexistentes fora das alterações desta entrega.
