@@ -2,12 +2,14 @@
 
 Decisão CTX-P07, definida em 30/11/2026 por delegação do usuário. Complementa as respostas 7, 9, 10, 11 e 13. Ver [origem e alcance das decisões](decisoes-complementares.md).
 
+Alinhamento em 13/12/2026: as fórmulas abaixo são a regra do produto pretendido. Os cards/tabela do protótipo mostram **progresso de estudo**, usando apenas aulas. O geral de aulas + projetos e a contagem global de áreas concluídas ainda não têm interface completa. Ver [SPEC-003](../02-features/003-progresso-e-indicadores/spec.md) e [RP-08](revisao-prototipo-2026-12-13.md).
+
 ## Unidades e escopo
 
 - Aula e projeto são unidades independentes, com peso igual dentro de seu indicador. Cada registro conta uma vez no escopo, independentemente da profundidade, de quantos conteúdos aborda ou de quantos projetos referenciam uma aula.
 - Para um tópico, considerar suas aulas diretas e todas as aulas de seus descendentes. Para uma área, considerar todas as aulas e todos os projetos ativos de sua árvore.
 - Agrupamentos são visões derivadas dessas unidades. Seus totais e estados aparecem na visão geral, mas não são somados novamente ao cálculo geral: criar mais subtópicos não pode aumentar o peso das mesmas aulas.
-- Registros arquivados, inclusive os que pertencem a um ramo arquivado, não entram nos indicadores atuais. Seus dados e eventos continuam no histórico.
+- Registros arquivados ou na Lixeira, inclusive os pertencentes a seus ramos, não entram nos agregados do percurso ativo. Suas contagens de estudo podem ser exibidas na coleção correspondente para preservar a referência anterior. A exclusão definitiva de uma área remove o ramo e seus eventos, conforme a SPEC-001.
 
 ## Indicadores
 

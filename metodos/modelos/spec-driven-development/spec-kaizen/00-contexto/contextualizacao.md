@@ -1,8 +1,10 @@
 # Contextualização consolidada do Kaizen
 
-Etapa 1 — contexto e mapa dos repositórios. Atualizado em 30/11/2026.
+Etapa 1 — contexto e mapa dos repositórios. Base consolidada em 30/11/2026; alinhada ao protótipo em 13/12/2026.
 
 **Status: contextualização consolidada, com as 12 pendências resolvidas sob delegação do usuário.** As definições expressas e a origem dos complementos estão em [definições aprovadas e decisões delegadas](definicoes-aprovadas.md). As 15 respostas e os anexos permanecem preservados.
+
+A [revisão do protótipo](revisao-prototipo-2026-12-13.md) registra os ajustes posteriores solicitados e sua cobertura. As [seis specs](../02-features/README.md) distinguem o fluxo atual dos comportamentos previstos, sem declarar uma implementação definitiva.
 
 ## Propósito e usuário
 
@@ -25,11 +27,11 @@ A prioridade é **o sistema de progressão e a criação de áreas, tópicos, su
 A primeira versão completa inclui:
 
 - Trilha de Desenvolvimento Web pré-preparada e organização editável.
-- Aulas em checklist, com descrição, fonte e links complementares.
+- Aulas em checklist com cadastro simplificado de título/localização. Descrição, fonte, materiais e marcações continuam preservados e previstos, mas sem fluxo completo de edição no protótipo atual.
 - Indicadores e conclusão automática dos agrupamentos.
 - Projetos de aulas e consolidados, com informações, orientações e links das entregas.
 - Resumo diário simples, usando datas planejadas nos próprios itens e tarefas avulsas.
-- Preservação dos registros entre acessos, histórico simples e arquivamento reversível.
+- Preservação dos registros entre acessos, histórico simples, arquivamento e lixeira de áreas; exclusão definitiva apenas após confirmação própria na lixeira.
 
 A sequência de construção é organização/aulas, progresso/preservação, projetos e resumo diário. Organização e progresso formam o primeiro incremento utilizável; as demais partes completam a versão. Ver CTX-P01 em [decisões complementares](decisoes-complementares.md).
 
@@ -37,7 +39,7 @@ A sequência de construção é organização/aulas, progresso/preservação, pr
 
 Uma área possui tópicos; tópicos dentro de outros são subtópicos, com profundidade variável. Aulas podem existir em qualquer tópico. Isso permite representar Desenvolvimento Web → Backend → JavaScript → Fundamentos → Aulas, sem exigir que todos os assuntos tenham o mesmo número de níveis.
 
-A ordem é editável e orientativa. “Continuar estudos” aponta para a primeira aula pendente nessa ordem; revisões e projetos pendentes também ficam acessíveis. O usuário pode estudar fora da ordem.
+A sequência é orientativa. O protótipo permite reordenar aulas dentro do tema e mover temas/aulas na mesma área; não apresenta ordenação manual de áreas nem controles próprios de reordenação de temas. A prévia de área retoma pendências da disciplina da última aula registrada ou da próxima disciplina pendente. Revisões e projetos pendentes continuam previstos, sem fluxo completo demonstrado. O usuário pode estudar fora da ordem.
 
 As aulas têm conclusão binária, manual e reversível, sem estado de início. “Terminar o Material” e “Revisar Conteúdo” são marcações independentes da conclusão. Orientações de estudo são opcionais. Título e tópico são o cadastro mínimo; as demais informações podem ser complementadas depois. Anotações pessoais continuam no caderno físico.
 
@@ -49,9 +51,9 @@ O usuário controla a criação e as marcações dos projetos. Projetos de aulas
 
 Aulas e projetos mantêm conclusões independentes. Tópicos e subtópicos são concluídos pelas aulas correspondentes, independentemente dos projetos. Áreas são concluídas quando todas as suas unidades ativas de estudo e prática estão concluídas.
 
-Os indicadores mostram quantidades e percentuais de aulas e projetos, áreas concluídas e progresso geral por área. Cada aula e projeto tem o mesmo peso no cálculo geral. Tópicos aparecem como agrupamentos derivados, sem contar novamente as mesmas aulas. Escopos vazios não são concluídos automaticamente.
+Os indicadores pretendidos mostram aulas, projetos, áreas concluídas e geral por área, com peso igual para aulas/projetos no geral e sem contar temas novamente. No protótipo atual, cards/tabela exibem somente progresso de estudo pelas aulas; isso não é o indicador geral completo. Escopos vazios não são concluídos automaticamente.
 
-Alterar a organização preserva a identidade dos registros. Novos itens, arquivamentos, restaurações e reversões recalculam o progresso atual, mantendo o histórico. A primeira versão oferece arquivamento reversível em vez de exclusão definitiva.
+Alterar a organização preserva identidades e marcações. Arquivamento, envio à lixeira e restauração de áreas mantêm os registros. A exclusão definitiva pela lixeira remove o ramo e seus eventos, sem Desfazer; essa decisão posterior substitui o limite inicial de somente arquivamento para áreas.
 
 Fontes principais: [regras de progresso](regras-de-progresso.md) e CTX-P09/CTX-P10 em [decisões complementares](decisoes-complementares.md).
 
@@ -65,7 +67,7 @@ Fonte: CTX-P03 em [decisões complementares](decisoes-complementares.md).
 
 ## Conteúdo inicial e limites
 
-Desenvolvimento Web recebe o tópico Frontend com os 14 blocos e 169 aulas da fonte, o tópico de IA com seus seis grupos e 65 aulas e quatro projetos preparados. Backend começa como agrupamento vazio para cadastro pelo usuário. A trilha inicial não duplica os exemplos sobrepostos da entrevista nem inventa uma ementa Backend.
+Na referência atual, Desenvolvimento Web recebe diretamente os 14 temas e 169 aulas da fonte e o tema 15 de IA com seis subtópicos e 65 aulas: 21 agrupamentos e 234 aulas. Quatro projetos são registros demonstrativos. O catálogo não cria pais obrigatórios Frontend/Backend; a hierarquia variável permite ao usuário organizar outros agrupamentos sem duplicar a massa inicial.
 
 Os itens começam pendentes. Base, Profissional e Especialização são mapeados para Básico, Intermediário e Avançado, com edição permitida. Fontes e títulos permanecem rastreáveis; links desconhecidos ficam vazios. Detalhes: [catálogo inicial](catalogo-inicial.md).
 
@@ -79,6 +81,6 @@ Conta pessoal privada, autenticação, recuperação de acesso, persistência co
 
 As specs oficiais estão em padroes-engenharia-software/metodos/modelos/spec-driven-development/spec-kaizen. O acervo anterior fica em legacy/spec-kaizen apenas como referência. Frontend e backend mantêm repositórios próprios: [mapa dos repositórios](mapa-repositorios.md).
 
-As 12 pendências desta etapa estão [resolvidas e rastreadas](pendencias.md). O próximo trabalho é detalhar as funcionalidades a partir deste contexto e depois realizar seu planejamento técnico. Nenhum código de aplicação foi produzido nesta etapa.
+As 12 pendências originais estão [resolvidas e rastreadas](pendencias.md). Os ajustes posteriores e limites de cobertura estão na [revisão do protótipo](revisao-prototipo-2026-12-13.md). As specs foram atualizadas para revisão; o planejamento técnico e a implementação definitiva continuam em etapas próprias.
 
 [Voltar ao índice](README.md)

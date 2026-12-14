@@ -1,6 +1,6 @@
 # Definições aprovadas e decisões delegadas
 
-Atualizado em 30/11/2026. Este registro distingue as definições expressas pelo usuário das escolhas complementares feitas pelo assistente sob autorização.
+Base de 30/11/2026; referência atualizada em 13/12/2026. Este registro distingue as definições expressas pelo usuário das escolhas complementares feitas pelo assistente sob autorização.
 
 ## Base expressamente aprovada pelo usuário
 
@@ -32,6 +32,12 @@ As escolhas efetuadas sob essa autorização são identificadas como decisões d
 - [Registro das pendências resolvidas](pendencias.md): rastreabilidade de CTX-P01 a CTX-P12.
 
 Esses documentos são as fontes principais de cada decisão atual. Menções a pontos em aberto nas respostas originais retratam o momento da entrevista e devem ser lidas com esses complementos.
+
+## Atualização a partir do protótipo
+
+Em 13/12/2026, o usuário pediu atualizar todas as specs de funcionalidades a partir de `work/prototipo-kaizen`. A [revisão funcional](revisao-prototipo-2026-12-13.md) identifica a fonte e os ajustes RP-01 a RP-10, incluindo lixeira de áreas, prioridade/capa, cadastro simplificado de aulas e mapeamento atual do catálogo.
+
+As [seis specs](../02-features/README.md) estão atualizadas para revisão. Distinguir comportamento demonstrado de requisito do contexto ainda sem interface; atualizar documentação não aprova o protótipo como aplicação definitiva. As 15 respostas originais continuam preservadas.
 
 ## Local oficial e alcance
 
