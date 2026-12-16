@@ -7,6 +7,7 @@ Atualizado em 14/12/2026 a partir da cópia de trabalho de [prototipo-kaizen](..
 - [Contextualização](../00-contexto/contextualizacao.md), [decisões complementares](../00-contexto/decisoes-complementares.md), [regras de progresso](../00-contexto/regras-de-progresso.md) e [catálogo inicial](../00-contexto/catalogo-inicial.md).
 - [Revisão do protótipo](../00-contexto/revisao-prototipo-2026-12-13.md): evidências, divergências e mudanças que atualizam o contexto anterior.
 - [Modelo de spec](../_template-feature.md): estrutura documental.
+- [Stack e design compartilhado](../01-stack/README.md): seleção técnica e pesquisa de 15/12/2026, sem substituir os requisitos funcionais.
 
 **[P]** identifica referência do protótipo, com a limitação de cobertura informada. **[C]** identifica comportamento mantido do contexto sem fluxo completo demonstrado. Requisitos e critérios de aceite são comportamento especificado; a cobertura do protótipo não substitui sua verificação no produto.
 
@@ -49,6 +50,6 @@ Seguir a [ordem de implementação e acompanhamento](../ordem-de-implementacao.m
 
 Os tasks.md detalharão as frentes ORD do plano; seus avanços devem atualizar o acompanhamento central na mesma entrega. A ordem antecipa a base transversal de 006 e divide 003 entre estudo e indicadores completos, preservando a prioridade de organização/aulas/progresso antes de projetos e resumo diário.
 
-Esta etapa documental não cria design, tasks.md ou código definitivo. Critérios com marcação [C] descrevem a entrega pretendida e não aprovam telas que ainda não existem. Uma mudança de comportamento deve atualizar a fonte principal e as specs afetadas.
+A atualização funcional de 14/12/2026 não criou design ou código definitivo. Em 15/12/2026, a [definição técnica compartilhada](../01-stack/README.md) acrescentou stack, arquitetura e tarefas de planejamento; os designs e tasks.md por feature continuam pendentes. Critérios com marcação [C] descrevem a entrega pretendida e não aprovam telas que ainda não existem. Uma mudança de comportamento deve atualizar a fonte principal e as specs afetadas.
 
 [Voltar às specs](../README.md)

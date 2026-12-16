@@ -1,6 +1,6 @@
 # Kaizen — ordem de implementação e acompanhamento
 
-Criada em 14/12/2026. Última atualização: **14/12/2026**.
+Criada em 14/12/2026. Última atualização: **15/12/2026**.
 
 ## Objetivo e autoridade
 
@@ -12,18 +12,18 @@ As regras continuam nas [seis specs](02-features/README.md), na [contextualizaç
 
 ## Situação e próximo trabalho
 
-| Item | Estado em 14/12/2026 |
+| Item | Estado em 15/12/2026 |
 | --- | --- |
 | Contexto | Consolidado; decisões complementares e ajustes RP-01 a RP-10 registrados. |
 | Specs 001–006 | Detalhadas em 13/12/2026; 001/002/003/006 e mapa atualizados em 14/12/2026 conforme os quatro commits de referência. |
 | Protótipo | Referência experimental com cobertura parcial; consultar a [revisão](00-contexto/revisao-prototipo-2026-12-13.md). |
 | Frontend e backend definitivos | Checkouts locais com `AGENTS.md` e pastas `specs/` vazias; sem código de aplicação ou comandos definidos. |
-| Design e tarefas técnicas | Ainda não preparados nas specs oficiais. |
+| Design e tarefas técnicas | [Stack e arquitetura compartilhada](01-stack/README.md) preparadas com pesquisa atual e tarefas técnicas; designs/contratos e tasks.md por feature ainda pendentes. |
 | Incrementos do produto | Nenhum concluído ou em implementação definitiva. |
-| Próximo item | **ORD-001 — revisar a base funcional para o planejamento.** |
+| Próximo item | **ORD-002 — completar designs/contratos por funcionalidade e primeiros tasks.md**, conforme [TSK-STK-004/005](01-stack/tasks.md). |
 | Impedimentos registrados | Nenhum impedimento externo identificado nesta organização; existem dependências a cumprir. |
 
-O estado acima se refere aos arquivos locais examinados. A existência de telas, dados ou testes no protótipo não conclui tarefas do produto definitivo. A criação deste plano também não conclui ORD-001 ou ORD-002.
+O estado acima se refere aos arquivos locais examinados. A existência de telas, dados ou testes no protótipo não conclui tarefas do produto definitivo. ORD-001 foi concluída em 15/12/2026 como revisão documental das seis specs e suas dependências; ORD-002 está em andamento com a definição técnica compartilhada. Isso não representa aprovação visual dos fluxos previstos nem homologação de dependências instaladas.
 
 ## Ordem dos contextos e incrementos
 
@@ -52,8 +52,8 @@ Destino: **Specs** = fonte oficial compartilhada; **FE** = `frontend-kaizen`; **
 
 | ID | Incremento | Entrega e referência normativa | Depende de | Destino | Estado |
 | --- | --- | --- | --- | --- | --- |
-| ORD-001 | I00 | Revisar fluxos e aceites de 001–006, RP-01 a RP-10 e diferenças entre protótipo e produto; registrar decisões funcionais ainda necessárias, sem reabrir definições já resolvidas. | — | Specs | A fazer |
-| ORD-002 | I00 | Registrar design compartilhado e designs por funcionalidade: arquitetura, contratos, identidades, eventos, persistência, acesso, disponibilização, recuperação e validação. Detalhar os primeiros `tasks.md` com vínculos a REQ/CA e ORD; completar os demais antes de seu incremento. | ORD-001 | Specs | A fazer |
+| ORD-001 | I00 | Revisar fluxos e aceites de 001–006, RP-01 a RP-10 e diferenças entre protótipo e produto; registrar decisões funcionais ainda necessárias, sem reabrir definições já resolvidas. | — | Specs | Concluída — revisão documental em 15/12/2026 |
+| ORD-002 | I00 | Registrar design compartilhado e designs por funcionalidade: arquitetura, contratos, identidades, eventos, persistência, acesso, disponibilização, recuperação e validação. Detalhar os primeiros `tasks.md` com vínculos a REQ/CA e ORD; completar os demais antes de seu incremento. | ORD-001 | Specs | Em andamento — stack e design compartilhado preparados; detalhamento por feature pendente |
 | ORD-003 | I01 | Inicializar FE/BE conforme design, estabelecer comunicação e registrar comandos reais de execução e verificação nos repositórios. | ORD-002 | FE + BE | A fazer |
 | ORD-004 | I01 | Implementar entrada, saída, proteção dos registros e recuperação da mesma conta pessoal. [006](02-features/006-acesso-e-continuidade/spec.md): REQ-03/04. | ORD-003 | FE + BE | A fazer |
 | ORD-005 | I01 | Estabelecer persistência confirmada e tratamento recuperável de falha; dados inválidos não são substituídos por exemplos. Preferência de exibição não bloqueia conteúdo. [006](02-features/006-acesso-e-continuidade/spec.md): REQ-05/06/09/11; aplicar a cada fluxo posterior. | ORD-004 | FE + BE | A fazer |
@@ -139,17 +139,19 @@ O acompanhamento é mantido junto ao trabalho executado. Este arquivo não cria 
 
 ### Registros de execução
 
-Ainda sem execução do produto definitivo registrada. Ao iniciar uma frente, acrescentar uma linha neste formato; manter o detalhamento individual no `tasks.md` vinculado.
+Ainda sem implementação do produto definitivo registrada. A execução documental iniciada em 15/12/2026 está abaixo; manter o detalhamento individual no `tasks.md` vinculado.
 
 | Frente | Tarefas e responsável | Evidência da entrega | Verificações e resultado | Impedimento/próxima ação | Atualização |
 | --- | --- | --- | --- | --- | --- |
-| — | — | — | — | Iniciar ORD-001. | 14/12/2026 |
+| ORD-001 | [TSK-STK-001](01-stack/tasks.md); agente principal e três subagentes de pesquisa | [Revisão e matriz](01-stack/rastreabilidade.md), seis specs, contexto, RP-01 a RP-10 e importação lidos | Conferência documental: 84 requisitos e 48 aceites cobertos, sem IDs ausentes ou desconhecidos; revisão não identificou decisão funcional bloqueante para selecionar a stack. | Concluída documentalmente; fluxos previstos ainda exigem design e aceite no produto. | 15/12/2026 |
+| ORD-002 | [TSK-STK-002/003 concluídas; 004/005 pendentes](01-stack/tasks.md); agente principal, pesquisas e revisão por três subagentes | [Stack](01-stack/stack.md), [design compartilhado](01-stack/design.md) e [pesquisa oficial de 2026](01-stack/pesquisa-2026.md) | Fontes/release/peers revisados; revisão cruzada incorporou lock por área também nas conclusões concorrentes. Links locais e cobertura documental conferidos; sem testes de aplicação, instalação ou deploy. | Completar designs/contratos e primeiros tasks.md de features. Homologar dependências reais em ORD-003. | 15/12/2026 |
 
 ### Histórico de mudanças do plano
 
 | Data | Mudança | Efeito na sequência |
 | --- | --- | --- |
 | 14/12/2026 | Plano inicial criado a partir do contexto, seis specs, revisão do protótipo e inspeção dos checkouts definitivos. | I00–I09 e ORD-001–024 cadastrados como A fazer; próximo item ORD-001. |
+| 15/12/2026 | Revisão integral das seis specs e pesquisa de stack atual com três subagentes; definição técnica e arquitetura compartilhada adicionadas em 01-stack. | ORD-001 concluída documentalmente; ORD-002 em andamento; próximo item detalhar designs/contratos e tarefas por feature. ORD-003–024 e marcos M1/M2 continuam A fazer. |
 
 Atualização documental em 14/12/2026: mapa de funcionalidades e SPEC-001/002/003/006 alinhados a ead821e, 4c2d1f5, 5389a27 e bf2b2d9. Importação especificada em REQ-001-19 a 21 e REQ-002-16, com critérios para hierarquia, limites, conclusões e reimportação. Rolagem registrada como padrão transversal no mapa. Sem avanço dos estados ORD ou dos marcos; próximo item permanece ORD-001, agora incluindo a revisão desses requisitos de importação antes de planejar sua entrega definitiva.
 

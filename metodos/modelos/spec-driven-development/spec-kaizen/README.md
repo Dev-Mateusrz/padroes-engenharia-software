@@ -25,4 +25,10 @@ A versão anterior serve para consulta e reutilização seletiva de ideias. Seus
 
 As implementações definitivas permanecem nos repositórios `frontend-kaizen` e `backend-kaizen`. O [protótipo local](work/prototipo-kaizen/README.md) é referência de experimentação; sua concentração sob SPEC-001 não determina a separação funcional das specs. A [ordem de implementação](ordem-de-implementacao.md) organiza os próximos passos: revisão dos detalhamentos, planejamento técnico e entregas por dependência, distinguindo o primeiro incremento utilizável da versão completa.
 
+## Definição da stack — 15/12/2026
+
+A leitura das seis specs e a pesquisa de tecnologias atuais foram realizadas com três subagentes. O [índice técnico](01-stack/README.md) reúne a [stack selecionada](01-stack/stack.md), o [design compartilhado](01-stack/design.md), as [fontes oficiais e alternativas de 2026](01-stack/pesquisa-2026.md), a [cobertura dos 84 requisitos e 48 aceites](01-stack/rastreabilidade.md) e as [tarefas técnicas](01-stack/tasks.md).
+
+As escolhas foram elaboradas pelo assistente sob a solicitação de definir a stack. ORD-001 está concluída como revisão documental; ORD-002 está em andamento, com stack e arquitetura compartilhada preparadas. Designs/contratos por funcionalidade e primeiros planos de implementação continuam pendentes. Nenhuma aplicação, instalação de dependências ou disponibilização foi concluída; a homologação técnica do conjunto ocorrerá na inicialização. Consultar o acompanhamento central para o próximo item.
+
 [Voltar ao índice](../README.md)
