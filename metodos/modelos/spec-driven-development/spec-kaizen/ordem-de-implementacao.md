@@ -1,6 +1,6 @@
 # Kaizen — ordem de implementação e acompanhamento
 
-Criada em 14/12/2026. Última atualização em **17/12/2026**.
+Criada em 14/12/2026. Última atualização em **18/12/2026**.
 
 ## Objetivo e autoridade
 
@@ -20,10 +20,10 @@ A base local de ORD-003 passou para ASP.NET Core com Bearer JWT por decisão do 
 | Specs 001–006 | Detalhadas em 13/12/2026; 001/002/003/006 e mapa atualizados em 14/12/2026 conforme os quatro commits de referência. |
 | Protótipo | Referência experimental com cobertura parcial; consultar a [revisão](00-contexto/revisao-prototipo-2026-12-13.md). |
 | Frontend e backend definitivos | Dependências instaladas e lockfiles gerados. Builds e comunicação HTTP da base local verificados. PostgreSQL 19 validado pelo driver. |
-| Design e tarefas técnicas | [Stack e arquitetura compartilhada](01-stack/README.md) preparadas com pesquisa atual e tarefas técnicas; designs/contratos e tasks.md por feature ainda pendentes. |
-| Incrementos do produto | Nenhum concluído ou em implementação definitiva. |
-| Próximo item | **ORD-002 — completar designs/contratos por funcionalidade e primeiros tasks.md**, conforme [TSK-STK-004/005](01-stack/tasks.md). |
-| Impedimentos registrados | Nenhum impedimento externo identificado nesta organização; existem dependências a cumprir. |
+| Design e tarefas técnicas | [Stack e arquitetura compartilhada](01-stack/README.md) preparadas com pesquisa atual e tarefas técnicas; [SPEC-001](02-features/001-organizacao-do-percurso/design.md) e [SPEC-002](02-features/002-aulas-e-estudo/design.md) detalhadas. Demais designs e tarefas por feature seguem pendentes. |
+| Incrementos do produto | SPEC-001 e SPEC-002 implementadas em ambos os repositórios e em validação. Complementos de estudo antecipados a pedido do usuário. I01 e os marcos M1/M2 permanecem pendentes. |
+| Próximo item | **ORD-004/005 — acesso e continuidade**, incluindo emissor e login reais. Revalidar estudo e visitas com a conta real e concluir os aceites integrados. |
+| Impedimentos registrados | Emissor real e fluxo de conta pendentes; auditoria online NuGet indisponível na verificação de 18/12. |
 
 ORD-001 foi concluída em 15/12/2026 como revisão documental. ORD-002 segue em andamento. A pedido do usuário, a instalação e a verificação da base local foram antecipadas em ORD-003 em 17/12/2026. A homologação por funcionalidade depende dos designs e contratos correspondentes.
 
@@ -59,18 +59,18 @@ Destino: **Specs** = fonte oficial compartilhada; **FE** = `frontend-kaizen`; **
 | ORD-003 | I01 | Inicializar FE/BE conforme design, estabelecer comunicação e registrar comandos reais de execução e verificação nos repositórios. | ORD-002. Instalação da base local antecipada a pedido do usuário. | FE + BE | Em andamento. Arquitetura inicial, documentação, agentes, builds, proxy e PostgreSQL local verificados. |
 | ORD-004 | I01 | Implementar entrada, saída, proteção dos registros e recuperação da mesma conta pessoal. [006](02-features/006-acesso-e-continuidade/spec.md): REQ-03/04. | ORD-003 | FE + BE | A fazer |
 | ORD-005 | I01 | Estabelecer persistência confirmada e tratamento recuperável de falha; dados inválidos não são substituídos por exemplos. Preferência de exibição não bloqueia conteúdo. [006](02-features/006-acesso-e-continuidade/spec.md): REQ-05/06/09/11; aplicar a cada fluxo posterior. | ORD-004 | FE + BE | A fazer |
-| ORD-006 | I02 | Criar/editar áreas, prioridade, capas e blocos/tabela com rascunho protegido, validações e teclado/foco. [001](02-features/001-organizacao-do-percurso/spec.md): REQ-01 a 04/10/18; completar coleções em ORD-012. | ORD-005 | FE + BE | A fazer |
-| ORD-007 | I02 | Criar temas/subtópicos, navegar, buscar e mover na mesma área sem ciclos; manter identidade e descendentes. [001](02-features/001-organizacao-do-percurso/spec.md): REQ-05 a 10/15. | ORD-006 | FE + BE | A fazer |
-| ORD-008 | I03 | Criar/editar aulas com título e tema; preservar dados complementares e rascunhos; busca e redirecionamento de endereços antigos. [002](02-features/002-aulas-e-estudo/spec.md): REQ-01 a 03/08/09/15. | ORD-007 | FE + BE | A fazer |
-| ORD-009 | I03 | Concluir/reverter aula, registrar data ativa e eventos sem duplicação; preservar histórico para consulta posterior. [002](02-features/002-aulas-e-estudo/spec.md): REQ-04/05. | ORD-008 | FE + BE | A fazer |
-| ORD-010 | I03 | Reordenar aulas por arraste/teclado e mover entre temas da mesma área, preservando registros. [002](02-features/002-aulas-e-estudo/spec.md): REQ-06/07. | ORD-009 | FE + BE | A fazer |
-| ORD-011 | I03 | Exibir estudo do ramo e estados derivados, com contagens exatas, vazios, filtros e recalculação dos escopos afetados. [003](02-features/003-progresso-e-indicadores/spec.md): REQ-01 a 07/12/13; integrar arquivo em ORD-012. | ORD-010 | FE + BE | A fazer |
-| ORD-012 | I04 | Completar coleções, arquivar, lixeira, desfazer, restaurar e excluir definitivamente áreas, incluindo confirmação, ramo e eventos. Revalidar acesso antigo e estudo preservado. [001](02-features/001-organizacao-do-percurso/spec.md): REQ-01/11 a 15; [006](02-features/006-acesso-e-continuidade/spec.md): REQ-10. Integrar projetos e resumo quando existirem. | ORD-011 | FE + BE | A fazer |
-| ORD-013 | I04 | Preparar área/temas e 234 aulas do catálogo, pendentes, sem duplicar nem sobrescrever edições ou ressuscitar exclusões. [001](02-features/001-organizacao-do-percurso/spec.md): REQ-17; [006](02-features/006-acesso-e-continuidade/spec.md): REQ-08. Os quatro projetos serão completados em ORD-019. | ORD-012 | Specs + FE + BE | A fazer |
-| ORD-014 | I04 | Integrar visitas reais e prévia de retomada: última disciplina acessível ou próxima pendente, incluindo vazio/concluído. [001](02-features/001-organizacao-do-percurso/spec.md): REQ-16; [002](02-features/002-aulas-e-estudo/spec.md): REQ-10/11. | ORD-013 | FE + BE | A fazer |
+| ORD-006 | I02 | Criar/editar áreas, prioridade, capas e blocos/tabela com rascunho protegido, validações e teclado/foco. [001](02-features/001-organizacao-do-percurso/spec.md): REQ-01 a 04/10/18; completar coleções em ORD-012. | ORD-005 | FE + BE | Em validação — implementação antecipada; [tarefas](02-features/001-organizacao-do-percurso/tasks.md). Continuidade depende de ORD-005. |
+| ORD-007 | I02 | Criar temas/subtópicos, navegar, buscar e mover na mesma área sem ciclos; manter identidade e descendentes. [001](02-features/001-organizacao-do-percurso/spec.md): REQ-05 a 10/15. | ORD-006 | FE + BE | Em validação — hierarquia e importação implementadas; [evidências](02-features/001-organizacao-do-percurso/tasks.md). |
+| ORD-008 | I03 | Criar/editar aulas com título e tema; preservar dados complementares e rascunhos; busca e redirecionamento de endereços antigos. [002](02-features/002-aulas-e-estudo/spec.md): REQ-01 a 03/08/09/15. | ORD-007 | FE + BE | Em validação — API e interface implementadas e testadas localmente. |
+| ORD-009 | I03 | Concluir/reverter aula, registrar data ativa e eventos sem duplicação; preservar histórico para consulta posterior. [002](02-features/002-aulas-e-estudo/spec.md): REQ-04/05. | ORD-008 | FE + BE | Em validação — API e interface implementadas e testadas localmente. |
+| ORD-010 | I03 | Reordenar aulas por arraste/teclado e mover entre temas da mesma área, preservando registros. [002](02-features/002-aulas-e-estudo/spec.md): REQ-06/07. | ORD-009 | FE + BE | Em validação — API e interface implementadas e testadas localmente. |
+| ORD-011 | I03 | Exibir estudo do ramo e estados derivados, com contagens exatas, vazios, filtros e recalculação dos escopos afetados. [003](02-features/003-progresso-e-indicadores/spec.md): REQ-01 a 07/12/13; integrar arquivo em ORD-012. | ORD-010 | FE + BE | Parcial — estudo do ramo e contagens verificados; indicadores completos dependem de projetos e validação integrada. |
+| ORD-012 | I04 | Completar coleções, arquivar, lixeira, desfazer, restaurar e excluir definitivamente áreas, incluindo confirmação, ramo e eventos. Revalidar acesso antigo e estudo preservado. [001](02-features/001-organizacao-do-percurso/spec.md): REQ-01/11 a 15; [006](02-features/006-acesso-e-continuidade/spec.md): REQ-10. Integrar projetos e resumo quando existirem. | ORD-011 | FE + BE | Parcial — ciclo da área verificado; revalidar com estudo, projetos e continuidade. |
+| ORD-013 | I04 | Preparar área/temas e 234 aulas do catálogo, pendentes, sem duplicar nem sobrescrever edições ou ressuscitar exclusões. [001](02-features/001-organizacao-do-percurso/spec.md): REQ-17; [006](02-features/006-acesso-e-continuidade/spec.md): REQ-08. Os quatro projetos serão completados em ORD-019. | ORD-012 | Specs + FE + BE | Parcial — catálogo de aulas preparado e testado com concorrência; validar continuidade na conta real. |
+| ORD-014 | I04 | Integrar visitas reais e prévia de retomada: última disciplina acessível ou próxima pendente, incluindo vazio/concluído. [001](02-features/001-organizacao-do-percurso/spec.md): REQ-16; [002](02-features/002-aulas-e-estudo/spec.md): REQ-10/11. | ORD-013 | FE + BE | Em validação — visitas explícitas e retomada integradas; validação com identidade real pendente. |
 | ORD-015 | I04 | Implementar e verificar cópia recuperável e restauração, rejeitando cópia inválida e preservando IDs, relações, marcações e histórico. Registrar rotina e retenção conforme design. [006](02-features/006-acesso-e-continuidade/spec.md): REQ-07/09; ampliar a cobertura a cada novo tipo de registro. | ORD-014 | FE + BE | A fazer |
 | ORD-016 | I04 | Verificar M1 em integração e registrar evidências do núcleo utilizável; corrigir falhas bloqueantes antes de concluir. | ORD-015 | Specs + FE + BE | A fazer |
-| ORD-017 | I05 | Disponibilizar materiais/metadados opcionais, Revisar Conteúdo/Terminar o Material, acesso às aulas marcadas e histórico de conclusão/reversão. Definir apresentação no design sem reintroduzir telas removidas. [002](02-features/002-aulas-e-estudo/spec.md): REQ-12 a 15; CTX-P04. | ORD-016 | FE + BE | A fazer |
+| ORD-017 | I05 | Disponibilizar materiais/metadados opcionais, Revisar Conteúdo/Terminar o Material, acesso às aulas marcadas e histórico de conclusão/reversão. Definir apresentação no design sem reintroduzir telas removidas. [002](02-features/002-aulas-e-estudo/spec.md): REQ-12 a 15; CTX-P04. | ORD-016 | FE + BE | Em validação — antecipação solicitada pelo usuário; metadados, marcas e histórico disponíveis. |
 | ORD-018 | I06 | Criar/editar/consultar projetos com origem, escopo Aulas/Consolidado, vínculos e informações opcionais; validar URLs. [004](02-features/004-projetos-praticos/spec.md): REQ-01 a 04/06/07/11. | ORD-017 | FE + BE | A fazer |
 | ORD-019 | I06 | Concluir/reabrir e arquivar/restaurar projetos, sem alterar aulas; integrar ciclo da área e eventos, completar quatro projetos do catálogo e incluir projetos na recuperação. [004](02-features/004-projetos-praticos/spec.md): REQ-05/08 a 11. Preparar atualização dos indicadores para ORD-020. | ORD-018 | FE + BE | A fazer |
 | ORD-020 | I07 | Integrar e apresentar indicadores próprios de projetos, geral da área e áreas elegíveis concluídas; preservar conclusões históricas e recalcular após alterações. [003](02-features/003-progresso-e-indicadores/spec.md): REQ-08 a 13; [004](02-features/004-projetos-praticos/spec.md): REQ-10. | ORD-019 | FE + BE | A fazer |
@@ -141,7 +141,7 @@ O acompanhamento é mantido junto ao trabalho executado. Este arquivo não cria 
 
 ### Registros de execução
 
-Ainda sem implementação do produto definitivo registrada. A execução documental iniciada em 15/12/2026 está abaixo; manter o detalhamento individual no `tasks.md` vinculado.
+A execução documental e técnica está registrada abaixo. Manter o detalhamento individual no `tasks.md` vinculado.
 
 | Frente | Tarefas e responsável | Evidência da entrega | Verificações e resultado | Impedimento/próxima ação | Atualização |
 | --- | --- | --- | --- | --- | --- |
@@ -151,6 +151,9 @@ Ainda sem implementação do produto definitivo registrada. A execução documen
 | ORD-003 | TSK-STK-013, agente principal e um subagente para mapear o protótipo | [Estrutura de navegação do frontend](01-stack/tasks.md) | Lint, build e validação no navegador em desktop e celular passaram. | Integrar o layout às funcionalidades conforme suas specs. | 18/12/2026 |
 | ORD-004 | TSK-STK-014, agente principal e um subagente | [Prévia local do perfil](01-stack/tasks.md) | Formulários e navegação verificados em desktop e celular. O axe passou nos estados testados. | A implementação de autenticação e persistência depende do design da SPEC-006. | 18/12/2026 |
 | ORD-004 | TSK-STK-014, agente principal | Retirada da prévia de perfil no frontend, na branch `feature/remove-tela-perfil`. | Lint, tipagem e build passaram. Playwright verificou redirecionamento de `/perfil` para `/areas`, abertura do menu por teclado e ausência de link de perfil em desktop e celular. | REQ-006-03/04 e CA-006-03 continuam previstos para ORD-004. | 18/12/2026 |
+| ORD-006/007/012/013/014 | [TSK-001-01 a 08](02-features/001-organizacao-do-percurso/tasks.md), agente principal e dois subagentes | [Design](02-features/001-organizacao-do-percurso/design.md); frontend e backend em `feature/organizacao-do-percurso`. | Build, lint e tipagem do frontend, 13 testes de parser e sete testes Playwright com API simulada passaram, incluindo axe no formulário móvel. Backend verificado com PostgreSQL 19 e JWT de teste, incluindo isolamento e concorrência. | Revalidar com login real, visitas, estudo e projetos quando as specs correspondentes forem integradas. | 18/12/2026 |
+
+| ORD-008/009/010/011/014/017 | [TSK-002-01 a 07](02-features/002-aulas-e-estudo/tasks.md), agente principal e dois subagentes | [Design da SPEC-002](02-features/002-aulas-e-estudo/design.md), API e interface | Suíte HTTP com PostgreSQL descartável e JWT de teste passou. Tipagem, lint, build e 15 testes Vitest passaram. Playwright de estudo com API simulada passou. | Validar com emissor real e continuidade da SPEC-006. Indicadores de projetos permanecem na SPEC-003/004. | 18/12/2026 |
 
 ### Histórico de mudanças do plano
 
