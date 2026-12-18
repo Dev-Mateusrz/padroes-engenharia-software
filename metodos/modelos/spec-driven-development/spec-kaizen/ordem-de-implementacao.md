@@ -150,6 +150,7 @@ Ainda sem implementação do produto definitivo registrada. A execução documen
 | ORD-003 | TSK-STK-012, agente principal | [Arquitetura inicial dos checkouts](01-stack/tasks.md#verificação-da-arquitetura-inicial) | Builds, lint, tipagem, formatação, proxy e smoke HTTP com e sem PostgreSQL passaram. | Validar workflows no remoto, cliente gerado e emissor OIDC real quando houver contratos e ambiente de produto. | 17/12/2026 |
 | ORD-003 | TSK-STK-013, agente principal e um subagente para mapear o protótipo | [Estrutura de navegação do frontend](01-stack/tasks.md) | Lint, build e validação no navegador em desktop e celular passaram. | Integrar o layout às funcionalidades conforme suas specs. | 18/12/2026 |
 | ORD-004 | TSK-STK-014, agente principal e um subagente | [Prévia local do perfil](01-stack/tasks.md) | Formulários e navegação verificados em desktop e celular. O axe passou nos estados testados. | A implementação de autenticação e persistência depende do design da SPEC-006. | 18/12/2026 |
+| ORD-004 | TSK-STK-014, agente principal | Retirada da prévia de perfil no frontend, na branch `feature/remove-tela-perfil`. | Lint, tipagem e build passaram. Playwright verificou redirecionamento de `/perfil` para `/areas`, abertura do menu por teclado e ausência de link de perfil em desktop e celular. | REQ-006-03/04 e CA-006-03 continuam previstos para ORD-004. | 18/12/2026 |
 
 ### Histórico de mudanças do plano
 
