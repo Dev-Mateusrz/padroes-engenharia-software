@@ -18,6 +18,7 @@ IDs TSK-STK identificam tarefas técnicas compartilhadas e não renumeram as fre
 | TSK-STK-010 | ORD-015/016 | Registrar plano/região/segredos, testar exportação/restore isolado e medir RPO/RTO; REQ-006-03 a REQ-006-10; CA-006-03 a CA-006-06; BE + Specs. | ORD-014 e base de acesso/persistência implementada | **A fazer**: validar cópia completa/corrompida, mesma conta e sessões invalidadas; documentar retenção e resultado antes de M1. |
 | TSK-STK-011 | ORD-016/024 | Consolidar verificações funcionais, teclado/foco e continuidade; todos os REQ/CA aplicáveis ao marco; FE + BE + Specs. | Dependências M1/M2 no plano | **A fazer**: usar matriz como checklist; evidência do protótipo não conclui aceites definitivos. |
 | TSK-STK-012 | ORD-003 | Configurar arquitetura, guias, boas práticas e agentes nos checkouts definitivos. | TSK-STK-006 e [decisão da API](backend-dotnet-jwt.md) | **Concluída localmente em 17/12/2026**. Consulte as [evidências da arquitetura inicial](#verificação-da-arquitetura-inicial). |
+| TSK-STK-013 | ORD-003 | Implementar a estrutura de navegação compartilhada com sidebar, breadcrumb e cabeçalho, a partir do protótipo. | TSK-STK-012 | **Concluída localmente em 18/12/2026**. Lint e build passaram. Playwright verificou navegação, estados do menu, teclado e foco em desktop e celular. A análise axe passou nas duas larguras verificadas. |
 
 ## Gate mínimo de compatibilidade da inicialização
 
