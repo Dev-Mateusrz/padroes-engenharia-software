@@ -1,5 +1,7 @@
 # Stack e arquitetura do Kaizen
 
+A decisão vigente para o backend é **ASP.NET Core com Bearer JWT**. A migração da base local está registrada na [decisão da API](backend-dotnet-jwt.md). Os resultados de 15 e 17/12 abaixo registram a seleção e a instalação anteriores.
+
 Definição técnica preparada em **15/12/2026**, a pedido do usuário, com pesquisa na web por três subagentes: frontend; backend e dados; segurança e operação. As escolhas são decisões técnicas propostas pelo assistente sob essa solicitação, sem atribuir ao usuário aprovação individual de fornecedores ou de versões.
 
 Foram lidas integralmente as [seis specs funcionais](../02-features/README.md), o contexto consolidado, as decisões complementares, as regras de progresso, o catálogo, a revisão do protótipo e a ordem de implementação. O levantamento cobre **84 requisitos e 48 critérios de aceite**. As marcações [P] continuam sendo evidência do protótipo, sem comprovar implementação definitiva.
@@ -22,8 +24,8 @@ Aplicação web privada: React e Vite no frontend; API REST em NestJS com Fastif
 
 As versões foram pesquisadas em fontes oficiais vigentes em dezembro de 2026. Uma linha mais antiga que a versão de maior número pode ser a escolha estável e compatível: TypeScript 6 é necessário para a faixa oficialmente aceita por ferramentas selecionadas; Drizzle 0.x é a versão estável enquanto 1.0 permanece candidata. Nenhum EOL, alpha, beta ou release candidate integra a base escolhida.
 
-## Limite da entrega
+## Instalação local em 17/12/2026
 
-Stack e design compartilhado documentados; compatibilidade integral **a verificar na inicialização**. Não foram instaladas dependências, executados builds do produto, criados serviços, contratados planos ou migrados dados. Comandos reais serão registrados nos repositórios quando existirem. ORD-002 continua em andamento até completar seus designs, contratos e primeiros planos de implementação; M1 e M2 continuam a fazer.
+Node.js, pnpm e as dependências dos dois projetos foram instalados. Os repositórios têm lockfiles, comandos de validação e uma base executável. Foram verificados os builds, o proxy do Vite até o NestJS com Fastify e a conexão do Drizzle e do pg ao PostgreSQL 19 no Docker. A etapa seguinte do planejamento continua em ORD-002. [Registro das tarefas e verificações](tasks.md).
 
 [Voltar às specs](../README.md)

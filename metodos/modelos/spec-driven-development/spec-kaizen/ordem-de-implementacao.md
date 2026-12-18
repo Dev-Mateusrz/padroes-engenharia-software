@@ -1,6 +1,6 @@
 # Kaizen — ordem de implementação e acompanhamento
 
-Criada em 14/12/2026. Última atualização: **15/12/2026**.
+Criada em 14/12/2026. Última atualização em **17/12/2026**.
 
 ## Objetivo e autoridade
 
@@ -12,18 +12,20 @@ As regras continuam nas [seis specs](02-features/README.md), na [contextualizaç
 
 ## Situação e próximo trabalho
 
-| Item | Estado em 15/12/2026 |
+A base local de ORD-003 passou para ASP.NET Core com Bearer JWT por decisão do usuário. O build, a conexão com o PostgreSQL, o OpenAPI e a rejeição de tokens ausentes ou inválidos foram verificados. A configuração de um emissor real e o desenho do login web continuam pendentes. [Decisão e evidências da API](01-stack/backend-dotnet-jwt.md).
+
+| Item | Estado em 17/12/2026 |
 | --- | --- |
 | Contexto | Consolidado; decisões complementares e ajustes RP-01 a RP-10 registrados. |
 | Specs 001–006 | Detalhadas em 13/12/2026; 001/002/003/006 e mapa atualizados em 14/12/2026 conforme os quatro commits de referência. |
 | Protótipo | Referência experimental com cobertura parcial; consultar a [revisão](00-contexto/revisao-prototipo-2026-12-13.md). |
-| Frontend e backend definitivos | Checkouts locais com `AGENTS.md` e pastas `specs/` vazias; sem código de aplicação ou comandos definidos. |
+| Frontend e backend definitivos | Dependências instaladas e lockfiles gerados. Builds e comunicação HTTP da base local verificados. PostgreSQL 19 validado pelo driver. |
 | Design e tarefas técnicas | [Stack e arquitetura compartilhada](01-stack/README.md) preparadas com pesquisa atual e tarefas técnicas; designs/contratos e tasks.md por feature ainda pendentes. |
 | Incrementos do produto | Nenhum concluído ou em implementação definitiva. |
 | Próximo item | **ORD-002 — completar designs/contratos por funcionalidade e primeiros tasks.md**, conforme [TSK-STK-004/005](01-stack/tasks.md). |
 | Impedimentos registrados | Nenhum impedimento externo identificado nesta organização; existem dependências a cumprir. |
 
-O estado acima se refere aos arquivos locais examinados. A existência de telas, dados ou testes no protótipo não conclui tarefas do produto definitivo. ORD-001 foi concluída em 15/12/2026 como revisão documental das seis specs e suas dependências; ORD-002 está em andamento com a definição técnica compartilhada. Isso não representa aprovação visual dos fluxos previstos nem homologação de dependências instaladas.
+ORD-001 foi concluída em 15/12/2026 como revisão documental. ORD-002 segue em andamento. A pedido do usuário, a instalação e a verificação da base local foram antecipadas em ORD-003 em 17/12/2026. A homologação por funcionalidade depende dos designs e contratos correspondentes.
 
 ## Ordem dos contextos e incrementos
 
@@ -54,7 +56,7 @@ Destino: **Specs** = fonte oficial compartilhada; **FE** = `frontend-kaizen`; **
 | --- | --- | --- | --- | --- | --- |
 | ORD-001 | I00 | Revisar fluxos e aceites de 001–006, RP-01 a RP-10 e diferenças entre protótipo e produto; registrar decisões funcionais ainda necessárias, sem reabrir definições já resolvidas. | — | Specs | Concluída — revisão documental em 15/12/2026 |
 | ORD-002 | I00 | Registrar design compartilhado e designs por funcionalidade: arquitetura, contratos, identidades, eventos, persistência, acesso, disponibilização, recuperação e validação. Detalhar os primeiros `tasks.md` com vínculos a REQ/CA e ORD; completar os demais antes de seu incremento. | ORD-001 | Specs | Em andamento — stack e design compartilhado preparados; detalhamento por feature pendente |
-| ORD-003 | I01 | Inicializar FE/BE conforme design, estabelecer comunicação e registrar comandos reais de execução e verificação nos repositórios. | ORD-002 | FE + BE | A fazer |
+| ORD-003 | I01 | Inicializar FE/BE conforme design, estabelecer comunicação e registrar comandos reais de execução e verificação nos repositórios. | ORD-002. Instalação da base local antecipada a pedido do usuário. | FE + BE | Em andamento. Arquitetura inicial, documentação, agentes, builds, proxy e PostgreSQL local verificados. |
 | ORD-004 | I01 | Implementar entrada, saída, proteção dos registros e recuperação da mesma conta pessoal. [006](02-features/006-acesso-e-continuidade/spec.md): REQ-03/04. | ORD-003 | FE + BE | A fazer |
 | ORD-005 | I01 | Estabelecer persistência confirmada e tratamento recuperável de falha; dados inválidos não são substituídos por exemplos. Preferência de exibição não bloqueia conteúdo. [006](02-features/006-acesso-e-continuidade/spec.md): REQ-05/06/09/11; aplicar a cada fluxo posterior. | ORD-004 | FE + BE | A fazer |
 | ORD-006 | I02 | Criar/editar áreas, prioridade, capas e blocos/tabela com rascunho protegido, validações e teclado/foco. [001](02-features/001-organizacao-do-percurso/spec.md): REQ-01 a 04/10/18; completar coleções em ORD-012. | ORD-005 | FE + BE | A fazer |
@@ -145,6 +147,7 @@ Ainda sem implementação do produto definitivo registrada. A execução documen
 | --- | --- | --- | --- | --- | --- |
 | ORD-001 | [TSK-STK-001](01-stack/tasks.md); agente principal e três subagentes de pesquisa | [Revisão e matriz](01-stack/rastreabilidade.md), seis specs, contexto, RP-01 a RP-10 e importação lidos | Conferência documental: 84 requisitos e 48 aceites cobertos, sem IDs ausentes ou desconhecidos; revisão não identificou decisão funcional bloqueante para selecionar a stack. | Concluída documentalmente; fluxos previstos ainda exigem design e aceite no produto. | 15/12/2026 |
 | ORD-002 | [TSK-STK-002/003 concluídas; 004/005 pendentes](01-stack/tasks.md); agente principal, pesquisas e revisão por três subagentes | [Stack](01-stack/stack.md), [design compartilhado](01-stack/design.md) e [pesquisa oficial de 2026](01-stack/pesquisa-2026.md) | Fontes/release/peers revisados; revisão cruzada incorporou lock por área também nas conclusões concorrentes. Links locais e cobertura documental conferidos; sem testes de aplicação, instalação ou deploy. | Completar designs/contratos e primeiros tasks.md de features. Homologar dependências reais em ORD-003. | 15/12/2026 |
+| ORD-003 | TSK-STK-012, agente principal | [Arquitetura inicial dos checkouts](01-stack/tasks.md#verificação-da-arquitetura-inicial) | Builds, lint, tipagem, formatação, proxy e smoke HTTP com e sem PostgreSQL passaram. | Validar workflows no remoto, cliente gerado e emissor OIDC real quando houver contratos e ambiente de produto. | 17/12/2026 |
 
 ### Histórico de mudanças do plano
 
@@ -152,6 +155,7 @@ Ainda sem implementação do produto definitivo registrada. A execução documen
 | --- | --- | --- |
 | 14/12/2026 | Plano inicial criado a partir do contexto, seis specs, revisão do protótipo e inspeção dos checkouts definitivos. | I00–I09 e ORD-001–024 cadastrados como A fazer; próximo item ORD-001. |
 | 15/12/2026 | Revisão integral das seis specs e pesquisa de stack atual com três subagentes; definição técnica e arquitetura compartilhada adicionadas em 01-stack. | ORD-001 concluída documentalmente; ORD-002 em andamento; próximo item detalhar designs/contratos e tarefas por feature. ORD-003–024 e marcos M1/M2 continuam A fazer. |
+| 17/12/2026 | Instalação local das versões estáveis compatíveis e validação da base de frontend, backend e PostgreSQL. | ORD-003 em andamento por solicitação do usuário. [Evidência da instalação](01-stack/tasks.md#verificação-da-instalação-local). |
 
 Atualização documental em 14/12/2026: mapa de funcionalidades e SPEC-001/002/003/006 alinhados a ead821e, 4c2d1f5, 5389a27 e bf2b2d9. Importação especificada em REQ-001-19 a 21 e REQ-002-16, com critérios para hierarquia, limites, conclusões e reimportação. Rolagem registrada como padrão transversal no mapa. Sem avanço dos estados ORD ou dos marcos; próximo item permanece ORD-001, agora incluindo a revisão desses requisitos de importação antes de planejar sua entrega definitiva.
 

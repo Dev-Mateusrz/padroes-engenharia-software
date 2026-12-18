@@ -1,5 +1,7 @@
 # Design compartilhado da stack
 
+As tecnologias de servidor e os detalhes de autenticação deste desenho inicial devem ser lidos com a decisão posterior do usuário. As regras de domínio e persistência permanecem como referência para o detalhamento. [API ASP.NET Core e Bearer JWT](backend-dotnet-jwt.md).
+
 Preparado em 15/12/2026. Tecnologias e versões têm fonte principal em [stack.md](stack.md). Este design orienta a implementação e não declara serviços ou fluxos homologados. As regras funcionais prevalecem nos seus documentos de origem.
 
 ## ARQ-01 — composição e limites
