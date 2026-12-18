@@ -155,6 +155,7 @@ A execução documental e técnica está registrada abaixo. Manter o detalhament
 
 | ORD-008/009/010/011/014/017 | [TSK-002-01 a 07](02-features/002-aulas-e-estudo/tasks.md), agente principal e dois subagentes | [Design da SPEC-002](02-features/002-aulas-e-estudo/design.md), API e interface | Suíte HTTP com PostgreSQL descartável e JWT de teste passou. Tipagem, lint, build e 15 testes Vitest passaram. Playwright de estudo com API simulada passou. | Validar com emissor real e continuidade da SPEC-006. Indicadores de projetos permanecem na SPEC-003/004. | 18/12/2026 |
 
+| ORD-003/013/019/021 | Infraestrutura de persistência, agente principal | Backend `docs/guias/persistencia-postgres.md` | Migrações em PostgreSQL 19 descartável e suíte HTTP com JWT de teste passaram. Catálogo prepara quatro projetos e vínculos; preferência da interface usa a API. | Aplicar migrações ao destino após cópia de segurança. Projetos e resumo diário ainda exigem interface e aceite; contas já preparadas não recebem projetos automaticamente. | 18/12/2026 |
 ### Histórico de mudanças do plano
 
 | Data | Mudança | Efeito na sequência |
