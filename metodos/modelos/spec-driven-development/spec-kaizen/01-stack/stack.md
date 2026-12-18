@@ -1,6 +1,8 @@
 # Stack técnica
 
-Data de referência: **15/12/2026**. Fonte principal das escolhas de tecnologia; evidências e alternativas em [pesquisa-2026.md](pesquisa-2026.md). As versões abaixo são o retrato estável verificado, não uma ordem para manter patches congelados após esta data.
+As tabelas de backend abaixo registram a seleção inicial. A escolha posterior do usuário substitui o backend Node por ASP.NET Core, EF Core com Npgsql e autenticação Bearer JWT. [Stack vigente da API](backend-dotnet-jwt.md).
+
+Seleção inicial de **15/12/2026**, com versões locais atualizadas em **17/12/2026** após consulta ao registro npm. Os lockfiles de frontend e backend registram as versões resolvidas. A pesquisa original reúne fontes e alternativas. [Pesquisa de 2026](pesquisa-2026.md).
 
 ## Critérios de seleção
 
@@ -14,8 +16,8 @@ STK-03: manter a arquitetura proporcional a uma conta pessoal e ao escopo funcio
 
 | Tecnologia | Base definida | Uso e condição |
 | --- | --- | --- |
-| Node.js | **26 LTS**, patch 26.x atualizado | Runtime de desenvolvimento, CI e backend de produção. Não usar 27 alpha ou versões EOL. |
-| TypeScript | **6.0.3** em FE e BE | Modo estrito; módulos ESM. TS 7.0.2 foi pesquisado, mas está fora das faixas de Nest Swagger/schematics e typescript-eslint verificadas. Atualizar em conjunto quando essas ferramentas declararem suporte. |
+| Node.js | **26.15.1 LTS** | Runtime local verificado por SHA-256. Base para desenvolvimento, CI e backend. |
+| TypeScript | **6.0.3** em FE e BE | Modo estrito e módulos ESM. Em 17/12, o npm indicava TypeScript 7.1.2 como estável. As faixas publicadas do Nest Swagger e typescript-eslint continuam compatíveis com a linha 6. |
 | Gerenciador | **pnpm 12.29.0** | Linha atual com Node 26 e Windows suportados. Uma versão exata em packageManager e um lockfile por repositório; sem latest flutuante no CI. |
 | ESLint | **10.17.0** | Configuração flat; typescript-eslint em linha estável compatível com TS 6 e ESLint 10. |
 | typescript-eslint | **8.76.0** | A faixa oficial de TypeScript pesquisada é >=4.8.4 e <6.1.0; não declarar compatibilidade com TS 7. |
@@ -29,11 +31,11 @@ A existência de uma versão estável de TypeScript 7 não permite ignorar os co
 | --- | --- | --- |
 | React / React DOM | **19.3.1** | SPA orientada a componentes e features. Sem SSR ou React Server Components nesta versão. |
 | Vite | **8.4.4** | Servidor de desenvolvimento e bundle estático de produção; linha 8.4 mantida. |
-| React Router | **8.5.4**, Data Mode | Rotas, parâmetros, redirecionamento de endereços antigos e proteção de saída com rascunho. Query concentra o cache remoto. |
-| TanStack Query | **5.108.7** | Consultas, mutações, invalidação dos escopos afetados e tratamento de erro. |
-| Orval | **8.53.0** | Gerar tipos e cliente fetch a partir do OpenAPI versionado; integração com Query sem segundo cache. Somente ferramenta de build. |
+| React Router | **8.5.5**, Data Mode | Rotas, parâmetros, redirecionamento de endereços antigos e proteção de saída com rascunho. Query concentra o cache remoto. |
+| TanStack Query | **5.108.8** | Consultas, mutações, invalidação dos escopos afetados e tratamento de erro. |
+| Orval | **8.54.0** | Gerar tipos e cliente fetch a partir do OpenAPI versionado. Query concentra o cache remoto. |
 | React Hook Form | **7.93.0** | Formulários, prévias e campos opcionais preservados. Excluir a linha 8 beta. |
-| @hookform/resolvers | **7.0.20** | Integração dos formulários com Zod. |
+| @hookform/resolvers | **7.0.22** | Integração dos formulários com Zod. |
 | Zod | **4.6.7** | Validação de entrada e dos contratos em fronteiras; backend revalida sempre. |
 | Tailwind CSS | **4.3.5** | Estilos e tokens do Kaizen; incluir rolagem e cores forçadas conforme mapa funcional. |
 | Base UI | **1.9.0** | Dialog, AlertDialog, Menu, Tabs, Select e Combobox com suporte a teclado/foco. Validar cada composição. |
@@ -51,13 +53,13 @@ STK-FE-04: componentes pertencem ao projeto; shadcn/ui pode orientar composiçã
 
 | Tecnologia | Base estável verificada | Responsabilidade |
 | --- | --- | --- |
-| NestJS | **12.7.0** | Monólito modular: identidade, percurso, estudo, projetos, indicadores, planejamento e recuperação. |
-| Fastify | **5.12.9** | Adaptador HTTP do Nest; patch de segurança atual. Excluir 6 alpha. |
+| NestJS | **12.7.2** | Mesma versão de core, common e platform-fastify. |
+| Fastify | **5.12.10** | Versão usada pelo adaptador NestJS 12.7.2. |
 | @nestjs/swagger | **12.1.3** | Esquema OpenAPI versionado e documentação dos contratos; TS 6 está na faixa declarada. |
 | PostgreSQL | **19.0**, depois patch 19.x atual | Banco transacional único, incluindo capas, histórico e tabelas de autenticação. Suporte oficial até 19/11/2031. |
 | Drizzle ORM | **0.45.4** | Esquema relacional tipado, queries e transações; SQL explícito para CTE recursiva e locks. Excluir 1.0 RC. |
 | drizzle-kit | **0.31.11** | Geração de migrações SQL versionadas e revisadas. Proibir push de esquema em produção. |
-| pg / node-postgres | **8.x**, patch publicado a confirmar | Manifesto consultado em 8.23.1; suporte Node 26 desde 8.21.0 e PostgreSQL atual documentado. Confirmar release publicada no registry antes de fixar o patch. |
+| pg / node-postgres | **8.23.1** | Patch publicado no npm e fixado no backend. |
 | Better Auth | **1.7.30** | Conta privada, sessões e recuperação por email. Excluir 1.8 beta; adapter PostgreSQL oficial. |
 | Nodemailer | **10.6.7** | Transporte SMTP da recuperação; versão inclui correções de segurança recentes. Provedor SMTP configurável. |
 | sharp | **0.35.6** | Decodificar, validar e preparar capa JPG/PNG/WebP; bytes finais em PostgreSQL. |
@@ -78,14 +80,14 @@ STK-BE-04: nenhum Redis, fila, Elasticsearch, banco vetorial, GraphQL, tRPC, Kaf
 | Vitest | **5.1.2** | Domínio, parser e testes unitários de FE/BE; excluir 5.2 beta. |
 | React Testing Library | **16.3.3** | Interações por papel/nome acessível e preservação de rascunho. |
 | MSW | **3.0.11** | Simular rede, erros e timeouts na interface, sem provar persistência real. |
-| Playwright | **1.66.0** | E2E nos navegadores desktop e fluxos integrados. |
+| Playwright | **1.66.1** | E2E nos navegadores desktop e fluxos integrados. |
 | axe-core / @axe-core/playwright | **4.14.1** | Verificação automatizada de acessibilidade, complementada por teclado/foco manual. |
 | PostgreSQL 19 isolado | Mesmo major de produção | Integração real de SQL, migrações, concorrência e restauração. Não substituir por SQLite. |
 | Docker Engine / Compose | **29.10.2 / 5.8.1** | Releases estáveis verificadas; container de produção e ambiente local. O plugin Compose atual usa docker compose; não presumir que a versão mais recente ainda seja 2.x. |
 | GitHub Actions | checkout **7.0.1**, setup-node **7.2.0** | Fixar actions por SHA completo da versão revisada; permissões mínimas. |
 | Renovate | Serviço mantido; release consultada **45.38.0** | PRs de atualização, agrupados por compatibilidade. Sem automerge de majors ou alterações de banco/auth. |
 
-Não há scripts de aplicação nesta entrega. Instalação, lint, typecheck, testes, build, migração e execução terão comandos reais definidos em ORD-003; sua existência não é presumida pelas ferramentas escolhidas.
+Os AGENTS.md dos dois repositórios registram os comandos da base local. O frontend fixa também o plugin React do Vite em 6.3.1 e o plugin Tailwind do Vite em 4.3.5.
 
 ## Infraestrutura selecionada
 
