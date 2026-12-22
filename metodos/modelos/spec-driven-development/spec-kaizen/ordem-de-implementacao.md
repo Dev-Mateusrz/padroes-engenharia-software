@@ -12,7 +12,7 @@ As regras continuam nas [seis specs](02-features/README.md), na [contextualizaç
 
 ## Situação e próximo trabalho
 
-A base local de ORD-003 passou para ASP.NET Core com Bearer JWT por decisão do usuário. O build, a conexão com o PostgreSQL, o OpenAPI e a rejeição de tokens ausentes ou inválidos foram verificados. A entrada usa e-mail ou CPF e senha com sessão revogável, conforme a substituição de Bearer solicitada em 22/12/2026. A conta é provisionada administrativamente. A recuperação de conta continua pendente. [Decisão e evidências da API](01-stack/backend-dotnet-jwt.md).
+A base local usa ASP.NET Core e sessão revogável por e-mail e senha. A recuperação por código de uso único preserva a identidade e invalida sessões anteriores. Os fluxos de preservação e retomada foram verificados localmente, incluindo restauração de cópia em banco isolado. A rotina externa de backup ainda depende do ambiente de disponibilização. [Design e evidências da SPEC-006](02-features/006-acesso-e-continuidade/tasks.md).
 
 | Item | Estado em 17/12/2026 |
 | --- | --- |
@@ -22,8 +22,8 @@ A base local de ORD-003 passou para ASP.NET Core com Bearer JWT por decisão do 
 | Frontend e backend definitivos | Dependências instaladas e lockfiles gerados. Builds e comunicação HTTP da base local verificados. PostgreSQL 19 validado pelo driver. |
 | Design e tarefas técnicas | [Stack e arquitetura compartilhada](01-stack/README.md) preparadas com pesquisa atual e tarefas técnicas; [SPEC-001](02-features/001-organizacao-do-percurso/design.md) e [SPEC-002](02-features/002-aulas-e-estudo/design.md) detalhadas. Demais designs e tarefas por feature seguem pendentes. |
 | Incrementos do produto | SPEC-001 e SPEC-002 implementadas em ambos os repositórios e em validação. Complementos de estudo antecipados a pedido do usuário. I01 e os marcos M1/M2 permanecem pendentes. |
-| Próximo item | **ORD-004/005 — acesso e continuidade**, incluindo emissor e login reais. Revalidar estudo e visitas com a conta real e concluir os aceites integrados. |
-| Impedimentos registrados | Emissor real e fluxo de conta pendentes; auditoria online NuGet indisponível na verificação de 18/12. |
+| **Próximo item** | **ORD-005 — validação integrada de continuidade**. Verificar os aceites de gravação nos fluxos e M1 com conta pessoal. |
+| **Impedimentos registrados** | Aceite integrado de M1 pendente. Agendamento e armazenamento externo dependem do ambiente. |
 
 ORD-001 foi concluída em 15/12/2026 como revisão documental. ORD-002 segue em andamento. A pedido do usuário, a instalação e a verificação da base local foram antecipadas em ORD-003 em 17/12/2026. A homologação por funcionalidade depende dos designs e contratos correspondentes.
 
@@ -57,8 +57,8 @@ Destino: **Specs** = fonte oficial compartilhada; **FE** = `frontend-kaizen`; **
 | ORD-001 | I00 | Revisar fluxos e aceites de 001–006, RP-01 a RP-10 e diferenças entre protótipo e produto; registrar decisões funcionais ainda necessárias, sem reabrir definições já resolvidas. | — | Specs | Concluída — revisão documental em 15/12/2026 |
 | ORD-002 | I00 | Registrar design compartilhado e designs por funcionalidade: arquitetura, contratos, identidades, eventos, persistência, acesso, disponibilização, recuperação e validação. Detalhar os primeiros `tasks.md` com vínculos a REQ/CA e ORD; completar os demais antes de seu incremento. | ORD-001 | Specs | Em andamento — stack e design compartilhado preparados; detalhamento por feature pendente |
 | ORD-003 | I01 | Inicializar FE/BE conforme design, estabelecer comunicação e registrar comandos reais de execução e verificação nos repositórios. | ORD-002. Instalação da base local antecipada a pedido do usuário. | FE + BE | Em andamento. Arquitetura inicial, documentação, agentes, builds, proxy e PostgreSQL local verificados. |
-| ORD-004 | I01 | Implementar entrada, saída, proteção dos registros e recuperação da mesma conta pessoal. [006](02-features/006-acesso-e-continuidade/spec.md): REQ-03/04. | ORD-003 | FE + BE | Em andamento. Entrada por e-mail ou CPF e senha, proteção de rota e saída verificadas com conta sintética. Recuperação pendente. |
-| ORD-005 | I01 | Estabelecer persistência confirmada e tratamento recuperável de falha; dados inválidos não são substituídos por exemplos. Preferência de exibição não bloqueia conteúdo. [006](02-features/006-acesso-e-continuidade/spec.md): REQ-05/06/09/11; aplicar a cada fluxo posterior. | ORD-004 | FE + BE | A fazer |
+| ORD-004 | I01 | Implementar entrada, saída, proteção dos registros e recuperação da mesma conta pessoal. [006](02-features/006-acesso-e-continuidade/spec.md): REQ-03/04. | ORD-003 | FE + BE | Em validação. Recuperação por código, identidade preservada e revogação de sessão verificadas com PostgreSQL descartável. |
+| ORD-005 | I01 | Estabelecer persistência confirmada e tratamento recuperável de falha; dados inválidos não são substituídos por exemplos. Preferência de exibição não bloqueia conteúdo. [006](02-features/006-acesso-e-continuidade/spec.md): REQ-05/06/09/11; aplicar a cada fluxo posterior. | ORD-004 | FE + BE | Em validação. Falha e nova tentativa verificadas no formulário de área. Validação integrada dos demais fluxos pendente. |
 | ORD-006 | I02 | Criar/editar áreas, prioridade, capas e blocos/tabela com rascunho protegido, validações e teclado/foco. [001](02-features/001-organizacao-do-percurso/spec.md): REQ-01 a 04/10/18; completar coleções em ORD-012. | ORD-005 | FE + BE | Em validação — implementação antecipada; [tarefas](02-features/001-organizacao-do-percurso/tasks.md). Continuidade depende de ORD-005. |
 | ORD-007 | I02 | Criar temas/subtópicos, navegar, buscar e mover na mesma área sem ciclos; manter identidade e descendentes. [001](02-features/001-organizacao-do-percurso/spec.md): REQ-05 a 10/15. | ORD-006 | FE + BE | Em validação — hierarquia e importação implementadas; [evidências](02-features/001-organizacao-do-percurso/tasks.md). |
 | ORD-008 | I03 | Criar/editar aulas com título e tema; preservar dados complementares e rascunhos; busca e redirecionamento de endereços antigos. [002](02-features/002-aulas-e-estudo/spec.md): REQ-01 a 03/08/09/15. | ORD-007 | FE + BE | Em validação — API e interface implementadas e testadas localmente. |
@@ -158,6 +158,8 @@ A execução documental e técnica está registrada abaixo. Manter o detalhament
 | ORD-008/009/010/011/014/017 | [TSK-002-01 a 07](02-features/002-aulas-e-estudo/tasks.md), agente principal e dois subagentes | [Design da SPEC-002](02-features/002-aulas-e-estudo/design.md), API e interface | Suíte HTTP com PostgreSQL descartável e JWT de teste passou. Tipagem, lint, build e 15 testes Vitest passaram. Playwright de estudo com API simulada passou. | Validar com emissor real e continuidade da SPEC-006. Indicadores de projetos permanecem na SPEC-003/004. | 18/12/2026 |
 
 | ORD-003/013/019/021 | Infraestrutura de persistência, agente principal | Backend `docs/guias/persistencia-postgres.md` | Migrações em PostgreSQL 19 descartável e suíte HTTP com JWT de teste passaram. Catálogo prepara quatro projetos e vínculos; preferência da interface usa a API. | Aplicar migrações ao destino após cópia de segurança. Projetos e resumo diário ainda exigem interface e aceite; contas já preparadas não recebem projetos automaticamente. | 18/12/2026 |
+| ORD-004/005 | TSK-006-01/02 | [Design e evidências da SPEC-006](02-features/006-acesso-e-continuidade/tasks.md) | Smoke com PostgreSQL descartável confirmou código de uso único, nova senha, mesma identidade e sessão anterior revogada. Chrome confirmou formulário de recuperação e nova tentativa após falha de gravação. | Validar os demais fluxos e o marco M1. | 22/12/2026 |
+
 ### Histórico de mudanças do plano
 
 | Data | Mudança | Efeito na sequência |
