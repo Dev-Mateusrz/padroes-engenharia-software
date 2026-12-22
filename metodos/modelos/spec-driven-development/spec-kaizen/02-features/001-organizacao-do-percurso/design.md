@@ -26,6 +26,6 @@ Erros de validação e de gravação devem manter o formulário utilizável. A i
 
 ## Limites e verificação
 
-O cadastro mínimo de aula permite criar um item no tema. Estudo completo, projetos, visitas reais, acesso à conta e recuperação dependem das specs 002, 004 e 006. A prévia de retomada usa as pendências disponíveis e ainda não registra visitas reais. O teste de integração usa um emissor JWT efêmero e PostgreSQL; a autenticação com emissor real continua pendente.
+A prévia consulta visitas registradas pela interface de estudo e apresenta as pendências da disciplina de referência. O gerenciamento de projetos mantém conclusões independentes das aulas. A exclusão informa também projetos arquivados. A autenticação local e a retomada entre sessões foram verificadas no Chrome com PostgreSQL descartável. A validação no ambiente publicado permanece pendente.
 
 Os [trabalhos detalhados](tasks.md) registram verificações e lacunas. O acompanhamento consolidado permanece na [ordem de implementação](../../ordem-de-implementacao.md).

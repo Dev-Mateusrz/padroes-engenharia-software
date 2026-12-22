@@ -8,3 +8,7 @@
 | TSK-006-04 | REQ-08/10/11 · CA-06 e CA-01. Preservar catálogo, exclusões e preferência. | Em validação. Implementação existente. Revalidar nos fluxos integrados. |
 
 Verificações locais de 22/12/2026 incluem build da API, smoke HTTP com PostgreSQL 19 descartável, tipagem, lint, build, 20 testes Vitest e três testes Playwright de acesso e gravação no Chrome. A validação de todos os critérios em ambiente de disponibilização permanece pendente.
+
+Em 22/12/2026, o cadastro público foi removido. A criação administrativa privada recusa contas existentes. O smoke verificou recuperação da mesma identidade, consumo único, invalidação da sessão anterior e novo login. O Chrome verificou gravações com falha e nova tentativa em projetos e tarefas. A cópia JSON passou a incluir tarefas e eventos.
+
+Os scripts de backup e restauração PostgreSQL foram testados com dados sintéticos em contêiner isolado, com criptografia e recuperação verificadas. O tempo desse teste não representa o ambiente publicado. Destino externo, agendamento, retenção operacional, alertas e tempo de recuperação do ambiente publicado continuam pendentes de configuração e verificação nesse ambiente.
