@@ -1,5 +1,7 @@
 # API ASP.NET Core e autenticação Bearer JWT
 
+**Histórico.** Em 22/12/2026, o usuário substituiu o acesso por Bearer por entrada com e-mail ou CPF e senha. A API mantém a propriedade dos registros pelo par emissor e identificador e protege as rotas com sessão revogável em cookie de mesma origem. Consulte [TSK-STK-015](tasks.md).
+
 O usuário escolheu ASP.NET Core para a API principal do Kaizen e Bearer JWT para autenticar clientes da API. Esta decisão prevalece sobre as referências a NestJS, Fastify, Better Auth, Drizzle e ferramentas Node para o servidor nos documentos da seleção inicial. O frontend continua com React, Vite e TypeScript. O banco continua PostgreSQL 19.
 
 | Camada | Versão adotada |
