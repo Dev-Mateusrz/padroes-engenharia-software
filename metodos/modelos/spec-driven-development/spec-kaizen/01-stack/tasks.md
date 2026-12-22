@@ -1,6 +1,6 @@
 # Trabalho da definição técnica
 
-Atualizado em **17/12/2026**. Este arquivo registra a pesquisa e a instalação local da stack. A ordem de implementação mantém o estado das funcionalidades. [Acompanhamento central](../ordem-de-implementacao.md).
+Atualizado em **22/12/2026**. Este arquivo registra a pesquisa e a instalação local da stack. A ordem de implementação mantém o estado das funcionalidades. [Acompanhamento central](../ordem-de-implementacao.md).
 
 IDs TSK-STK identificam tarefas técnicas compartilhadas e não renumeram as frentes ORD. Nos intervalos abaixo, todos os IDs intermediários estão incluídos. Os tasks.md por feature deverão detalhar suas entregas antes de execução.
 
@@ -18,8 +18,11 @@ IDs TSK-STK identificam tarefas técnicas compartilhadas e não renumeram as fre
 | TSK-STK-010 | ORD-015/016 | Registrar plano/região/segredos, testar exportação/restore isolado e medir RPO/RTO; REQ-006-03 a REQ-006-10; CA-006-03 a CA-006-06; BE + Specs. | ORD-014 e base de acesso/persistência implementada | **A fazer**: validar cópia completa/corrompida, mesma conta e sessões invalidadas; documentar retenção e resultado antes de M1. |
 | TSK-STK-011 | ORD-016/024 | Consolidar verificações funcionais, teclado/foco e continuidade; todos os REQ/CA aplicáveis ao marco; FE + BE + Specs. | Dependências M1/M2 no plano | **A fazer**: usar matriz como checklist; evidência do protótipo não conclui aceites definitivos. |
 | TSK-STK-012 | ORD-003 | Configurar arquitetura, guias, boas práticas e agentes nos checkouts definitivos. | TSK-STK-006 e [decisão da API](backend-dotnet-jwt.md) | **Concluída localmente em 17/12/2026**. Consulte as [evidências da arquitetura inicial](#verificação-da-arquitetura-inicial). |
-| TSK-STK-013 | ORD-003 | Implementar a estrutura de navegação compartilhada com sidebar, breadcrumb e cabeçalho, a partir do protótipo. | TSK-STK-012 | **Concluída localmente em 18/12/2026**. Lint e build passaram. Playwright verificou navegação, estados do menu, teclado e foco em desktop e celular. A análise axe passou nas duas larguras verificadas. |
+| TSK-STK-013 | ORD-003 | Implementar a estrutura de navegação compartilhada com sidebar, breadcrumb e cabeçalho, a partir do protótipo. | TSK-STK-012 | **Concluída localmente em 18/12/2026**. Lint e build passaram. Playwright verificou navegação, estados do menu, teclado e foco em desktop e celular. A análise axe passou nas duas larguras verificadas. Em 22/12, o layout foi atualizado com referência ao SMS-GIPE e ganhou preferência persistente de tema, verificadas no Chrome. |
 | TSK-STK-014 | ORD-004 | Montar a prévia do perfil com identidade, foto, e-mail e tipo Administrador. | TSK-STK-013 | **Prévia local verificada em 18/12/2026**. Playwright verificou validação, descarte, fotos, navegação e ausência de envio à API. Autenticação e persistência continuam vinculadas à SPEC-006. |
+
+| TSK-STK-015 | ORD-004 | Adaptar a tela de entrada ao Kaizen e conectar a validação de um token já emitido a `GET /api/v1/me`. REQ-006-03 e cobertura parcial de CA-006-03. Frontend. | TSK-STK-013 e API Bearer JWT | **Entrada e saída verificadas com API simulada em 22/12/2026**. Chrome confirmou proteção da rota, retorno após entrada e envio de Bearer ao percurso. Emissor real e recuperação da conta pendentes. |
+| TSK-STK-016 | ORD-004 | Substituir Bearer por entrada com e-mail ou CPF e senha na conta pessoal. REQ-006-03 e cobertura parcial de CA-006-03. Frontend e API. | TSK-STK-015 | **Implementada em 22/12/2026.** Smoke HTTP com conta sintética verificou acesso anônimo, credencial inválida, entrada pelos dois identificadores, proteção contra CSRF, revogação e limite de tentativas. Chrome verificou a experiência com API simulada. Recuperação de conta continua pendente. |
 
 ## Gate mínimo de compatibilidade da inicialização
 
