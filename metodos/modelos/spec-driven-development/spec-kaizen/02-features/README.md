@@ -24,6 +24,8 @@ Atualizado em 14/12/2026 a partir da cópia de trabalho de [prototipo-kaizen](..
 | 005 | Planejamento e resumo diário | [spec.md](005-planejamento-diario/spec.md) | Sem fluxo diário; comportamento previsto no contexto. | Spec atualizada para revisão |
 | 006 | Acesso e continuidade dos dados | [spec.md](006-acesso-e-continuidade/spec.md) | Estado local e avisos de falha; conta e recuperação definitiva previstas. | Spec atualizada para revisão |
 
+O detalhamento da SPEC-001 está em [design.md](001-organizacao-do-percurso/design.md) e [tasks.md](001-organizacao-do-percurso/tasks.md). A implementação antecipada está em validação, com integrações pendentes das demais specs.
+
 Os números identificam capacidades documentais, não a distribuição atual das pastas do código experimental. A concentração do protótipo em SPEC-001 não transfere para ela a responsabilidade normativa das outras cinco specs.
 
 ## Evoluções de referência de 14/12/2026
