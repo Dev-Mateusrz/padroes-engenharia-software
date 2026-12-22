@@ -183,3 +183,10 @@ Revisão visual solicitada: barras mais finas (8 px), trilho transparente e indi
 Evolução autorizada do protótipo: importação de área por Markdown, com prévia, hierarquia, níveis, validação, conclusão opcional e Desfazer. Fonte de formato e limites: work/prototipo-kaizen/README.md e docs/modelo-roadmap.md. Lint, 51 testes e build aprovados. Modal conferido visualmente; seleção de arquivo via automação bloqueada pela permissão de arquivos locais da extensão do Chrome. Nenhuma frente do produto definitivo foi concluída por essa experimentação.
 
 Registro dos commits organizados: ead821e (lista de subtópicos), 4c2d1f5 (barras de rolagem) e 5389a27 (importação Markdown, testes e exemplos Web/Android). Verificação final: lint, 51 testes e build aprovados; npm run check interrompido no format:check por diferenças de formatação em 100 arquivos preexistentes fora das alterações desta entrega.
+
+
+## Verificação de preservação em 22/12/2026
+
+- ORD-012/013/014 permaneceram em validação integrada. A suíte PostgreSQL descartável verificou ciclo de áreas, exclusão, catálogo, concorrência e retomada. O navegador com API simulada verificou os fluxos de interface.
+- ORD-015 teve cópia JSON e restauração verificadas com conflitos, vínculos, tarefas, eventos e compatibilidade de versão. O ensaio administrativo de exportação criptografada e restauração em banco isolado passou. Guia em backend-kaizen/docs/guias/backup-e-restauracao.md.
+- Tipagem, lint, 20 testes unitários e 13 testes Playwright passaram com Chrome instalado. Agendamento externo, armazenamento independente, alertas e medição de RPO/RTO dependem do ambiente real.
